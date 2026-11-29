@@ -1,0 +1,137 @@
+/* 10-Second High-Voltage Thunder & Lightning Frame Cinematic */
+#thunder-frame-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  pointer-events: auto;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, rgba(14, 20, 40, 0.88) 0%, rgba(3, 7, 18, 0.98) 100%);
+  animation: thunderStrobe 10s ease-in-out forwards;
+}
+
+/* Screen Electrical Strobe & Camera Shake */
+@keyframes thunderStrobe {
+  0% { opacity: 0; transform: scale(1.0); }
+  2% { opacity: 1; filter: brightness(3.5); }
+  4% { filter: brightness(1.0); }
+  6% { filter: brightness(2.8) contrast(1.5); }
+  8% { filter: brightness(1.0); transform: translate(3px, -2px); }
+  10% { transform: translate(-3px, 3px); }
+  12% { transform: translate(0, 0); }
+  85% { opacity: 1; }
+  100% { opacity: 0; pointer-events: none; }
+}
+
+/* 10-Second Mechanical Lightning Frame */
+.thunder-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: thunderFrameZoom 10s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes thunderFrameZoom {
+  0% { transform: scale(0.3) translateY(80px); opacity: 0; }
+  12% { transform: scale(1.08) translateY(-10px); opacity: 1; }
+  25% { transform: scale(1.0) translateY(0); }
+  80% { transform: scale(1.02) translateY(0); filter: brightness(1.2); }
+  100% { transform: scale(1.5) translateY(-50px); opacity: 0; filter: blur(10px); }
+}
+
+/* Outer High-Voltage Arcing Frame */
+.thunder-outer-frame {
+  position: relative;
+  padding: 16px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(250, 204, 21, 0.25), rgba(56, 189, 248, 0.25));
+  box-shadow: 0 0 50px #facc15, 0 0 100px #38bdf8 inset, 0 0 80px rgba(250, 204, 21, 0.6);
+  border: 3px solid #fde047;
+  animation: electricBorderArc 0.15s infinite alternate;
+}
+
+@keyframes electricBorderArc {
+  0% { border-color: #fde047; box-shadow: 0 0 40px #facc15, 0 0 60px #38bdf8; }
+  50% { border-color: #38bdf8; box-shadow: 0 0 70px #38bdf8, 0 0 90px #facc15; }
+  100% { border-color: #ffffff; box-shadow: 0 0 50px #ffffff, 0 0 80px #0284c7; }
+}
+
+/* Lightning Bolts Crossing Over The Card */
+.thunder-arcs {
+  position: absolute;
+  inset: -20px;
+  pointer-events: none;
+  background: 
+    radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.8) 0%, transparent 25%),
+    radial-gradient(circle at 90% 80%, rgba(56, 189, 248, 0.8) 0%, transparent 30%);
+  mix-blend-mode: color-dodge;
+  animation: arcFlicker 0.2s steps(2) infinite;
+}
+
+@keyframes arcFlicker {
+  0% { opacity: 0.3; transform: scale(1.0); }
+  50% { opacity: 0.9; transform: scale(1.05) rotate(1deg); }
+  100% { opacity: 0.4; transform: scale(0.98) rotate(-1deg); }
+}
+
+/* Card Artwork Display */
+.thunder-card-scan {
+  width: 270px;
+  height: 390px;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+  border: 2px solid #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+}
+
+/* Mechanical Header & Voltage Badge */
+.thunder-meta-panel {
+  margin-top: 18px;
+  text-align: center;
+  z-index: 20;
+}
+
+.thunder-title {
+  font-size: 22px;
+  font-weight: 900;
+  color: #fde047;
+  text-shadow: 0 0 15px #facc15, 0 0 30px #eab308;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.thunder-mechanic-chip {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 18px;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.75);
+  border: 2px solid #38bdf8;
+  color: #38bdf8;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px #38bdf8;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+}
+
+.thunder-skip-btn {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  z-index: 100;
+  background: rgba(0,0,0,0.8);
+  color: #fde047;
+  border: 2px solid #fde047;
+  padding: 8px 20px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(250, 204, 21, 0.4);
+}

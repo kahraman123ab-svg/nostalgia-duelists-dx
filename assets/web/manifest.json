@@ -1,0 +1,17 @@
+{
+  "name": "Lucifer & Emperor: Crossover Arena",
+  "short_name": "Lucifer TCG",
+  "description": "79,840 Official Crossover TCG Cards — Offline Playable Arena & Persistent Card Cache",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0812",
+  "theme_color": "#0a0812",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

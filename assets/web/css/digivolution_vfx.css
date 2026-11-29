@@ -1,0 +1,130 @@
+/* DIGIVOLUTION HYPER ANIMATION & MATRIX PARTICLES FX */
+.digivolve-matrix-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: radial-gradient(circle at center, rgba(16, 185, 129, 0.42) 0%, rgba(6, 78, 59, 0.88) 60%, rgba(2, 6, 23, 0.96) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  animation: digiPortalEnter 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes digiPortalEnter {
+  0% { opacity: 0; transform: scale(1.4); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.digivolve-matrix-overlay.digi-fade-out {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.digivolve-core-lens {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.digi-rings {
+  position: absolute;
+  border-radius: 50%;
+  border: 3px solid rgba(52, 211, 153, 0.85);
+  box-shadow: 0 0 25px rgba(16, 185, 129, 0.8), inset 0 0 25px rgba(5, 150, 105, 0.6);
+  pointer-events: none;
+}
+
+.ring-1 {
+  width: 320px;
+  height: 320px;
+  border-top-color: #fef08a;
+  animation: digiSpin 2s linear infinite;
+}
+
+.ring-2 {
+  width: 440px;
+  height: 440px;
+  border-left-color: #38bdf8;
+  animation: digiSpinReverse 3.5s linear infinite;
+}
+
+.ring-3 {
+  width: 560px;
+  height: 560px;
+  border-bottom-color: #f43f5e;
+  animation: digiSpin 5s linear infinite;
+}
+
+@keyframes digiSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes digiSpinReverse {
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.digi-title-banner {
+  text-align: center;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: digiBannerPop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes digiBannerPop {
+  0% { transform: scale(0.6) translateY(30px); opacity: 0; }
+  100% { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+.digi-sub-badge {
+  font-family: 'Press Start 2P', monospace, sans-serif;
+  font-size: 13px;
+  color: #a7f3d0;
+  background: rgba(6, 78, 59, 0.85);
+  padding: 4px 14px;
+  border-radius: 999px;
+  border: 1px solid #10b981;
+  letter-spacing: 2px;
+  box-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+  margin-bottom: 8px;
+}
+
+.digi-warp-text {
+  font-family: 'Press Start 2P', monospace, sans-serif;
+  font-size: 26px;
+  color: #fff;
+  text-shadow: 0 0 15px #10b981, 0 0 30px #059669, 0 0 45px #34d399;
+  letter-spacing: 3px;
+  margin: 6px 0;
+}
+
+.digi-name-banner {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 22px;
+  font-weight: 900;
+  color: #fef08a;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.9);
+  background: linear-gradient(90deg, transparent, rgba(0,0,0,0.7), transparent);
+  padding: 6px 28px;
+  border-radius: 4px;
+}
+
+.digi-screen-impact {
+  animation: digiImpactShake 0.4s ease forwards;
+}
+
+@keyframes digiImpactShake {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-6px, 5px); }
+  40% { transform: translate(6px, -4px); }
+  60% { transform: translate(-4px, 2px); }
+  80% { transform: translate(3px, -2px); }
+  100% { transform: translate(0, 0); }
+}

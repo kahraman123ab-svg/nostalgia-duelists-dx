@@ -1,0 +1,19 @@
+{
+  "name": "nostalgia-duelists-dx",
+  "main": "index.html",
+  "version": "15.3.0",
+  "description": "Nostalgia Duelists DX: Multiverse Card Arena - PC Edition",
+  "window": {
+    "title": "Nostalgia Duelists DX: Multiverse Card Arena",
+    "icon": "res/mipmap-xxxhdpi-v4/ic_launcher.png",
+    "width": 1280,
+    "height": 720,
+    "min_width": 1024,
+    "min_height": 600,
+    "position": "center",
+    "resizable": true,
+    "fullscreen": false,
+    "frame": true
+  },
+  "chromium-args": "--disable-web-security --allow-file-access-from-files --no-sandbox"
+}

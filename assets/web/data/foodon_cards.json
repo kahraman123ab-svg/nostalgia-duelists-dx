@@ -1,0 +1,6327 @@
+[
+  {
+    "id": "bs_foodon_karin_makunouchi",
+    "code": "BS-FDN-001",
+    "name_en": "Karin MAKUNOUCHI (Fighting Foodons)",
+    "name_tr": "Karin MAKUNOUCHI (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Karin MAKUNOUCHI! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Karin MAKUNOUCHI! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/karin_makunouchi.webp",
+    "fullArt": "assets/cards/foodons/karin_makunouchi.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_pi_tan",
+    "code": "BS-FDN-002",
+    "name_en": "Pi-tan (Fighting Foodons)",
+    "name_tr": "Pi-tan (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Pi-tan! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Pi-tan! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/pi_tan.webp",
+    "fullArt": "assets/cards/foodons/pi_tan.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_zen_makunouchi",
+    "code": "BS-FDN-003",
+    "name_en": "Zen MAKUNOUCHI (Fighting Foodons)",
+    "name_tr": "Zen MAKUNOUCHI (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Zen MAKUNOUCHI! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Zen MAKUNOUCHI! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/zen_makunouchi.webp",
+    "fullArt": "assets/cards/foodons/zen_makunouchi.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_ash",
+    "code": "BS-FDN-004",
+    "name_en": "Ash (Fighting Foodons)",
+    "name_tr": "Ash (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Ash! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Ash! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/ash.webp",
+    "fullArt": "assets/cards/foodons/ash.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_chaaman",
+    "code": "BS-FDN-005",
+    "name_en": "Chaaman (Fighting Foodons)",
+    "name_tr": "Chaaman (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Chaaman! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Chaaman! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/chaaman.webp",
+    "fullArt": "assets/cards/foodons/chaaman.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_haoji",
+    "code": "BS-FDN-006",
+    "name_en": "Haoji (Fighting Foodons)",
+    "name_tr": "Haoji (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Haoji! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Haoji! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/haoji.webp",
+    "fullArt": "assets/cards/foodons/haoji.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_miamia",
+    "code": "BS-FDN-007",
+    "name_en": "Miamia (Fighting Foodons)",
+    "name_tr": "Miamia (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Miamia! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Miamia! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/miamia.webp",
+    "fullArt": "assets/cards/foodons/miamia.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_natsume",
+    "code": "BS-FDN-008",
+    "name_en": "Natsume (Fighting Foodons)",
+    "name_tr": "Natsume (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Natsume! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Natsume! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/natsume.webp",
+    "fullArt": "assets/cards/foodons/natsume.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_tsukiji_makunouchi",
+    "code": "BS-FDN-009",
+    "name_en": "Tsukiji MAKUNOUCHI (Fighting Foodons)",
+    "name_tr": "Tsukiji MAKUNOUCHI (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Tsukiji MAKUNOUCHI! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Tsukiji MAKUNOUCHI! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/tsukiji_makunouchi.webp",
+    "fullArt": "assets/cards/foodons/tsukiji_makunouchi.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_announcer",
+    "code": "BS-FDN-010",
+    "name_en": "Announcer (Fighting Foodons)",
+    "name_tr": "Announcer (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Announcer! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Announcer! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/announcer.webp",
+    "fullArt": "assets/cards/foodons/announcer.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_applegator",
+    "code": "BS-FDN-011",
+    "name_en": "Applegator (Fighting Foodons)",
+    "name_tr": "Applegator (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Applegator! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Applegator! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/applegator.webp",
+    "fullArt": "assets/cards/foodons/applegator.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_barb",
+    "code": "BS-FDN-012",
+    "name_en": "Barb (Fighting Foodons)",
+    "name_tr": "Barb (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Barb! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Barb! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/barb.webp",
+    "fullArt": "assets/cards/foodons/barb.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_bearafooda",
+    "code": "BS-FDN-013",
+    "name_en": "Bearafooda (Fighting Foodons)",
+    "name_tr": "Bearafooda (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Bearafooda! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Bearafooda! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/bearafooda.webp",
+    "fullArt": "assets/cards/foodons/bearafooda.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_beefsteak",
+    "code": "BS-FDN-014",
+    "name_en": "Beefsteak (Fighting Foodons)",
+    "name_tr": "Beefsteak (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Beefsteak! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Beefsteak! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/beefsteak.webp",
+    "fullArt": "assets/cards/foodons/beefsteak.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_boulder_broth",
+    "code": "BS-FDN-015",
+    "name_en": "Boulder Broth (Fighting Foodons)",
+    "name_tr": "Boulder Broth (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Boulder Broth! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Boulder Broth! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/boulder_broth.webp",
+    "fullArt": "assets/cards/foodons/boulder_broth.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_cheeseburger",
+    "code": "BS-FDN-016",
+    "name_en": "Cheeseburger (Fighting Foodons)",
+    "name_tr": "Cheeseburger (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Cheeseburger! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Cheeseburger! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/cheeseburger.webp",
+    "fullArt": "assets/cards/foodons/cheeseburger.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_chet",
+    "code": "BS-FDN-017",
+    "name_en": "Chet (Fighting Foodons)",
+    "name_tr": "Chet (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Chet! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Chet! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/chet.webp",
+    "fullArt": "assets/cards/foodons/chet.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_chili_dog",
+    "code": "BS-FDN-018",
+    "name_en": "Chili Dog (Fighting Foodons)",
+    "name_tr": "Chili Dog (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Chili Dog! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Chili Dog! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/chili_dog.webp",
+    "fullArt": "assets/cards/foodons/chili_dog.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_chowderheads",
+    "code": "BS-FDN-019",
+    "name_en": "Chowderheads (Fighting Foodons)",
+    "name_tr": "Chowderheads (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Chowderheads! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Chowderheads! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/chowderheads.webp",
+    "fullArt": "assets/cards/foodons/chowderheads.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_chu_nyan",
+    "code": "BS-FDN-020",
+    "name_en": "Chu-Nyan (Fighting Foodons)",
+    "name_tr": "Chu-Nyan (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Chu-Nyan! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Chu-Nyan! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/chu_nyan.webp",
+    "fullArt": "assets/cards/foodons/chu_nyan.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_cowboyritto",
+    "code": "BS-FDN-021",
+    "name_en": "Cowboyritto (Fighting Foodons)",
+    "name_tr": "Cowboyritto (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Cowboyritto! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Cowboyritto! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/cowboyritto.webp",
+    "fullArt": "assets/cards/foodons/cowboyritto.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_crab_quake",
+    "code": "BS-FDN-022",
+    "name_en": "Crab Quake (Fighting Foodons)",
+    "name_tr": "Crab Quake (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Crab Quake! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Crab Quake! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/crab_quake.webp",
+    "fullArt": "assets/cards/foodons/crab_quake.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_crock_pop",
+    "code": "BS-FDN-023",
+    "name_en": "Crock Pop (Fighting Foodons)",
+    "name_tr": "Crock Pop (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Crock Pop! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Crock Pop! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/crock_pop.webp",
+    "fullArt": "assets/cards/foodons/crock_pop.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_cue",
+    "code": "BS-FDN-024",
+    "name_en": "Cue (Fighting Foodons)",
+    "name_tr": "Cue (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Cue! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Cue! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/cue.webp",
+    "fullArt": "assets/cards/foodons/cue.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_curry_up",
+    "code": "BS-FDN-025",
+    "name_en": "Curry-Up (Fighting Foodons)",
+    "name_tr": "Curry-Up (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Curry-Up! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Curry-Up! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/curry_up.webp",
+    "fullArt": "assets/cards/foodons/curry_up.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_davy_gravy",
+    "code": "BS-FDN-026",
+    "name_en": "Davy Gravy (Fighting Foodons)",
+    "name_tr": "Davy Gravy (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Davy Gravy! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Davy Gravy! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/davy_gravy.webp",
+    "fullArt": "assets/cards/foodons/davy_gravy.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_devouron",
+    "code": "BS-FDN-027",
+    "name_en": "Devouron (Fighting Foodons)",
+    "name_tr": "Devouron (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Devouron! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Devouron! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/devouron.webp",
+    "fullArt": "assets/cards/foodons/devouron.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_digestor",
+    "code": "BS-FDN-028",
+    "name_en": "Digestor (Fighting Foodons)",
+    "name_tr": "Digestor (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Digestor! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Digestor! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/digestor.webp",
+    "fullArt": "assets/cards/foodons/digestor.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_dim_sumthin_039_blue",
+    "code": "BS-FDN-029",
+    "name_en": "Dim-Sumthin&#039; Blue (Fighting Foodons)",
+    "name_tr": "Dim-Sumthin&#039; Blue (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Dim-Sumthin&#039; Blue! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Dim-Sumthin&#039; Blue! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/dim_sumthin_039_blue.webp",
+    "fullArt": "assets/cards/foodons/dim_sumthin_039_blue.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_dim_sumthin_039_else",
+    "code": "BS-FDN-030",
+    "name_en": "Dim-Sumthin&#039; Else (Fighting Foodons)",
+    "name_tr": "Dim-Sumthin&#039; Else (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Dim-Sumthin&#039; Else! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Dim-Sumthin&#039; Else! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/dim_sumthin_039_else.webp",
+    "fullArt": "assets/cards/foodons/dim_sumthin_039_else.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_dim_sumthin_039_special",
+    "code": "BS-FDN-031",
+    "name_en": "Dim-Sumthin&#039; Special (Fighting Foodons)",
+    "name_tr": "Dim-Sumthin&#039; Special (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Dim-Sumthin&#039; Special! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Dim-Sumthin&#039; Special! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/dim_sumthin_039_special.webp",
+    "fullArt": "assets/cards/foodons/dim_sumthin_039_special.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_dim_sumthin_039_wild",
+    "code": "BS-FDN-032",
+    "name_en": "Dim-Sumthin&#039; Wild (Fighting Foodons)",
+    "name_tr": "Dim-Sumthin&#039; Wild (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Dim-Sumthin&#039; Wild! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Dim-Sumthin&#039; Wild! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/dim_sumthin_039_wild.webp",
+    "fullArt": "assets/cards/foodons/dim_sumthin_039_wild.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_don_cook",
+    "code": "BS-FDN-033",
+    "name_en": "Don Cook (Fighting Foodons)",
+    "name_tr": "Don Cook (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Don Cook! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Don Cook! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/don_cook.webp",
+    "fullArt": "assets/cards/foodons/don_cook.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_doughnasour",
+    "code": "BS-FDN-034",
+    "name_en": "Doughnasour (Fighting Foodons)",
+    "name_tr": "Doughnasour (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Doughnasour! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Doughnasour! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/doughnasour.webp",
+    "fullArt": "assets/cards/foodons/doughnasour.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_doughnut_so",
+    "code": "BS-FDN-035",
+    "name_en": "Doughnut-So (Fighting Foodons)",
+    "name_tr": "Doughnut-So (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Doughnut-So! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Doughnut-So! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/doughnut_so.webp",
+    "fullArt": "assets/cards/foodons/doughnut_so.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_dread_a_lettuce",
+    "code": "BS-FDN-036",
+    "name_en": "Dread-A-Lettuce (Fighting Foodons)",
+    "name_tr": "Dread-A-Lettuce (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Dread-A-Lettuce! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Dread-A-Lettuce! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/dread_a_lettuce.webp",
+    "fullArt": "assets/cards/foodons/dread_a_lettuce.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_e_claire",
+    "code": "BS-FDN-037",
+    "name_en": "E. Claire (Fighting Foodons)",
+    "name_tr": "E. Claire (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi E. Claire! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: E. Claire! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/e_claire.webp",
+    "fullArt": "assets/cards/foodons/e_claire.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_feastivus",
+    "code": "BS-FDN-038",
+    "name_en": "Feastivus (Fighting Foodons)",
+    "name_tr": "Feastivus (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Feastivus! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Feastivus! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/feastivus.webp",
+    "fullArt": "assets/cards/foodons/feastivus.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_flambe",
+    "code": "BS-FDN-039",
+    "name_en": "Flambe (Fighting Foodons)",
+    "name_tr": "Flambe (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Flambe! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Flambe! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/flambe.webp",
+    "fullArt": "assets/cards/foodons/flambe.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_flyin_039_flapjack",
+    "code": "BS-FDN-040",
+    "name_en": "Flyin&#039; Flapjack (Fighting Foodons)",
+    "name_tr": "Flyin&#039; Flapjack (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Flyin&#039; Flapjack! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Flyin&#039; Flapjack! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/flyin_039_flapjack.webp",
+    "fullArt": "assets/cards/foodons/flyin_039_flapjack.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_fowligator",
+    "code": "BS-FDN-041",
+    "name_en": "Fowligator (Fighting Foodons)",
+    "name_tr": "Fowligator (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Fowligator! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Fowligator! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/fowligator.webp",
+    "fullArt": "assets/cards/foodons/fowligator.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_frenchy_le_toast",
+    "code": "BS-FDN-042",
+    "name_en": "Frenchy Le Toast (Fighting Foodons)",
+    "name_tr": "Frenchy Le Toast (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Frenchy Le Toast! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Frenchy Le Toast! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/frenchy_le_toast.webp",
+    "fullArt": "assets/cards/foodons/frenchy_le_toast.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_fruit_punch",
+    "code": "BS-FDN-043",
+    "name_en": "Fruit Punch (Fighting Foodons)",
+    "name_tr": "Fruit Punch (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Fruit Punch! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Fruit Punch! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/fruit_punch.webp",
+    "fullArt": "assets/cards/foodons/fruit_punch.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_fruit_turtle",
+    "code": "BS-FDN-044",
+    "name_en": "Fruit Turtle (Fighting Foodons)",
+    "name_tr": "Fruit Turtle (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Fruit Turtle! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Fruit Turtle! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/fruit_turtle.webp",
+    "fullArt": "assets/cards/foodons/fruit_turtle.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_fry_slinger",
+    "code": "BS-FDN-045",
+    "name_en": "Fry Slinger (Fighting Foodons)",
+    "name_tr": "Fry Slinger (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Fry Slinger! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Fry Slinger! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/fry_slinger.webp",
+    "fullArt": "assets/cards/foodons/fry_slinger.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_gazmacho",
+    "code": "BS-FDN-046",
+    "name_en": "Gazmacho (Fighting Foodons)",
+    "name_tr": "Gazmacho (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Gazmacho! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Gazmacho! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/gazmacho.webp",
+    "fullArt": "assets/cards/foodons/gazmacho.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_gobblebot",
+    "code": "BS-FDN-047",
+    "name_en": "Gobblebot (Fighting Foodons)",
+    "name_tr": "Gobblebot (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Gobblebot! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Gobblebot! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/gobblebot.webp",
+    "fullArt": "assets/cards/foodons/gobblebot.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_grandma_crackers",
+    "code": "BS-FDN-048",
+    "name_en": "Grandma Crackers (Fighting Foodons)",
+    "name_tr": "Grandma Crackers (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Grandma Crackers! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Grandma Crackers! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/grandma_crackers.webp",
+    "fullArt": "assets/cards/foodons/grandma_crackers.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_gravyator",
+    "code": "BS-FDN-049",
+    "name_en": "Gravyator (Fighting Foodons)",
+    "name_tr": "Gravyator (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Gravyator! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Gravyator! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/gravyator.webp",
+    "fullArt": "assets/cards/foodons/gravyator.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_grill",
+    "code": "BS-FDN-050",
+    "name_en": "Grill (Fighting Foodons)",
+    "name_tr": "Grill (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Grill! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Grill! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/grill.webp",
+    "fullArt": "assets/cards/foodons/grill.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_ground_chuck",
+    "code": "BS-FDN-051",
+    "name_en": "Ground Chuck (Fighting Foodons)",
+    "name_tr": "Ground Chuck (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Ground Chuck! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Ground Chuck! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/ground_chuck.webp",
+    "fullArt": "assets/cards/foodons/ground_chuck.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_ham_scam_witch",
+    "code": "BS-FDN-052",
+    "name_en": "Ham Scam-Witch (Fighting Foodons)",
+    "name_tr": "Ham Scam-Witch (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Ham Scam-Witch! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Ham Scam-Witch! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/ham_scam_witch.webp",
+    "fullArt": "assets/cards/foodons/ham_scam_witch.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_hash_bomber",
+    "code": "BS-FDN-053",
+    "name_en": "Hash Bomber (Fighting Foodons)",
+    "name_tr": "Hash Bomber (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Hash Bomber! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Hash Bomber! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/hash_bomber.webp",
+    "fullArt": "assets/cards/foodons/hash_bomber.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_hot_dogger",
+    "code": "BS-FDN-054",
+    "name_en": "Hot Dogger (Fighting Foodons)",
+    "name_tr": "Hot Dogger (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Hot Dogger! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Hot Dogger! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/hot_dogger.webp",
+    "fullArt": "assets/cards/foodons/hot_dogger.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_hungry_the_ate",
+    "code": "BS-FDN-055",
+    "name_en": "Hungry the Ate (Fighting Foodons)",
+    "name_tr": "Hungry the Ate (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Hungry the Ate! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Hungry the Ate! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/hungry_the_ate.webp",
+    "fullArt": "assets/cards/foodons/hungry_the_ate.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_innkeeper",
+    "code": "BS-FDN-056",
+    "name_en": "Innkeeper (Fighting Foodons)",
+    "name_tr": "Innkeeper (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Innkeeper! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Innkeeper! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/innkeeper.webp",
+    "fullArt": "assets/cards/foodons/innkeeper.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_jambalydia",
+    "code": "BS-FDN-057",
+    "name_en": "Jambalydia (Fighting Foodons)",
+    "name_tr": "Jambalydia (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Jambalydia! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Jambalydia! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/jambalydia.webp",
+    "fullArt": "assets/cards/foodons/jambalydia.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_jamburger",
+    "code": "BS-FDN-058",
+    "name_en": "Jamburger (Fighting Foodons)",
+    "name_tr": "Jamburger (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Jamburger! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Jamburger! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/jamburger.webp",
+    "fullArt": "assets/cards/foodons/jamburger.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_jerk_chicken",
+    "code": "BS-FDN-059",
+    "name_en": "Jerk Chicken (Fighting Foodons)",
+    "name_tr": "Jerk Chicken (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Jerk Chicken! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Jerk Chicken! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/jerk_chicken.webp",
+    "fullArt": "assets/cards/foodons/jerk_chicken.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_juice_man",
+    "code": "BS-FDN-060",
+    "name_en": "Juice Man (Fighting Foodons)",
+    "name_tr": "Juice Man (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Juice Man! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Juice Man! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/juice_man.webp",
+    "fullArt": "assets/cards/foodons/juice_man.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_kima",
+    "code": "BS-FDN-061",
+    "name_en": "Kima (Fighting Foodons)",
+    "name_tr": "Kima (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Kima! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Kima! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/kima.webp",
+    "fullArt": "assets/cards/foodons/kima.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_kima",
+    "code": "BS-FDN-062",
+    "name_en": "Kima (Fighting Foodons)",
+    "name_tr": "Kima (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Kima! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Kima! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/kima.webp",
+    "fullArt": "assets/cards/foodons/kima.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_makkuron",
+    "code": "BS-FDN-063",
+    "name_en": "Makkuron (Fighting Foodons)",
+    "name_tr": "Makkuron (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Makkuron! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Makkuron! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/makkuron.webp",
+    "fullArt": "assets/cards/foodons/makkuron.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_masa",
+    "code": "BS-FDN-064",
+    "name_en": "Masa (Fighting Foodons)",
+    "name_tr": "Masa (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Masa! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Masa! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/masa.webp",
+    "fullArt": "assets/cards/foodons/masa.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_ma_tin",
+    "code": "BS-FDN-065",
+    "name_en": "Ma-Tin (Fighting Foodons)",
+    "name_tr": "Ma-Tin (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Ma-Tin! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Ma-Tin! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/ma_tin.webp",
+    "fullArt": "assets/cards/foodons/ma_tin.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_mayor_naise",
+    "code": "BS-FDN-066",
+    "name_en": "Mayor Naise (Fighting Foodons)",
+    "name_tr": "Mayor Naise (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Mayor Naise! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Mayor Naise! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/mayor_naise.webp",
+    "fullArt": "assets/cards/foodons/mayor_naise.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_medium_rare",
+    "code": "BS-FDN-067",
+    "name_en": "Medium Rare (Fighting Foodons)",
+    "name_tr": "Medium Rare (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Medium Rare! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Medium Rare! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/medium_rare.webp",
+    "fullArt": "assets/cards/foodons/medium_rare.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_mouse_special",
+    "code": "BS-FDN-068",
+    "name_en": "Mouse Special (Fighting Foodons)",
+    "name_tr": "Mouse Special (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Mouse Special! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Mouse Special! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/mouse_special.webp",
+    "fullArt": "assets/cards/foodons/mouse_special.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_multiprawn",
+    "code": "BS-FDN-069",
+    "name_en": "Multiprawn (Fighting Foodons)",
+    "name_tr": "Multiprawn (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Multiprawn! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Multiprawn! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/multiprawn.webp",
+    "fullArt": "assets/cards/foodons/multiprawn.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_mussels_marinara",
+    "code": "BS-FDN-070",
+    "name_en": "Mussels MARINARA (Fighting Foodons)",
+    "name_tr": "Mussels MARINARA (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Mussels MARINARA! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Mussels MARINARA! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/mussels_marinara.webp",
+    "fullArt": "assets/cards/foodons/mussels_marinara.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_narrator",
+    "code": "BS-FDN-071",
+    "name_en": "Narrator (Fighting Foodons)",
+    "name_tr": "Narrator (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Narrator! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Narrator! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/narrator.webp",
+    "fullArt": "assets/cards/foodons/narrator.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_noodle_ator",
+    "code": "BS-FDN-072",
+    "name_en": "Noodle-Ator (Fighting Foodons)",
+    "name_tr": "Noodle-Ator (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Noodle-Ator! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Noodle-Ator! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/noodle_ator.webp",
+    "fullArt": "assets/cards/foodons/noodle_ator.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_octopoison",
+    "code": "BS-FDN-073",
+    "name_en": "Octopoison (Fighting Foodons)",
+    "name_tr": "Octopoison (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Octopoison! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Octopoison! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/octopoison.webp",
+    "fullArt": "assets/cards/foodons/octopoison.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_olive",
+    "code": "BS-FDN-074",
+    "name_en": "Olive (Fighting Foodons)",
+    "name_tr": "Olive (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Olive! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Olive! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/olive.webp",
+    "fullArt": "assets/cards/foodons/olive.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_omlessa",
+    "code": "BS-FDN-075",
+    "name_en": "Omlessa (Fighting Foodons)",
+    "name_tr": "Omlessa (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Omlessa! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Omlessa! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/omlessa.webp",
+    "fullArt": "assets/cards/foodons/omlessa.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_palator",
+    "code": "BS-FDN-076",
+    "name_en": "Palator (Fighting Foodons)",
+    "name_tr": "Palator (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Palator! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Palator! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/palator.webp",
+    "fullArt": "assets/cards/foodons/palator.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_pasta_vazoomin",
+    "code": "BS-FDN-077",
+    "name_en": "Pasta Vazoomin (Fighting Foodons)",
+    "name_tr": "Pasta Vazoomin (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Pasta Vazoomin! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Pasta Vazoomin! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/pasta_vazoomin.webp",
+    "fullArt": "assets/cards/foodons/pasta_vazoomin.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_pa_tin",
+    "code": "BS-FDN-078",
+    "name_en": "Pa-Tin (Fighting Foodons)",
+    "name_tr": "Pa-Tin (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Pa-Tin! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Pa-Tin! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/pa_tin.webp",
+    "fullArt": "assets/cards/foodons/pa_tin.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_pilaf",
+    "code": "BS-FDN-079",
+    "name_en": "Pilaf (Fighting Foodons)",
+    "name_tr": "Pilaf (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Pilaf! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Pilaf! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/pilaf.webp",
+    "fullArt": "assets/cards/foodons/pilaf.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_pound_cake",
+    "code": "BS-FDN-080",
+    "name_en": "Pound Cake (Fighting Foodons)",
+    "name_tr": "Pound Cake (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Pound Cake! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Pound Cake! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/pound_cake.webp",
+    "fullArt": "assets/cards/foodons/pound_cake.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_puddington",
+    "code": "BS-FDN-081",
+    "name_en": "Puddington (Fighting Foodons)",
+    "name_tr": "Puddington (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Puddington! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Puddington! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/puddington.webp",
+    "fullArt": "assets/cards/foodons/puddington.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_rapscallion",
+    "code": "BS-FDN-082",
+    "name_en": "Rapscallion (Fighting Foodons)",
+    "name_tr": "Rapscallion (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Rapscallion! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Rapscallion! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/rapscallion.webp",
+    "fullArt": "assets/cards/foodons/rapscallion.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_salvador",
+    "code": "BS-FDN-083",
+    "name_en": "Salvador (Fighting Foodons)",
+    "name_tr": "Salvador (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Salvador! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Salvador! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/salvador.webp",
+    "fullArt": "assets/cards/foodons/salvador.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_scarinara",
+    "code": "BS-FDN-084",
+    "name_en": "Scarinara (Fighting Foodons)",
+    "name_tr": "Scarinara (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Scarinara! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Scarinara! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/scarinara.webp",
+    "fullArt": "assets/cards/foodons/scarinara.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_scraps",
+    "code": "BS-FDN-085",
+    "name_en": "Scraps (Fighting Foodons)",
+    "name_tr": "Scraps (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Scraps! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Scraps! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/scraps.webp",
+    "fullArt": "assets/cards/foodons/scraps.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_screwdle",
+    "code": "BS-FDN-086",
+    "name_en": "Screwdle (Fighting Foodons)",
+    "name_tr": "Screwdle (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Screwdle! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Screwdle! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/screwdle.webp",
+    "fullArt": "assets/cards/foodons/screwdle.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_seafood_impasta",
+    "code": "BS-FDN-087",
+    "name_en": "Seafood Impasta (Fighting Foodons)",
+    "name_tr": "Seafood Impasta (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Seafood Impasta! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Seafood Impasta! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/seafood_impasta.webp",
+    "fullArt": "assets/cards/foodons/seafood_impasta.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_sergeant_side_order",
+    "code": "BS-FDN-088",
+    "name_en": "Sergeant Side-Order (Fighting Foodons)",
+    "name_tr": "Sergeant Side-Order (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Sergeant Side-Order! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Sergeant Side-Order! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/sergeant_side_order.webp",
+    "fullArt": "assets/cards/foodons/sergeant_side_order.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_shakin_039_bacon",
+    "code": "BS-FDN-089",
+    "name_en": "Shakin&#039; Bacon (Fighting Foodons)",
+    "name_tr": "Shakin&#039; Bacon (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Shakin&#039; Bacon! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Shakin&#039; Bacon! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/shakin_039_bacon.webp",
+    "fullArt": "assets/cards/foodons/shakin_039_bacon.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_shark_fin_soup",
+    "code": "BS-FDN-090",
+    "name_en": "Shark-Fin Soup (Fighting Foodons)",
+    "name_tr": "Shark-Fin Soup (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Shark-Fin Soup! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Shark-Fin Soup! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/shark_fin_soup.webp",
+    "fullArt": "assets/cards/foodons/shark_fin_soup.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_shish_ka_beast",
+    "code": "BS-FDN-091",
+    "name_en": "Shish-Ka-Beast (Fighting Foodons)",
+    "name_tr": "Shish-Ka-Beast (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Shish-Ka-Beast! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Shish-Ka-Beast! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/shish_ka_beast.webp",
+    "fullArt": "assets/cards/foodons/shish_ka_beast.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_shrimp_daddy",
+    "code": "BS-FDN-092",
+    "name_en": "Shrimp Daddy (Fighting Foodons)",
+    "name_tr": "Shrimp Daddy (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Shrimp Daddy! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Shrimp Daddy! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/shrimp_daddy.webp",
+    "fullArt": "assets/cards/foodons/shrimp_daddy.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_shrimp_stompura",
+    "code": "BS-FDN-093",
+    "name_en": "Shrimp Stompura (Fighting Foodons)",
+    "name_tr": "Shrimp Stompura (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Shrimp Stompura! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Shrimp Stompura! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/shrimp_stompura.webp",
+    "fullArt": "assets/cards/foodons/shrimp_stompura.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_shuu_might",
+    "code": "BS-FDN-094",
+    "name_en": "Shuu Might (Fighting Foodons)",
+    "name_tr": "Shuu Might (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Shuu Might! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Shuu Might! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/shuu_might.webp",
+    "fullArt": "assets/cards/foodons/shuu_might.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_sir_loin",
+    "code": "BS-FDN-095",
+    "name_en": "Sir Loin (Fighting Foodons)",
+    "name_tr": "Sir Loin (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Sir Loin! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Sir Loin! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/sir_loin.webp",
+    "fullArt": "assets/cards/foodons/sir_loin.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_sizzler",
+    "code": "BS-FDN-096",
+    "name_en": "Sizzler (Fighting Foodons)",
+    "name_tr": "Sizzler (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Sizzler! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Sizzler! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/sizzler.webp",
+    "fullArt": "assets/cards/foodons/sizzler.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_slice",
+    "code": "BS-FDN-097",
+    "name_en": "Slice (Fighting Foodons)",
+    "name_tr": "Slice (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Slice! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Slice! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/slice.webp",
+    "fullArt": "assets/cards/foodons/slice.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_slim_rations",
+    "code": "BS-FDN-098",
+    "name_en": "Slim Rations (Fighting Foodons)",
+    "name_tr": "Slim Rations (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Slim Rations! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Slim Rations! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/slim_rations.webp",
+    "fullArt": "assets/cards/foodons/slim_rations.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_slop_suey",
+    "code": "BS-FDN-099",
+    "name_en": "Slop Suey (Fighting Foodons)",
+    "name_tr": "Slop Suey (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Slop Suey! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Slop Suey! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/slop_suey.webp",
+    "fullArt": "assets/cards/foodons/slop_suey.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_snack_attack",
+    "code": "BS-FDN-100",
+    "name_en": "Snack Attack (Fighting Foodons)",
+    "name_tr": "Snack Attack (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Snack Attack! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Snack Attack! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/snack_attack.webp",
+    "fullArt": "assets/cards/foodons/snack_attack.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_spaghettabout_it",
+    "code": "BS-FDN-101",
+    "name_en": "Spaghettabout-It (Fighting Foodons)",
+    "name_tr": "Spaghettabout-It (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Spaghettabout-It! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Spaghettabout-It! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/spaghettabout_it.webp",
+    "fullArt": "assets/cards/foodons/spaghettabout_it.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_spring_chicken",
+    "code": "BS-FDN-102",
+    "name_en": "Spring Chicken (Fighting Foodons)",
+    "name_tr": "Spring Chicken (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Spring Chicken! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Spring Chicken! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/spring_chicken.webp",
+    "fullArt": "assets/cards/foodons/spring_chicken.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_squid_vicious",
+    "code": "BS-FDN-103",
+    "name_en": "Squid-Vicious (Fighting Foodons)",
+    "name_tr": "Squid-Vicious (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Squid-Vicious! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Squid-Vicious! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/squid_vicious.webp",
+    "fullArt": "assets/cards/foodons/squid_vicious.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_steak_king",
+    "code": "BS-FDN-104",
+    "name_en": "Steak King (Fighting Foodons)",
+    "name_tr": "Steak King (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Steak King! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Steak King! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/steak_king.webp",
+    "fullArt": "assets/cards/foodons/steak_king.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_sushi_ship",
+    "code": "BS-FDN-105",
+    "name_en": "Sushi Ship (Fighting Foodons)",
+    "name_tr": "Sushi Ship (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Sushi Ship! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Sushi Ship! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/sushi_ship.webp",
+    "fullArt": "assets/cards/foodons/sushi_ship.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_swede_demon",
+    "code": "BS-FDN-106",
+    "name_en": "Swede Demon (Fighting Foodons)",
+    "name_tr": "Swede Demon (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Swede Demon! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Swede Demon! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/swede_demon.webp",
+    "fullArt": "assets/cards/foodons/swede_demon.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_tacquito",
+    "code": "BS-FDN-107",
+    "name_en": "Tacquito (Fighting Foodons)",
+    "name_tr": "Tacquito (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Tacquito! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Tacquito! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/tacquito.webp",
+    "fullArt": "assets/cards/foodons/tacquito.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_tank_039_n_039_cheese",
+    "code": "BS-FDN-108",
+    "name_en": "Tank &#039;N&#039; Cheese (Fighting Foodons)",
+    "name_tr": "Tank &#039;N&#039; Cheese (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 9500,
+    "hp": 9500,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9500
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16500
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Tank &#039;N&#039; Cheese! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Tank &#039;N&#039; Cheese! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3000 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3000 BP kazanır.",
+    "art": "assets/cards_art/foodons/tank_039_n_039_cheese.webp",
+    "fullArt": "assets/cards/foodons/tank_039_n_039_cheese.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_tater_tons",
+    "code": "BS-FDN-109",
+    "name_en": "Tater Tons (Fighting Foodons)",
+    "name_tr": "Tater Tons (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 10600,
+    "hp": 10600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 10600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 14100
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17600
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Tater Tons! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Tater Tons! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +3600 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +3600 BP kazanır.",
+    "art": "assets/cards_art/foodons/tater_tons.webp",
+    "fullArt": "assets/cards/foodons/tater_tons.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 3600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_tofurious",
+    "code": "BS-FDN-110",
+    "name_en": "Tofurious (Fighting Foodons)",
+    "name_tr": "Tofurious (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11700,
+    "hp": 11700,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11700
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 18700
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Tofurious! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Tofurious! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4200 BP kazanır.",
+    "art": "assets/cards_art/foodons/tofurious.webp",
+    "fullArt": "assets/cards/foodons/tofurious.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_tureen",
+    "code": "BS-FDN-111",
+    "name_en": "Tureen (Fighting Foodons)",
+    "name_tr": "Tureen (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12800,
+    "hp": 12800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16300
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19800
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Tureen! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Tureen! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +4800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +4800 BP kazanır.",
+    "art": "assets/cards_art/foodons/tureen.webp",
+    "fullArt": "assets/cards/foodons/tureen.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_vegemite",
+    "code": "BS-FDN-112",
+    "name_en": "Vegemite (Fighting Foodons)",
+    "name_tr": "Vegemite (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 13900,
+    "hp": 13900,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13900
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20900
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Vegemite! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Vegemite! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +5400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +5400 BP kazanır.",
+    "art": "assets/cards_art/foodons/vegemite.webp",
+    "fullArt": "assets/cards/foodons/vegemite.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 5400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_village_elder",
+    "code": "BS-FDN-113",
+    "name_en": "Village Elder (Fighting Foodons)",
+    "name_tr": "Village Elder (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 2,
+    "atk": 6200,
+    "hp": 6200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 6200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 9700
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 13200
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Village Elder! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Village Elder! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1200 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1200 BP kazanır.",
+    "art": "assets/cards_art/foodons/village_elder.webp",
+    "fullArt": "assets/cards/foodons/village_elder.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_well_done",
+    "code": "BS-FDN-114",
+    "name_en": "Well Done (Fighting Foodons)",
+    "name_tr": "Well Done (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 7300,
+    "hp": 7300,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 7300
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 10800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 14300
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Well Done! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Well Done! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +1800 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +1800 BP kazanır.",
+    "art": "assets/cards_art/foodons/well_done.webp",
+    "fullArt": "assets/cards/foodons/well_done.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 1800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_foodon_wing_dings",
+    "code": "BS-FDN-115",
+    "name_en": "Wing Dings (Fighting Foodons)",
+    "name_tr": "Wing Dings (Fighting Foodons)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "Fighting Foodons × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Foodon • Culinary Beast",
+    "tribe": "Foodon / Cook Warrior",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 8400,
+    "hp": 8400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 11900
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 15400
+      }
+    ],
+    "symbols": [
+      "YELLOW",
+      "RED"
+    ],
+    "reduction": 2,
+    "lore_tr": "Bistro Recipe / Dövüşçü Yemekler evreninin efsanesi Wing Dings! Meal Ticket (Yemek Bileti) ile canlanıp lezzetli savaş sanatlarıyla sahayı fetheder.",
+    "lore_en": "Fighting Foodons cuisine legend: Wing Dings! Brought to life by Meal Tickets to dominate with culinary martial arts.",
+    "effect_en": "[Meal Ticket / Seasoning Strike] When summoned, heals 1 Life and gains +2400 BP until end of turn.",
+    "effect_tr": "[Yemek Bileti / Baharat Darbesi] Çağrıldığında 1 Can yeniler ve tur sonuna kadar +2400 BP kazanır.",
+    "art": "assets/cards_art/foodons/wing_dings.webp",
+    "fullArt": "assets/cards/foodons/wing_dings.webp",
+    "triggers": [
+      {
+        "action": "HEAL",
+        "value": 1,
+        "trigger": "ON_SUMMON"
+      },
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  }
+]

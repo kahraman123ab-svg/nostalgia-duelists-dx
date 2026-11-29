@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>60 Adet One Piece x Vanguard Orman Irkı Kart Galerisi</title>
+  <style>
+    body {
+      background: #090714;
+      color: #f3f4f6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      padding: 24px;
+    }
+    h1 {
+      text-align: center;
+      color: #fbbf24;
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+    p.sub {
+      text-align: center;
+      color: #94a3b8;
+      font-size: 14px;
+      margin-bottom: 30px;
+    }
+    .race-section {
+      margin-bottom: 40px;
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .race-title {
+      font-size: 20px;
+      font-weight: bold;
+      color: #38bdf8;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #374151;
+      padding-bottom: 8px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 16px;
+    }
+    .card-box {
+      background: #030712;
+      border: 2px solid #fbbf24;
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+      transition: transform 0.2s ease;
+    }
+    .card-box:hover {
+      transform: translateY(-4px) scale(1.02);
+      border-color: #38bdf8;
+    }
+    .card-box img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 4px;
+      border: 1px solid #334155;
+    }
+    .card-name {
+      font-weight: bold;
+      font-size: 13px;
+      color: #fde047;
+      margin: 8px 0 4px 0;
+    }
+    .card-meta {
+      font-size: 11px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <h1>🏴‍☠️ 60 Adet One Piece x Vanguard Orman Irkı Kart Kataloğu</h1>
+  <p class="sub">Yu-Gi-Oh Orman Irkları • One Piece Dinamik Perspektifi • Cardfight!! Vanguard Formatı</p>
+
+  <div id="gallery-container"></div>
+
+  <script src="js/one_piece_vanguard_forest_60.js"></script>
+  <script>
+    const container = document.getElementById("gallery-container");
+    const cards = window.CARDS.filter(c => c.universe === "One Piece x Vanguard");
+
+    const raceGroups = {
+      "Beast (Ogre & Zebra DNA Kabileleri)": cards.filter(c => c.effect_raw.includes("OGRE_ZEBRA")),
+      "Plant (Etobur Orman Korsanları)": cards.filter(c => c.effect_raw.includes("PLANT")),
+      "Insect (Antik Kabuk Gladyatörleri)": cards.filter(c => c.effect_raw.includes("INSECT")),
+      "Beast-Warrior (Mink Elektro Savaşçıları)": cards.filter(c => c.effect_raw.includes("BEAST_WARRIOR")),
+      "Winged Beast (Skypiea Gökyüzü Korsanları)": cards.filter(c => c.effect_raw.includes("WINGED")),
+      "Reptile (Antik Zoan Dinozor & Wyrm)": cards.filter(c => c.effect_raw.includes("REPTILE"))
+    };
+
+    for (const [title, rCards] of Object.entries(raceGroups)) {
+      const sec = document.createElement("div");
+      sec.className = "race-section";
+      sec.innerHTML = `
+        <div class="race-title">🌲 ${title} (${rCards.length} Kart)</div>
+        <div class="grid">
+          ${rCards.map(c => `
+            <div class="card-box">
+              <img src="${c.art}" alt="${c.name_tr}">
+              <div class="card-name">${c.name_tr}</div>
+              <div class="card-meta">Güç: ${c.atk.toLocaleString()} BP | Bedel: ${c.cost}</div>
+            </div>
+          `).join("")}
+        </div>
+      `;
+      container.appendChild(sec);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "pack_name": "Battle Spirits: Connected Battlers Challenger DLC Pack",
+  "version": "1.0.0",
+  "characters": [
+    {
+      "id": "cb_toya",
+      "name": "Toya Nijimiya",
+      "title": "Gate City Reunited Battler",
+      "deck": "Huang Drag Unshell Yellow Aggro",
+      "signature_spirit": "Red Dragon Huang Drag Unshell",
+      "color": "#eab308",
+      "bgm": "bgm_naruto_battle_epic.mp3"
+    },
+    {
+      "id": "cb_yu",
+      "name": "Yuu Shiratori",
+      "title": "Kaihou Academy Ice Empress",
+      "deck": "Ice Machine God Vibrindi Control",
+      "signature_spirit": "Ice Machine God Vibrindi",
+      "color": "#06b6d4",
+      "bgm": "bgm_inazuma_s1.mp3"
+    },
+    {
+      "id": "cb_souji",
+      "name": "Souji Rikudou",
+      "title": "National Grand Master",
+      "deck": "Dark Blade Dragon Core Mill",
+      "signature_spirit": "Dark Blade Dragon",
+      "color": "#a855f7",
+      "bgm": "bgm_toriko_op1.mp3"
+    },
+    {
+      "id": "cb_hiyori",
+      "name": "Hiyori Mitsugu",
+      "title": "Kaimon High Club Captain",
+      "deck": "Forest Giant Core Ramp",
+      "signature_spirit": "Forest of Giant Trees",
+      "color": "#22c55e",
+      "bgm": "bgm_inazuma_s1.mp3"
+    }
+  ]
+}

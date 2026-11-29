@@ -1,0 +1,1237 @@
+[
+  {
+    "id": 82001,
+    "slug": "ss_hades",
+    "code": "BF-SS-01",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Deity / Underworld",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 15000,
+    "def": 15000,
+    "hp": 15000,
+    "crit": 3,
+    "keywords": [
+      "SOULGUARD",
+      "DOUBLE_BREAKER",
+      "PIERCING",
+      "CURSE",
+      "TRIPLE_BREAKER"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Hades, Lord of the Underworld",
+    "name_tr": "Hades, Yeraltı Lordu",
+    "effect_en": "[Call Cost: Pay 4 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 4 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_hades.webp",
+    "fullArt": "assets/cards/saintseiya/ss_hades.webp"
+  },
+  {
+    "id": 82002,
+    "slug": "ss_hypnos",
+    "code": "BF-SS-02",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Deity / Underworld",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 9000,
+    "def": 9000,
+    "hp": 9000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "DOUBLE_BREAKER",
+      "PIERCING",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Hypnos, God of Sleep",
+    "name_tr": "Hypnos, Uyku Tanrısı",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_hypnos.webp",
+    "fullArt": "assets/cards/saintseiya/ss_hypnos.webp"
+  },
+  {
+    "id": 82003,
+    "slug": "ss_thanatos",
+    "code": "BF-SS-03",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Deity / Underworld",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 11000,
+    "def": 8000,
+    "hp": 8000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "DOUBLE_BREAKER",
+      "PIERCING",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Thanatos, God of Death",
+    "name_tr": "Thanatos, Ölüm Tanrısı",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_thanatos.webp",
+    "fullArt": "assets/cards/saintseiya/ss_thanatos.webp"
+  },
+  {
+    "id": 82004,
+    "slug": "ss_pandora",
+    "code": "BF-SS-04",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Underworld / Priestess",
+    "rarity": "EPIC",
+    "cost": 4,
+    "atk": 4000,
+    "def": 5000,
+    "hp": 5000,
+    "crit": 1,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Pandora, Commander of Underworld",
+    "name_tr": "Pandora, Yeraltı Komutanı",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_pandora.webp",
+    "fullArt": "assets/cards/saintseiya/ss_pandora.webp"
+  },
+  {
+    "id": 82005,
+    "slug": "ss_wyvern_rhadamanthys",
+    "code": "BF-SS-05",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 8000,
+    "def": 7000,
+    "hp": 7000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Wyvern Rhadamanthys, Celestial Fierce Star",
+    "name_tr": "Wyvern Rhadamanthys, Göklerin Vahşi Yıldızı",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_wyvern_rhadamanthys.webp",
+    "fullArt": "assets/cards/saintseiya/ss_wyvern_rhadamanthys.webp"
+  },
+  {
+    "id": 82006,
+    "slug": "ss_griffon_minos",
+    "code": "BF-SS-06",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 7500,
+    "def": 7500,
+    "hp": 7500,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Griffon Minos, Celestial Noble Star",
+    "name_tr": "Griffon Minos, Göklerin Asil Yıldızı",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_griffon_minos.webp",
+    "fullArt": "assets/cards/saintseiya/ss_griffon_minos.webp"
+  },
+  {
+    "id": 82007,
+    "slug": "ss_garuda_aiacos",
+    "code": "BF-SS-07",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 8500,
+    "def": 6500,
+    "hp": 6500,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Garuda Aiacos, Celestial Valiant Star",
+    "name_tr": "Garuda Aiacos, Göklerin Cesur Yıldızı",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_garuda_aiacos.webp",
+    "fullArt": "assets/cards/saintseiya/ss_garuda_aiacos.webp"
+  },
+  {
+    "id": 82008,
+    "slug": "ss_pegasus_seiya",
+    "code": "BF-SS-08",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Bronze Saint / Cosmo",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 12000,
+    "def": 10000,
+    "hp": 10000,
+    "crit": 3,
+    "keywords": [
+      "SOULGUARD",
+      "DOUBLE_BREAKER",
+      "PIERCING",
+      "TRIPLE_BREAKER"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Pegasus Seiya (God Cloth)",
+    "name_tr": "Pegasus Seiya (Tanrı Zırhı)",
+    "effect_en": "[Call Cost: Pay 4 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 4 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_pegasus_seiya.webp",
+    "fullArt": "assets/cards/saintseiya/ss_pegasus_seiya.webp"
+  },
+  {
+    "id": 82009,
+    "slug": "ss_dragon_shiryu",
+    "code": "BF-SS-09",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Bronze Saint / Cosmo",
+    "rarity": "EPIC",
+    "cost": 6,
+    "atk": 7500,
+    "def": 8000,
+    "hp": 8000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Dragon Shiryu (Final Cloth)",
+    "name_tr": "Dragon Shiryu (Nihai Zırh)",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_dragon_shiryu.webp",
+    "fullArt": "assets/cards/saintseiya/ss_dragon_shiryu.webp"
+  },
+  {
+    "id": 82010,
+    "slug": "ss_cygnus_hyoga",
+    "code": "BF-SS-10",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Bronze Saint / Cosmo",
+    "rarity": "EPIC",
+    "cost": 6,
+    "atk": 8000,
+    "def": 7000,
+    "hp": 7000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Cygnus Hyoga (Final Cloth)",
+    "name_tr": "Cygnus Hyoga (Nihai Zırh)",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_cygnus_hyoga.webp",
+    "fullArt": "assets/cards/saintseiya/ss_cygnus_hyoga.webp"
+  },
+  {
+    "id": 82011,
+    "slug": "ss_andromeda_shun",
+    "code": "BF-SS-11",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Bronze Saint / Underworld",
+    "rarity": "EPIC",
+    "cost": 5,
+    "atk": 5000,
+    "def": 9000,
+    "hp": 9000,
+    "crit": 1,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Andromeda Shun (Hades Vessel)",
+    "name_tr": "Andromeda Shun (Hades Bedeni)",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_andromeda_shun.webp",
+    "fullArt": "assets/cards/saintseiya/ss_andromeda_shun.webp"
+  },
+  {
+    "id": 82012,
+    "slug": "ss_phoenix_ikki",
+    "code": "BF-SS-12",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Bronze Saint / Cosmo",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 10000,
+    "def": 7000,
+    "hp": 7000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "DOUBLE_BREAKER",
+      "PIERCING"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Phoenix Ikki (Immortal Feather)",
+    "name_tr": "Phoenix Ikki (Ölümsüz Anka)",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_phoenix_ikki.webp",
+    "fullArt": "assets/cards/saintseiya/ss_phoenix_ikki.webp"
+  },
+  {
+    "id": 82013,
+    "slug": "ss_aries_shion",
+    "code": "BF-SS-13",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Gold Saint / Surplice",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 9000,
+    "def": 9000,
+    "hp": 9000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "DOUBLE_BREAKER",
+      "PIERCING"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Aries Shion (Surplice)",
+    "name_tr": "Aries Shion (Surplice Zırhı)",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_aries_shion.webp",
+    "fullArt": "assets/cards/saintseiya/ss_aries_shion.webp"
+  },
+  {
+    "id": 82014,
+    "slug": "ss_gemini_saga",
+    "code": "BF-SS-14",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Gold Saint / Surplice",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 10500,
+    "def": 8500,
+    "hp": 8500,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "DOUBLE_BREAKER",
+      "PIERCING"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Gemini Saga (Surplice)",
+    "name_tr": "Gemini Saga (Surplice Zırhı)",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_gemini_saga.webp",
+    "fullArt": "assets/cards/saintseiya/ss_gemini_saga.webp"
+  },
+  {
+    "id": 82015,
+    "slug": "ss_gemini_kanon",
+    "code": "BF-SS-15",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Gold Saint / Cosmo",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 10000,
+    "def": 9000,
+    "hp": 9000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "DOUBLE_BREAKER",
+      "PIERCING"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Gemini Kanon (Redemption)",
+    "name_tr": "Gemini Kanon (Kefaret)",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_gemini_kanon.webp",
+    "fullArt": "assets/cards/saintseiya/ss_gemini_kanon.webp"
+  },
+  {
+    "id": 82016,
+    "slug": "ss_virgo_shaka",
+    "code": "BF-SS-16",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Gold Saint / Cosmo",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 11000,
+    "def": 11000,
+    "hp": 11000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "DOUBLE_BREAKER",
+      "PIERCING",
+      "TRIPLE_BREAKER"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Virgo Shaka (Araya Consciousness)",
+    "name_tr": "Virgo Shaka (Araya Bilinci)",
+    "effect_en": "[Call Cost: Pay 4 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 4 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_virgo_shaka.webp",
+    "fullArt": "assets/cards/saintseiya/ss_virgo_shaka.webp"
+  },
+  {
+    "id": 82017,
+    "slug": "ss_leo_aiolia",
+    "code": "BF-SS-17",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Gold Saint / Cosmo",
+    "rarity": "EPIC",
+    "cost": 6,
+    "atk": 8500,
+    "def": 7000,
+    "hp": 7000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Leo Aiolia (Lightning Plasma)",
+    "name_tr": "Leo Aiolia (Yıldırım Plazması)",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_leo_aiolia.webp",
+    "fullArt": "assets/cards/saintseiya/ss_leo_aiolia.webp"
+  },
+  {
+    "id": 82018,
+    "slug": "ss_scorpio_milo",
+    "code": "BF-SS-18",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Gold Saint / Cosmo",
+    "rarity": "EPIC",
+    "cost": 6,
+    "atk": 8000,
+    "def": 7500,
+    "hp": 7500,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Scorpio Milo (Scarlet Needle)",
+    "name_tr": "Scorpio Milo (Kızıl İğne)",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_scorpio_milo.webp",
+    "fullArt": "assets/cards/saintseiya/ss_scorpio_milo.webp"
+  },
+  {
+    "id": 82019,
+    "slug": "ss_libra_dohko",
+    "code": "BF-SS-19",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Gold Saint / Cosmo",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 9500,
+    "def": 9500,
+    "hp": 9500,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "DOUBLE_BREAKER",
+      "PIERCING"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Libra Dohko (Rejuvenated Master)",
+    "name_tr": "Libra Dohko (Gençleşen Usta)",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_libra_dohko.webp",
+    "fullArt": "assets/cards/saintseiya/ss_libra_dohko.webp"
+  },
+  {
+    "id": 82020,
+    "slug": "ss_capricorn_shura",
+    "code": "BF-SS-20",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Gold Saint / Surplice",
+    "rarity": "EPIC",
+    "cost": 6,
+    "atk": 8500,
+    "def": 6500,
+    "hp": 6500,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Capricorn Shura (Surplice Excalibur)",
+    "name_tr": "Capricorn Shura (Surplice Excalibur)",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_capricorn_shura.webp",
+    "fullArt": "assets/cards/saintseiya/ss_capricorn_shura.webp"
+  },
+  {
+    "id": 82021,
+    "slug": "ss_aquarius_camus",
+    "code": "BF-SS-21",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Gold Saint / Surplice",
+    "rarity": "EPIC",
+    "cost": 6,
+    "atk": 8000,
+    "def": 7000,
+    "hp": 7000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Aquarius Camus (Surplice Aurora)",
+    "name_tr": "Aquarius Camus (Surplice Aurora)",
+    "effect_en": "[Call Cost: Pay 3 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 3 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_aquarius_camus.webp",
+    "fullArt": "assets/cards/saintseiya/ss_aquarius_camus.webp"
+  },
+  {
+    "id": 82022,
+    "slug": "ss_cancer_deathmask",
+    "code": "BF-SS-22",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Gold Saint / Surplice",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 6500,
+    "def": 6000,
+    "hp": 6000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Cancer Deathmask (Surplice)",
+    "name_tr": "Cancer Deathmask (Surplice Zırhı)",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_cancer_deathmask.webp",
+    "fullArt": "assets/cards/saintseiya/ss_cancer_deathmask.webp"
+  },
+  {
+    "id": 82023,
+    "slug": "ss_pisces_aphrodite",
+    "code": "BF-SS-23",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Gold Saint / Surplice",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 6500,
+    "def": 6000,
+    "hp": 6000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Pisces Aphrodite (Surplice)",
+    "name_tr": "Pisces Aphrodite (Surplice Zırhı)",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_pisces_aphrodite.webp",
+    "fullArt": "assets/cards/saintseiya/ss_pisces_aphrodite.webp"
+  },
+  {
+    "id": 82024,
+    "slug": "ss_papillon_myu",
+    "code": "BF-SS-24",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 7000,
+    "def": 5000,
+    "hp": 5000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Papillon Myu, Celestial Bewitching Star",
+    "name_tr": "Papillon Myu, Büyüleyici Yıldız",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_papillon_myu.webp",
+    "fullArt": "assets/cards/saintseiya/ss_papillon_myu.webp"
+  },
+  {
+    "id": 82025,
+    "slug": "ss_balron_lune",
+    "code": "BF-SS-25",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 6500,
+    "def": 6000,
+    "hp": 6000,
+    "crit": 1,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Balron Lune, Celestial Sagacious Star",
+    "name_tr": "Balron Lune, Bilge Yıldız",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_balron_lune.webp",
+    "fullArt": "assets/cards/saintseiya/ss_balron_lune.webp"
+  },
+  {
+    "id": 82026,
+    "slug": "ss_sphinx_pharaoh",
+    "code": "BF-SS-26",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 6000,
+    "def": 6500,
+    "hp": 6500,
+    "crit": 1,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Sphinx Pharaoh, Celestial Beast Star",
+    "name_tr": "Sphinx Pharaoh, Canavar Yıldızı",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_sphinx_pharaoh.webp",
+    "fullArt": "assets/cards/saintseiya/ss_sphinx_pharaoh.webp"
+  },
+  {
+    "id": 82027,
+    "slug": "ss_acheron_charon",
+    "code": "BF-SS-27",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "COMMON",
+    "cost": 4,
+    "atk": 4500,
+    "def": 5000,
+    "hp": 5000,
+    "crit": 1,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Acheron Charon, Celestial Intermediary Star",
+    "name_tr": "Acheron Charon, Sandalcı",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_acheron_charon.webp",
+    "fullArt": "assets/cards/saintseiya/ss_acheron_charon.webp"
+  },
+  {
+    "id": 82028,
+    "slug": "ss_harpy_valentine",
+    "code": "BF-SS-28",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 6500,
+    "def": 5500,
+    "hp": 5500,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Harpy Valentine, Celestial Weeping Star",
+    "name_tr": "Harpy Valentine, Ağlayan Yıldız",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_harpy_valentine.webp",
+    "fullArt": "assets/cards/saintseiya/ss_harpy_valentine.webp"
+  },
+  {
+    "id": 82029,
+    "slug": "ss_alraune_queen",
+    "code": "BF-SS-29",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "COMMON",
+    "cost": 5,
+    "atk": 6000,
+    "def": 5000,
+    "hp": 5000,
+    "crit": 1,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Alraune Queen, Terrestrial Demon Star",
+    "name_tr": "Alraune Queen, İblis Yıldızı",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_alraune_queen.webp",
+    "fullArt": "assets/cards/saintseiya/ss_alraune_queen.webp"
+  },
+  {
+    "id": 82030,
+    "slug": "ss_basilisk_sylphid",
+    "code": "BF-SS-30",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "COMMON",
+    "cost": 5,
+    "atk": 6000,
+    "def": 5000,
+    "hp": 5000,
+    "crit": 1,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Basilisk Sylphid, Terrestrial Robbing Star",
+    "name_tr": "Basilisk Sylphid, Hırsız Yıldız",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_basilisk_sylphid.webp",
+    "fullArt": "assets/cards/saintseiya/ss_basilisk_sylphid.webp"
+  },
+  {
+    "id": 82031,
+    "slug": "ss_minotauros_gordon",
+    "code": "BF-SS-31",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "COMMON",
+    "cost": 5,
+    "atk": 7000,
+    "def": 4500,
+    "hp": 4500,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Minotauros Gordon, Terrestrial Running Star",
+    "name_tr": "Minotauros Gordon, Boğa Yıldızı",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_minotauros_gordon.webp",
+    "fullArt": "assets/cards/saintseiya/ss_minotauros_gordon.webp"
+  },
+  {
+    "id": 82032,
+    "slug": "ss_deep_niobe",
+    "code": "BF-SS-32",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "COMMON",
+    "cost": 4,
+    "atk": 5000,
+    "def": 4000,
+    "hp": 4000,
+    "crit": 1,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Deep Niobe, Terrestrial Darkness Star",
+    "name_tr": "Deep Niobe, Karanlık Yıldız",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_deep_niobe.webp",
+    "fullArt": "assets/cards/saintseiya/ss_deep_niobe.webp"
+  },
+  {
+    "id": 82033,
+    "slug": "ss_frog_zelos",
+    "code": "BF-SS-33",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "COMMON",
+    "cost": 3,
+    "atk": 3000,
+    "def": 3000,
+    "hp": 3000,
+    "crit": 1,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Frog Zelos, Terrestrial Grotesque Star",
+    "name_tr": "Frog Zelos, Garip Yıldız",
+    "effect_en": "[Call Cost: Pay 1 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 1 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_frog_zelos.webp",
+    "fullArt": "assets/cards/saintseiya/ss_frog_zelos.webp"
+  },
+  {
+    "id": 82034,
+    "slug": "ss_cyclops_giganto",
+    "code": "BF-SS-34",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Specter / Underworld",
+    "rarity": "COMMON",
+    "cost": 4,
+    "atk": 5500,
+    "def": 4500,
+    "hp": 4500,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "CURSE"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_SUMMON",
+        "action": "DEBUFF_ALL_ENEMIES",
+        "val": 1500,
+        "text": "[Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF."
+      }
+    ],
+    "name_en": "Cyclops Giganto, Terrestrial Violence Star",
+    "name_tr": "Cyclops Giganto, Şiddet Yıldızı",
+    "effect_en": "[Call Cost: Pay 2 gauge & Put top card of your deck into its soul] [Soulguard] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "effect_tr": "[Çağrı Bedeli: 2 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Call Cost] Put 1 card from your drop zone into its soul. [Hades Underworld] All enemy units lose 1500 ATK/DEF.",
+    "art": "assets/cards_art/saintseiya/ss_cyclops_giganto.webp",
+    "fullArt": "assets/cards/saintseiya/ss_cyclops_giganto.webp"
+  },
+  {
+    "id": 82035,
+    "slug": "ss_athena",
+    "code": "BF-SS-35",
+    "faction": "BUDDYFIGHT",
+    "universe": "Saint Seiya: Hades Chapter",
+    "world": "Darkness Dragon World / Hero World",
+    "type": "CREATURE",
+    "subtype": "Monster / Saint",
+    "tribe": "Deity / Sanctuary",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 8000,
+    "def": 12000,
+    "hp": 12000,
+    "crit": 2,
+    "keywords": [
+      "SOULGUARD",
+      "DOUBLE_BREAKER",
+      "PIERCING",
+      "TRIPLE_BREAKER"
+    ],
+    "abilities": [
+      {
+        "trigger": "ON_ATTACK",
+        "action": "BUFF_SELF",
+        "atk": 2000,
+        "text": "[Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn."
+      }
+    ],
+    "name_en": "Goddess Athena (Saori Kido)",
+    "name_tr": "Tanrıça Athena (Saori Kido)",
+    "effect_en": "[Call Cost: Pay 4 gauge & Put top card of your deck into its soul] [Soulguard] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "effect_tr": "[Çağrı Bedeli: 4 gauge öde & destenin en üstündeki kartı ruhuna koy] [Soulguard / Ruh Kalkanı] [Cosmo Burn: 7th Sense] When this unit attacks, it gains +2000 ATK and [Piercing] until end of turn.",
+    "art": "assets/cards_art/saintseiya/ss_athena.webp",
+    "fullArt": "assets/cards/saintseiya/ss_athena.webp"
+  }
+]

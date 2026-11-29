@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <script>
+  window.onerror = function(msg, url, line, col, error) {
+    console.error("Global Error Caught:", msg, "at", url, line);
+    // Prevent white screen: auto unfreeze UI
+    if (window.UI_DUEL && window.UI_DUEL.cancelSelection) {
+      window.UI_DUEL.cancelSelection();
+    }
+    return false;
+  };
+</script>
+
+  <meta charset="UTF-8">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, viewport-fit=cover">
+  <title>Crossover TCG game</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/retro.css">
+  <link rel="stylesheet" href="css/apk_mobile.css">
+  <link rel="stylesheet" href="css/climate_nexus_style.css">
+  <link rel="stylesheet" href="css/thunder_frame_10s.css">
+  <link rel="stylesheet" href="css/bsc_authentic_playmat.css">
+  <script src="js/bsc_switch_fps_controller.js"></script>
+  <script src="js/bsc_level_up_animator.js"></script>
+  
+  <script src="js/vanguard_power_burst_engine.js"></script>
+  <link rel="stylesheet" href="css/bsc_90deg_and_zoom.css">
+  <script src="js/bsc_direct_card_click.js"></script>
+  <script src="js/universal_custom_universe_cards.js"></script>
+  <script src="js/one_piece_vanguard_forest_60.js"></script>
+  
+  <script src="js/glass_shatter_fx_engine.js"></script>
+  <link rel="stylesheet" href="css/crossover_40_visions.css">
+  <link rel="stylesheet" href="css/digivolution_vfx.css">
+  <link rel="stylesheet" href="css/crossover_cinematic_animations.css">
+  <link rel=stylesheet href=assets/holo_css/cards.css>
+</head>
+<body class="promo-hd-on">
+  <div id="apk-boot-overlay">
+    <div class="apk-boot-card">
+      <div class="apk-boot-title">◆ NOSTALGIA DUELISTS DX ◆</div>
+      <div class="apk-boot-sub">126,763 Official Cards • 17 TCG Worlds • Offline APK Engine</div>
+      
+      <!-- Modern Animated Soccer Pitch Loading Progress Bar -->
+      <div class="soccer-pitch-container">
+        <!-- Goal Net Left -->
+        <div class="goal-net goal-net-left"></div>
+        
+        <!-- Pitch Field -->
+        <div class="soccer-pitch-field">
+          <div class="pitch-line pitch-center-circle"></div>
+          <div class="pitch-line pitch-center-line"></div>
+          <div class="pitch-line pitch-penalty-box-left"></div>
+          <div class="pitch-line pitch-penalty-box-right"></div>
+          
+          <!-- Green Aura / Laser Trail behind the ball -->
+          <div id="ball-trail" class="ball-laser-trail"></div>
+          
+          <!-- Advancing Soccer Ball -->
+          <div id="loading-soccer-ball" class="soccer-ball-actor">
+            <div class="ball-aura-glow"></div>
+            <div class="ball-sphere">⚽</div>
+          </div>
+        </div>
+        
+        <!-- Goal Net Right -->
+        <div class="goal-net goal-net-right"></div>
+      </div>
+      
+      <div id="apk-boot-status" class="apk-boot-status">Kart arşivi açılıyor...</div>
+    </div>
+  </div>
+
+  <canvas id="fx-canvas"></canvas>
+  <div id="motion-layer"></div>
+
+  <div id="app-root">
+    <header class="top-nav">
+      <div class="nav-brand" onclick="window.APP&&window.APP.navigate('hub')">
+        <span class="brand-gem">◆</span>
+        <span class="brand-title">CROSSOVER TCG GAME</span>
+      </div>
+
+      <nav class="nav-links">
+        <button class="nav-btn active" data-route="hub" data-i18n="navHub" onclick="window.APP.navigate('hub')">KARARGÂH</button>
+        <button class="nav-btn" data-route="campaign" data-i18n="navCampaign" onclick="window.APP.navigate('campaign')">KULE</button>
+        <button class="nav-btn" data-route="quick" data-i18n="navQuickDuel" onclick="window.APP.navigate('quick')">DÜELLO</button>
+        <button class="nav-btn" data-route="decks" data-i18n="navDeckBuilder" onclick="window.APP.navigate('decks')">DESTE</button>
+        <button class="nav-btn" data-route="codex" data-i18n="navCodex" onclick="window.APP.navigate('codex')">KART ARŞİVİ</button>
+        <button class="nav-btn" data-route="packs" data-i18n="navPacks" onclick="window.APP.navigate('packs')">PAKET</button>
+        <button class="nav-btn" data-route="achievements" data-i18n="navAchievements" onclick="window.APP.navigate('achievements')">BAŞARIM</button>
+      </nav>
+
+      <div class="nav-status">
+        <span id="fps-badge" class="fps-pill">60 FPS • APK OFFLINE</span>
+        <span id="top-vdisk" class="res-pill" title="Offline Cache & Save Transfer" onclick="window.APK_TOOLS&&window.APK_TOOLS.openModal('cache')" style="cursor:pointer;">💾 CACHE</span>
+        <span id="top-gold" class="res-pill">🪙 800</span>
+        <span id="top-dust" class="res-pill">✨ 400</span>
+        <span id="top-packs" class="res-pill">📦 3</span>
+        <span id="top-col" class="res-pill">📚 ...</span>
+        <button class="px-btn px-btn-xs" data-i18n="langBtn" onclick="window.APP.toggleLang()">TR / EN</button>
+        <button class="px-btn px-btn-xs" onclick="window.APP.openSettings()">⚙</button>
+      </div>
+    </header>
+
+    <div id="vdisk-warn-banner" class="vdisk-banner" style="display:none;"></div>
+    <main id="main-view"></main>
+  </div>
+
+  <div id="modal-root"></div>
+
+  <script src="data/meta_bundle.js"></script>
+  <script src="js/climate_nexus_engine.js"></script>
+  <script src="js/thunder_frame_engine.js"></script>
+  <script src="js/apk_boot.js"></script>
+  <script src="js/dark_pentagram_engine.js"></script>
+  <script src="js/token_mechanic_engine.js"></script>
+  <script src="js/minikago_voice_quotes.js"></script>
+  <script src="js/ultra_cinematic_vfx_engine.js"></script>
+  <script src="js/ai_deck_architect_500.js"></script>
+  <script src="js/agent_match_bridge.js"></script>
+  <script src="js/arena_agent_live_companion.js"></script>
+  <script src="js/story_visual_novel_engine.js"></script>
+  <script src="js/nintendo_switch_vfx_engine.js"></script>
+  <script src="js/battle_jukebox_controller.js"></script>
+  <script src="js/universal_anime_audio_bridge.js"></script>
+  <script src="js/universal_60k_rules_db.js"></script>
+  <script src="js/universal_semantic_gameplay_resolver.js"></script>
+  <script src="js/universal_kinetic_card_motion_engine.js"></script>
+  <script src="js/vfs_expansion_bridge.js"></script>
+  <script src="js/anime_triad_battle_engine.js"></script>
+  <script src="js/crossover_40_visions_engine.js"></script>
+  <script src="js/digivolution_hyper_animator.js"></script>
+  <script src="js/crossover_cinematic_fx.js"></script>
+  <script src="js/fashion_and_colossus_boss_engine.js"></script>
+  <script src="js/buddyfight_sleeve_gallery.js"></script>
+  <script src="js/three.min.js"></script>
+  <script src="js/multiverse_3d_engine.js"></script>
+  <script src="js/story_live2d_shop_engine.js"></script>
+  <script src="js/multiverse_mechanics_master_170.js"></script>
+  <script src="js/universal_multiverse_evolution_matrix.js"></script>
+  <script src="js/rules_battle_spirits_150.js"></script>
+  <script src="js/rules_duel_masters_150.js"></script>
+  <script src="js/rules_buddyfight_150.js"></script>
+  <script src="js/rules_digimon_pokemon_150.js"></script>
+  <script src="js/rules_ygo_vanguard_150.js"></script>
+  <script src="js/rules_sports_anime_150.js"></script>
+  <script src="js/rules_sports_anime_100_per_universe.js"></script>
+  <script src="js/universal_parallax_mechanics_bridge.js"></script>
+  <script src="js/rules_shonen_multiverse_751_900.js"></script>
+  <script src="js/rules_settings_audio_graphics_901_1000.js"></script>
+</body>
+</html>
+  <link rel="stylesheet" href="css/ui_rock_solid.css">
