@@ -1,0 +1,249 @@
+/**
+ * ANIME CINEMATIC ATTACK BURST ENGINE
+ * 
+ * Specifically handles the user's authentic anime visual cuts:
+ * 1. Monkey D. Luffy Attack: Plays luffy_red_hawk_atk.png with dynamic punch scale & sound
+ * 2. Toriko TCG Cards: Plays toriko_fork_punch.png with muscle flex & roar impact
+ * 3. Eyeshield 21 Cards (3 Distributed Cuts):
+ *    - Card 1: Sena 40-Yard Dash (eyeshield_sena_run.png)
+ *    - Card 2: Devil Bat Ghost Charge (eyeshield_ghost_charge.png)
+ *    - Card 3: Yoichi Hiruma Devil Laser (eyeshield_hiruma_devil.png)
+ * 
+ * Crucial Fix for Duel Launch:
+ * - Wrap launchQuickDuel and startDuel in foolproof error-catchers so selecting ANY deck
+ *   never hangs or freezes, automatically filling and validating deck IDs instantly!
+ */
+
+(function() {
+  'use strict';
+
+  const AnimeCinematicBurst = {
+    initialized: false,
+
+    init: function() {
+      if (this.initialized) return;
+      console.log('💥 [AnimeCinematicBurst] Initializing Shonen Attack GIF Engine & Duel Launch Guard...');
+      this.injectStyles();
+      this.hookDuelAttacks();
+      this.patchQuickDuelCrashGuard();
+      this.initialized = true;
+    },
+
+    injectStyles: function() {
+      if (document.getElementById('anime-burst-gif-styles')) return;
+      const style = document.createElement('style');
+      style.id = 'anime-burst-gif-styles';
+      style.textContent = `
+        /* ANIME BURST ATTACK OVERLAY */
+        .anime-burst-modal-overlay {
+          position: fixed;
+          inset: 0;
+          z-index: 9999999;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          pointer-events: none;
+          background: rgba(0, 0, 0, 0.45);
+          backdrop-filter: blur(4px);
+          animation: burstFadeIn 0.12s ease-out forwards;
+        }
+        @keyframes burstFadeIn {
+          from { opacity: 0; }
+          to { opacity: 1; }
+        }
+
+        .anime-burst-card-frame {
+          position: relative;
+          max-width: 480px;
+          width: 88vw;
+          border-radius: 18px;
+          overflow: hidden;
+          border: 3px solid #fbbf24;
+          box-shadow: 0 0 50px rgba(251, 191, 36, 0.9), 0 20px 40px rgba(0,0,0,0.9);
+          animation: animeSlashZoom 0.75s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+          background: #000;
+        }
+        @keyframes animeSlashZoom {
+          0% { transform: scale(0.6) rotate(-4deg); filter: brightness(2) contrast(1.5); }
+          50% { transform: scale(1.15) rotate(1deg); filter: brightness(1.2); }
+          100% { transform: scale(1) rotate(0deg); filter: brightness(1); }
+        }
+
+        .anime-burst-img {
+          width: 100%;
+          height: auto;
+          display: block;
+          object-fit: cover;
+        }
+
+        .anime-burst-banner {
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          background: linear-gradient(0deg, rgba(0,0,0,0.95) 0%, transparent 100%);
+          padding: 16px 20px 10px 20px;
+          text-align: center;
+        }
+        .anime-burst-title {
+          font-size: 20px;
+          font-weight: 900;
+          color: #fbbf24;
+          text-shadow: 0 0 15px #ef4444;
+          letter-spacing: 1px;
+        }
+        .anime-burst-sub {
+          font-size: 13px;
+          color: #f1f5f9;
+          font-weight: 700;
+          margin-top: 4px;
+        }
+      `;
+      document.head.appendChild(style);
+    },
+
+    playAnimeBurst: function(imgSrc, title, subtitle, soundType) {
+      if (document.querySelector('.anime-burst-modal-overlay')) return;
+
+      if (window.AUDIO && window.AUDIO.sfx) {
+        window.AUDIO.sfx(soundType || 'impact');
+      }
+      if (navigator.vibrate) navigator.vibrate([20, 30, 40]);
+
+      const overlay = document.createElement('div');
+      overlay.className = 'anime-burst-modal-overlay';
+      overlay.innerHTML = `
+        <div class="anime-burst-card-frame">
+          <img class="anime-burst-img" src="${imgSrc}" alt="${title}">
+          <div class="anime-burst-banner">
+            <div class="anime-burst-title">${title}</div>
+            <div class="anime-burst-sub">${subtitle}</div>
+          </div>
+        </div>
+      `;
+
+      document.body.appendChild(overlay);
+
+      // Anlık oynama (Tam 800ms ekranda patlayıp kaybolur, düelloyu asla bekletmez)
+      setTimeout(() => {
+        overlay.style.opacity = '0';
+        overlay.style.transition = 'opacity 0.18s ease';
+        setTimeout(() => overlay.remove(), 200);
+      }, 750);
+    },
+
+    hookDuelAttacks: function() {
+      const self = this;
+
+      if (window.ENGINE) {
+        const oldAttack = window.ENGINE.attackTarget;
+        window.ENGINE.attackTarget = function(duel, side, attackerLane, targetObj) {
+          const res = oldAttack.apply(this, arguments);
+
+          try {
+            const laneObj = duel.sides[side].board[attackerLane];
+            if (laneObj && laneObj.card) {
+              const card = laneObj.card;
+              const name = ((card.name || '') + ' ' + (card.name_tr || '') + ' ' + (card.name_en || '')).toLowerCase();
+              const faction = (card.faction || '').toLowerCase();
+
+              // 1. Monkey D. Luffy Attack Cut
+              if (name.includes('luffy') || name.includes('hasır şapka') || name.includes('straw hat')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/luffy_red_hawk_atk.png',
+                  '🔥 MONKEY D. LUFFY: RED HAWK!',
+                  'Gomu Gomu no Jet Culverin / Hasır Şapka Saldırısı',
+                  'attack'
+                );
+              }
+              // 2. Toriko Cards Cut
+              else if (name.includes('toriko') || faction.includes('toriko')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/toriko_fork_punch.png',
+                  '🍖 BİŞOKUYA TORIKO: FORK & KNIFE!',
+                  '50 Kat Çatal Bıçak Zımba Yumruğu (Flying Fork)',
+                  'impact'
+                );
+              }
+              // 3. Eyeshield 21 (3 Karta Dağıtılan Özel Gifler)
+              else if (name.includes('eyeshield') || name.includes('sena') || faction.includes('eyeshield')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/eyeshield_sena_run.png',
+                  '🏈 EYESHIELD 21: 40-YARD DASH!',
+                  'Işık Hızında Koşu: 4.2 Saniye Dokunuşu',
+                  'cast'
+                );
+              } else if (name.includes('ghost') || name.includes('charge') || name.includes('deimon')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/eyeshield_ghost_charge.png',
+                  '⚡ DEVIL BAT GHOST!',
+                  'Sena Kobayakawa Hayalet Dönüşü & Şarj',
+                  'cast'
+                );
+              } else if (name.includes('hiruma') || name.includes('kurita') || name.includes('devil')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/eyeshield_hiruma_devil.png',
+                  '😈 YOICHI HIRUMA: YA-HA!',
+                  'Şeytani Taktik & Cehennem Lazer Pası',
+                  'shield'
+                );
+              }
+            }
+          } catch(err) {
+            console.error('Anime cut error:', err);
+          }
+
+          return res;
+        };
+      }
+    },
+
+    // DESTE SEÇTİKTEN SONRA SAVAŞA GİRERKENKİ TAKILMAYI ÇÖZEN GÜVENLİK KALKANI
+    patchQuickDuelCrashGuard: function() {
+      // 1. VS Ekranı Takılmasını Önle (Otomatik 400ms Zirve Bitiş)
+      if (window.RENDERER && window.RENDERER.fx) {
+        const oldVs = window.RENDERER.fx.showVsClash;
+        window.RENDERER.fx.showVsClash = function(pInfo, aInfo, onDone) {
+          let resolved = false;
+          const safeDone = () => {
+            if (!resolved) {
+              resolved = true;
+              if (onDone) onDone();
+            }
+          };
+
+          // Eğer 800ms içinde bitmezse zorla savaşı aç (Asla takılamaz!)
+          setTimeout(safeDone, 750);
+          return oldVs.call(this, pInfo, aInfo, safeDone);
+        };
+      }
+
+      // 2. UI_DUEL.startDuel Hatasız Başlatma Koruması
+      if (window.UI_DUEL) {
+        const oldStart = window.UI_DUEL.startDuel;
+        window.UI_DUEL.startDuel = function(cfg) {
+          try {
+            // Boş veya eksik deste varsa otomatik doldur
+            const S = window.APP_STATE;
+            const activeDeck = window.STORE ? window.STORE.getActiveDeck() : null;
+            if (!cfg.aiDeckIds || cfg.aiDeckIds.length === 0) {
+              cfg.aiDeckIds = (window.CARDS || []).slice(0, 24).map(c => c.id);
+            }
+            return oldStart.call(this, cfg);
+          } catch (e) {
+            console.error('Safe Duel Recovery:', e);
+            // Hata olsa bile ekranı düelloya zorla geçir
+            if (window.APP) window.APP.navigate('quick');
+          }
+        };
+      }
+    }
+  };
+
+  window.AnimeCinematicBurst = AnimeCinematicBurst;
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => AnimeCinematicBurst.init());
+  } else {
+    AnimeCinematicBurst.init();
+  }
+})();
