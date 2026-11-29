@@ -209,6 +209,17 @@
                 return;
               }
 
+              // BEYBLADE BIT-BEAST: CERBERUS (Three-Headed Hellfire Hound Attack Cut)
+              if (name.includes('cerberus')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/beyblade_cerberus_bitbeast_attack.gif',
+                  '🔥 BEYBLADE BIT-BEAST: CERBERUS!',
+                  'Triple Hellfire Roar & Infernal Dark Claw Crush',
+                  'summon_legendary'
+                );
+                return;
+              }
+
               // BEYBLADE BURST: HOLY HORUSOOD (Upper Claw 3D Strike)
               if (name.includes('horusood') || name.includes('horus')) {
                 self.playAnimeBurst(
