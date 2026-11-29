@@ -209,6 +209,17 @@
                 return;
               }
 
+              // BEYBLADE BIT-BEAST: ZEUS (Qwen Studio AI Generated Ultra Cutscene)
+              if (name.includes('zeus')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/beyblade_zeus_bitbeast_attack.gif',
+                  '⚡ BEYBLADE BIT-BEAST: ZEUS!',
+                  'Divine Lightning Tempest & Celestial Judgement Strike',
+                  'summon_legendary'
+                );
+                return;
+              }
+
               // 0. Apollon Bit Beast Beyblade Attack Cut
               if (name.includes('apollon') || name.includes('apollo') || name.includes('sol blaze') || faction.includes('beyblade')) {
                 self.playAnimeBurst(
