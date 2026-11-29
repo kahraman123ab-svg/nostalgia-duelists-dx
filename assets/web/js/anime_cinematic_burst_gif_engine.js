@@ -147,6 +147,17 @@
               const name = ((card.name || '') + ' ' + (card.name_tr || '') + ' ' + (card.name_en || '')).toLowerCase();
               const faction = (card.faction || '').toLowerCase();
 
+              // Vanguard: Black Rose Musketeer, Verneri Attack Cut (Hugging Face SVD Generated)
+              if (name.includes('verneri') || name.includes('musketeer') || name.includes('black rose') || name.includes('neo nectar') || faction.includes('vanguard')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/verneri_musketeer_attack.gif',
+                  '🌹 BLACK ROSE MUSKETEER, VERNERI!',
+                  'Imperishable Thorn Rapier Thrust (GB1 Musketeer Strike)',
+                  'attack_impact'
+                );
+                return;
+              }
+
               // 0. Apollon Bit Beast Beyblade Attack Cut
               if (name.includes('apollon') || name.includes('apollo') || name.includes('sol blaze') || faction.includes('beyblade')) {
                 self.playAnimeBurst(
