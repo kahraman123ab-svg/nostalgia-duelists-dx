@@ -209,13 +209,13 @@
                 return;
               }
 
-              // BEYBLADE BIT-BEAST: OROCHI PIRATE (Electric Lightning Serpent Attack)
+                            // BEYBLADE BIT-BEAST: OROCHI PIRATE (Electric Lightning Serpent Attack)
               if (name.includes('orochi')) {
                 self.playAnimeBurst(
                   'assets/anime_gifs/beyblade_orochi_pirate_attack.gif',
                   '⚡ BEYBLADE BIT-BEAST: OROCHI PIRATE!',
                   'Ocean Lightning Fangs & Seven-Headed Sea Serpent Roar',
-                  'summon_legendary'
+                  'assets/audio/sfx_orochi_lightning_roar.mp3'
                 );
                 return;
               }
