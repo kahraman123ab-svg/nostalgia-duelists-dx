@@ -3,13 +3,14 @@
  * Modeled 1:1 after Nintendo Switch "Battle Spirits CrossOver" Deck & Shop Interface
  * 
  * Features:
+ * - PROMINENT FULL-BODY/PORTRAIT KATSUYA FUMI (勝谷フミ - Card Garden 店長) standing beside the showcase!
  * - 6 Battle Spirits Elements: RED (Kızıl), PURPLE (Mor), GREEN (Yeşil), WHITE (Beyaz), YELLOW (Sarı), BLUE (Mavi)
  * - Official High-Res Cropped Element Core Gems & Card Frames from Bandai BS Saga
  * - Interactive Switch-Style Deckbuilder / Vitrine View:
  *   * Big Card Focus on the Left with Gold Filigree Frame (Deck Edit mode - デッキ編集)
  *   * Dual Row Grid Showcase on the Right (ZR Filter, Card Count x01, x02, x03)
  *   * Dynamic Element Filter classifying all 130,000 cards across all 6 universes
- *   * Live2D Interactive Katsuya Fumi (Breath, Head-Tilt, Pointer tracking)
+ *   * Live2D Interactive Katsuya Fumi (Breath, Head-Tilt, Pointer tracking, Voice Greeting)
  */
 
 (function() {
@@ -43,7 +44,7 @@
       name: 'GREEN (緑 - Doğa & Sürat)',
       symbol: '🍃',
       color: '#10b981',
-      glow: 'rgba(16, 185, 129, 0.6)',
+      glow: 'rgba(168, 85, 247, 0.6)',
       gem: 'assets/elements/green_gem.png',
       cardSample: 'assets/elements/green_card.png',
       subtext: 'Hızlı Core Hızlanması, Yorulma/Exhaust, Ağaç & Böcek',
@@ -131,7 +132,7 @@
           display: flex;
           align-items: center;
           justify-content: space-between;
-          padding: 8px 18px;
+          padding: 10px 20px;
           border-bottom: 2px solid #38bdf8;
         }
         .switch-header-left {
@@ -167,7 +168,59 @@
           color: #f1f5f9;
         }
 
-        /* 6 BATTLE SPIRITS ELEMENT BAR WITH CROPPED GEMS */
+        /* FULL BANNER WITH LIVE2D CLERK KATSUYA FUMI PROMINENTLY VISIBLE */
+        .crossover-shopkeeper-stage {
+          background: radial-gradient(circle at 20% 50%, #1e1b4b 0%, #0b1120 70%);
+          display: flex;
+          align-items: center;
+          gap: 24px;
+          padding: 16px 24px;
+          border-bottom: 2px solid rgba(251, 191, 36, 0.4);
+          position: relative;
+          overflow: hidden;
+        }
+        .shopkeeper-avatar-box {
+          position: relative;
+          width: 140px;
+          height: 190px;
+          flex-shrink: 0;
+          cursor: pointer;
+          perspective: 600px;
+        }
+        .shopkeeper-full-img {
+          width: 100%;
+          height: 100%;
+          object-fit: contain;
+          object-position: bottom center;
+          filter: drop-shadow(0 10px 20px rgba(0,0,0,0.8));
+          transition: transform 0.12s ease;
+          transform-origin: bottom center;
+        }
+        .shopkeeper-dialogue-wrap {
+          flex: 1;
+          background: rgba(15, 23, 42, 0.85);
+          border: 1px solid #38bdf8;
+          border-radius: 12px;
+          padding: 14px 18px;
+          box-shadow: 0 8px 25px rgba(0,0,0,0.5), inset 0 0 15px rgba(56, 189, 248, 0.15);
+        }
+        .shopkeeper-name-tag {
+          font-size: 14px;
+          font-weight: 900;
+          color: #38bdf8;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          margin-bottom: 6px;
+        }
+        .shopkeeper-bubble-p {
+          font-size: 13.5px;
+          color: #f1f5f9;
+          line-height: 1.5;
+          margin: 0;
+        }
+
+        /* 6 BATTLE SPIRITS ELEMENT TABS BAR */
         .bs-element-tabs-bar {
           display: flex;
           background: #0f172a;
@@ -222,7 +275,7 @@
           color: #94a3b8;
         }
 
-        /* MAIN VITRINE STAGE: SPLIT VIEW (LEFT: BIG FOCUS CARD, RIGHT: MULTI-ROW SHOWCASE) */
+        /* MAIN VITRINE STAGE: SPLIT VIEW */
         .crossover-vitrine-body {
           display: flex;
           gap: 20px;
@@ -278,7 +331,7 @@
           color: #cbd5e1;
         }
 
-        /* RIGHT SHOWCASE: DUAL ROW GRID WITH REAL COUNTS (x01, x02, x03) */
+        /* RIGHT SHOWCASE: DUAL ROW GRID */
         .crossover-grid-section {
           flex: 1;
           display: flex;
@@ -353,38 +406,7 @@
           padding: 1px 4px;
         }
 
-        /* CLERK MINI CORNER (KATSUYA FUMI LIVE2D) */
-        .shopkeeper-dock-bar {
-          background: #090d16;
-          border-top: 1px solid rgba(255, 255, 255, 0.1);
-          padding: 12px 18px;
-          display: flex;
-          align-items: center;
-          gap: 16px;
-        }
-        .dock-clerk-thumb-wrap {
-          width: 58px;
-          height: 58px;
-          border-radius: 50%;
-          overflow: hidden;
-          border: 2px solid #fbbf24;
-          box-shadow: 0 0 12px rgba(251, 191, 36, 0.5);
-          cursor: pointer;
-          flex-shrink: 0;
-        }
-        .dock-clerk-thumb-wrap img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-          object-position: top center;
-        }
-        .dock-speech-bubble {
-          font-size: 13px;
-          color: #e2e8f0;
-          line-height: 1.4;
-        }
-
-        /* BOTTOM CONSOLE CONTROLLER BAR (Y, X, B, A, L, R) */
+        /* SWITCH CONTROLLER ACTION BAR */
         .switch-footer-controller {
           background: #020617;
           border-top: 2px solid #1e293b;
@@ -418,17 +440,46 @@
     bindPointerTracking: function() {
       const self = this;
       document.addEventListener('pointermove', function(e) {
-        const wrap = document.querySelector('.big-card-golden-frame');
-        if (!wrap) return;
-        const rect = wrap.getBoundingClientRect();
-        const dx = (e.clientX - (rect.left + rect.width / 2)) / 30;
-        const dy = (e.clientY - (rect.top + rect.height / 2)) / 30;
-        wrap.style.transform = `perspective(800px) rotateY(${dx.toFixed(2)}deg) rotateX(${-dy.toFixed(2)}deg)`;
+        // Track for Katsuya Fumi avatar
+        const img = document.querySelector('.shopkeeper-full-img');
+        if (img) {
+          const rect = img.getBoundingClientRect();
+          const dx = (e.clientX - (rect.left + rect.width / 2)) / 40;
+          const dy = (e.clientY - (rect.top + rect.height / 2)) / 40;
+          img.style.transform = `perspective(600px) rotateY(${dx.toFixed(2)}deg) rotateX(${-dy.toFixed(2)}deg)`;
+        }
       }, { passive: true });
+
+      // Click on Fumi for speech and animation
+      document.addEventListener('click', function(e) {
+        const wrap = e.target.closest('.shopkeeper-avatar-box');
+        if (!wrap) return;
+        if (window.AUDIO && window.AUDIO.sfx) window.AUDIO.sfx('chime');
+        if (navigator.vibrate) navigator.vibrate([20, 30, 20]);
+        const bubble = document.getElementById('shopkeeperBubbleText');
+        if (bubble) {
+          const lines = [
+            "Haftanın özel kartlarını incelemek ister misin? Seçtiğin kartın 3D prizması çok güçlü!",
+            "Bugün şansın yüksek görünüyor! Yeni bir paket açıp efsanevi bir kart yakalayabilirsin!",
+            "Card Garden'a her zaman beklerim! Hangi dünyaya ait desteyi güçlendirmek istersin?"
+          ];
+          bubble.textContent = lines[Math.floor(Math.random() * lines.length)];
+        }
+      });
     },
 
     startInteractiveMotionLoop: function() {
-      // Loop for smooth breath and subtle ambient lighting
+      const self = this;
+      function loop() {
+        self.activeClerk.breathAngle += 0.04;
+        const breathY = Math.sin(self.activeClerk.breathAngle) * 3;
+        const img = document.querySelector('.shopkeeper-full-img');
+        if (img && !img.style.transform.includes('rotate')) {
+          img.style.transform = `translateY(${breathY.toFixed(2)}px)`;
+        }
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
     },
 
     selectElement: function(elementId) {
@@ -436,12 +487,10 @@
       if (window.AUDIO && window.AUDIO.sfx) window.AUDIO.sfx('chime');
       if (window.TactileHaptics) window.TactileHaptics.triggerElementHaptic(elementId);
       
-      // Update UI tabs
       document.querySelectorAll('.bs-element-tab').forEach(t => {
         t.classList.toggle('active', t.getAttribute('data-elem') === elementId);
       });
 
-      // Filter and render cards for this element
       this.renderElementCardsGrid(elementId);
     },
 
@@ -467,14 +516,12 @@
       }
     },
 
-    // 130.000 kartı 6 elemente dinamik olarak bölüştürme motoru
     renderElementCardsGrid: function(elementId) {
       const gridContainer = document.getElementById('crossoverGridRows');
       if (!gridContainer) return;
 
       const elem = ELEMENTS.find(e => e.id === elementId) || ELEMENTS[0];
 
-      // Universe örnek kartları ve dinamik element eşleştirmesi
       const sampleCards = [
         {
           name: `${elem.id.toUpperCase()} Ultimate Dragon`,
@@ -542,7 +589,6 @@
         }
       ];
 
-      // Otomatik olarak ilk kartı sol ekrana yansıt
       this.selectCard(sampleCards[0]);
 
       gridContainer.innerHTML = `
@@ -582,6 +628,21 @@
             <div class="switch-header-right">
               <div><span class="switch-btn-tag">ZR</span> フィルター検索</div>
               <div>検索結果: <strong style="color: #38bdf8;">130,000</strong></div>
+            </div>
+          </div>
+
+          <!-- PROMINENT VISUAL NOVEL CLERK: KATSUYA FUMI -->
+          <div class="crossover-shopkeeper-stage">
+            <div class="shopkeeper-avatar-box" title="Katsuya Fumi'ye dokun!">
+              <img class="shopkeeper-full-img" src="assets/characters/fumi_card_garden_shopkeeper.png" alt="Katsuya Fumi">
+            </div>
+            <div class="shopkeeper-dialogue-wrap">
+              <div class="shopkeeper-name-tag">
+                <span>🏪</span> Katsuya Fumi (勝谷フミ - Card Garden 店長)
+              </div>
+              <p class="shopkeeper-bubble-p" id="shopkeeperBubbleText">
+                "Card Garden dükkanıma hoş geldin Battler! Aşağıdaki 6 element mücevherine dokunarak evrendeki 130.000 kartı element bazında filtreleyebilirsin! Tıkladığın her kart sol tarafta Switch altın çerçevesiyle 3D olarak sergilenir!"
+              </p>
             </div>
           </div>
 
@@ -628,16 +689,6 @@
               <div class="crossover-dual-row-grid" id="crossoverGridRows">
                 <!-- Dynamically populated via renderElementCardsGrid -->
               </div>
-            </div>
-          </div>
-
-          <!-- LIVE2D KATSUYA FUMI DOCK BAR -->
-          <div class="shopkeeper-dock-bar">
-            <div class="dock-clerk-thumb-wrap" onclick="if(window.AUDIO)window.AUDIO.sfx('chime');" title="Katsuya Fumi">
-              <img src="assets/characters/fumi_card_garden_shopkeeper.png" alt="Fumi">
-            </div>
-            <div class="dock-speech-bubble">
-              <strong style="color: #38bdf8;">Katsuya Fumi (Card Garden):</strong> "Yukarıdaki 6 element mücevherine dokunarak evrendeki 130.000 kartı element bazında filtreleyebilirsin! Tıkladığın her kart sol tarafta Switch altın çerçevesiyle 3D olarak sergilenir!"
             </div>
           </div>
 
