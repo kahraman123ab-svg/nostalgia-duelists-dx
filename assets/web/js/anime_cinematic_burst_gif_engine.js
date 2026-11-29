@@ -209,6 +209,17 @@
                 return;
               }
 
+              // BEYBLADE BIT-BEAST: OROCHI PIRATE (Electric Lightning Serpent Attack)
+              if (name.includes('orochi')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/beyblade_orochi_pirate_attack.gif',
+                  '⚡ BEYBLADE BIT-BEAST: OROCHI PIRATE!',
+                  'Ocean Lightning Fangs & Seven-Headed Sea Serpent Roar',
+                  'summon_legendary'
+                );
+                return;
+              }
+
               // BEYBLADE BIT-BEAST: CERBERUS (Three-Headed Hellfire Hound Attack Cut)
               if (name.includes('cerberus')) {
                 self.playAnimeBurst(
