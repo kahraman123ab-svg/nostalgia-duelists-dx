@@ -147,14 +147,65 @@
               const name = ((card.name || '') + ' ' + (card.name_tr || '') + ' ' + (card.name_en || '')).toLowerCase();
               const faction = (card.faction || '').toLowerCase();
 
-              // Vanguard: Black Rose Musketeer, Verneri Attack Cut (Hugging Face SVD Generated)
-              if (name.includes('verneri') || name.includes('musketeer') || name.includes('black rose') || name.includes('neo nectar') || faction.includes('vanguard')) {
-                self.playAnimeBurst(
-                  'assets/anime_gifs/verneri_musketeer_attack.gif',
-                  '🌹 BLACK ROSE MUSKETEER, VERNERI!',
-                  'Imperishable Thorn Rapier Thrust (GB1 Musketeer Strike)',
-                  'attack_impact'
-                );
+              // CUSTOM ANIME ATTACK CUTSCENES FOR REQUESTED CARDS (Cutout-accurate GIF breakouts)
+              if (name.includes('gara') || name.includes('craftsman')) {
+                self.playAnimeBurst('assets/anime_gifs/bf_gara_craftsman_attack.gif', '⚙️ SUSPICIOUS CRAFTSMAN, GARA!', 'Tinker Dagger Slice & Field Penetration Buff', 'attack_impact');
+                return;
+              }
+              if (name.includes('copperajah')) {
+                self.playAnimeBurst('assets/anime_gifs/poke_copperajah_v_attack.gif', '🐘 COPPERAJAH V!', 'Adamantine Press & Colossal Wrack Down (180 DMG)', 'summon_legendary');
+                return;
+              }
+              if (name.includes('randy') || name.includes('roselle')) {
+                self.playAnimeBurst('assets/anime_gifs/vg_roselle_randy_attack.gif', '🌹 ROSELLE MUSKETEER, RANDY!', 'Floral Carbine Quickdraw & Rose Petal Blast', 'attack_impact');
+                return;
+              }
+              if (name.includes('erdre') || name.includes('light formation')) {
+                self.playAnimeBurst('assets/anime_gifs/vg_erdre_liberator_attack.gif', '🛡️ LIGHT FORMATION LIBERATOR, ERDRE!', 'Gold Paladin Sacred Barrier (Sentinel Absolute Block)', 'summon_legendary');
+                return;
+              }
+              if (name.includes('asael') || name.includes('forceful therapy')) {
+                self.playAnimeBurst('assets/anime_gifs/vg_asael_forceful_therapy_attack.gif', '💉 FORCEFUL THERAPY, ASAEL!', 'Mega Needle Injection Strike (Obedient Healing)', 'attack_impact');
+                return;
+              }
+              if (name.includes('tender pigeon') || name.includes('pigeon')) {
+                self.playAnimeBurst('assets/anime_gifs/vg_tender_pigeon_attack.gif', '🕊️ TENDER PIGEON!', 'Angel Feather Radiant Wing Gale (+2000 Power Flutter)', 'attack_impact');
+                return;
+              }
+              if (name.includes('gorgas') || name.includes('c·gorgas')) {
+                self.playAnimeBurst('assets/anime_gifs/bf_chaos_gorgas_attack.gif', '⚡ C・GORGAS (CHAOS MAGE)!', 'Purple Dark Plasma Shockwave (Gooaaa AAA!!)', 'summon_legendary');
+                return;
+              }
+              if (name.includes('furious unicorn') || name.includes('unicorn')) {
+                self.playAnimeBurst('assets/anime_gifs/bf_furious_unicorn_attack.gif', '🦄 FURIOUS UNICORN!', 'Legend World Horn Charge (Piercing Penetrate Strike)', 'attack_impact');
+                return;
+              }
+              if (name.includes('sharpedo')) {
+                self.playAnimeBurst('assets/anime_gifs/poke_sharpedo_attack.gif', '🦈 SHARPEDO (BRUTAL SHARK)!', '75 MPH Aqua Jet Headbutt (Iron Crunching Jaws)', 'attack_impact');
+                return;
+              }
+              if (name.includes('astraeus') || name.includes('phantom star')) {
+                self.playAnimeBurst('assets/anime_gifs/bf_astraeus_attack.gif', '✨ DEITY OF PHANTOM STAR, ASTRAEUS!', 'Olympus Celestial Star Ray (Astral Nova Blast)', 'summon_legendary');
+                return;
+              }
+              if (name.includes('dusknoir')) {
+                self.playAnimeBurst('assets/anime_gifs/poke_dusknoir_attack.gif', '👻 DUSKNOIR (REAPER PORTAL)!', 'Shadow Void: Spooky Pain Pellets Counter Burst', 'attack_impact');
+                return;
+              }
+              if (name.includes('beltran')) {
+                self.playAnimeBurst('assets/anime_gifs/bf_beltran_attack.gif', '📖 DRAGON KNIGHT, BELTRAN!', 'Ancient Dragon Tome Inscription (Dual Gauge Slash)', 'attack_impact');
+                return;
+              }
+              if (name.includes('ranmaru')) {
+                self.playAnimeBurst('assets/anime_gifs/bf_ranmaru_attack.gif', '⚔️ DRAGON KNIGHT, RANMARU!', 'Purple Dragon Samurai Katana Flash (Immaturity Slash)', 'attack_impact');
+                return;
+              }
+              if (name.includes('byakuya') && !name.includes('kuchiki')) {
+                self.playAnimeBurst('assets/anime_gifs/vg_byakuya_attack.gif', '🥷 NANOMACHINE NINJA, BYAKUYA!', 'Shadow Dive: Nanomachine Shuriken & Twin Katana Arts', 'attack_impact');
+                return;
+              }
+              if (name.includes('verneri')) {
+                self.playAnimeBurst('assets/anime_gifs/vg_black_rose_musketeer_verneri_attack.gif', '🌹 BLACK ROSE MUSKETEER, VERNERI!', 'Imperishable Thorn Rapier Thrust (GB1 Musketeer Strike)', 'attack_impact');
                 return;
               }
 
