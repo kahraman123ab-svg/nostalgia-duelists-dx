@@ -147,6 +147,15 @@
               const name = ((card.name || '') + ' ' + (card.name_tr || '') + ' ' + (card.name_en || '')).toLowerCase();
               const faction = (card.faction || '').toLowerCase();
 
+              // 0. Apollon Bit Beast Beyblade Attack Cut
+              if (name.includes('apollon') || name.includes('apollo') || name.includes('sol blaze') || faction.includes('beyblade')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/apollon_bitbeast_3d_attack.gif',
+                  '☀️ BEYBLADE BIT-BEAST: APOLLON!',
+                  'Güneş Kuşu Kutsal Pençe & Kanat Saldırısı (Solar Strike)',
+                  'summon_legendary'
+                );
+              }
               // 1. Monkey D. Luffy Attack Cut
               if (name.includes('luffy') || name.includes('hasır şapka') || name.includes('straw hat')) {
                 self.playAnimeBurst(
