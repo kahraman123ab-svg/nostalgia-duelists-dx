@@ -434,6 +434,7 @@
     selectElement: function(elementId) {
       this.selectedElement = elementId;
       if (window.AUDIO && window.AUDIO.sfx) window.AUDIO.sfx('chime');
+      if (window.TactileHaptics) window.TactileHaptics.triggerElementHaptic(elementId);
       
       // Update UI tabs
       document.querySelectorAll('.bs-element-tab').forEach(t => {
