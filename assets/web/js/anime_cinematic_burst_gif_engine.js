@@ -209,6 +209,17 @@
                 return;
               }
 
+              // BEYBLADE BURST: HOLY HORUSOOD (Upper Claw 3D Strike)
+              if (name.includes('horusood') || name.includes('horus')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/bb_holy_horusood_attack.gif',
+                  '🦅 BEYBLADE BURST: HOLY HORUSOOD!',
+                  'Upper Claw: Golden Falcon 3D Talon Dive & Wind Vortex',
+                  'summon_legendary'
+                );
+                return;
+              }
+
               // BEYBLADE BIT-BEAST: ZEUS (Qwen Studio AI Generated Ultra Cutscene)
               if (name.includes('zeus')) {
                 self.playAnimeBurst(
