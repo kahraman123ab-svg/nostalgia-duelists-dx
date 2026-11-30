@@ -736,7 +736,7 @@
       };
       el.addEventListener("click", finish);
       const spd = (window.APP_STATE && window.APP_STATE.settings.animSpeed) || 1;
-      setTimeout(finish, Math.max(850, 1450 / spd));
+      setTimeout(finish, 400);
     }
 
     flyCoreGems(fromTarget, toTarget, count = 1, opts = {}) {

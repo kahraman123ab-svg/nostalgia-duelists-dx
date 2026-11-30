@@ -155,20 +155,29 @@
   }
 
   function saveAndLaunchDuel() {
-    // 1. Deste 20 karttan azsa otomatik tamamla ki kural hatası vermesin
     if (draftCardIds.length < 20) {
       autoFill();
     }
     saveDeck(true);
-    // 2. Doğrudan Hızlı Düello sayfasına ve savaşa geç
-    if (window.APP && window.APP.navigate) {
-      window.APP.navigate("quick");
+    const activeDeck = window.STORE.getActiveDeck();
+    const pDeck = (activeDeck && activeDeck.cardIds && activeDeck.cardIds.length >= 10) 
+      ? activeDeck.cardIds.slice() 
+      : draftCardIds.slice();
+
+    document.body.classList.add("in-duel");
+    if (window.UI_DUEL && window.UI_DUEL.startDuel) {
+      window.UI_DUEL.startDuel({
+        playerDeckIds: pDeck,
+        aiName: "ARENA DUEL MASTER",
+        aiDeckIds: pDeck.slice(),
+        aiFaction: (activeDeck && activeDeck.faction) || "BATTLE_SPIRITS",
+        aiHp: 100,
+        difficulty: "normal",
+        bossObj: null
+      });
+    } else if (window.UI_CAMPAIGN && window.UI_CAMPAIGN.launchQuick) {
+      window.UI_CAMPAIGN.launchQuick();
     }
-    setTimeout(() => {
-      if (window.UI_CAMPAIGN && window.UI_CAMPAIGN.launchQuick) {
-        window.UI_CAMPAIGN.launchQuick();
-      }
-    }, 150);
   }
 
   function saveDeck(setActive = true) {
@@ -560,6 +569,8 @@
   window.UI_DECKS = {
     render,
     loadDeck,
+    selectDeck: loadDeck,
+    startDuelWithActiveDeck: saveAndLaunchDuel,
     addCard,
     removeCard,
     autoFill,
