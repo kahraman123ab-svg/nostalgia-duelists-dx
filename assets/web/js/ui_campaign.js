@@ -18,6 +18,12 @@
   }
 
   function launchQuickDuel() {
+    // FORCE CLEAR & TRANSITION: Savaş alanını anında öne al, Quick Duel panelini yok et
+    const rootEl = document.getElementById("main-view");
+    if (rootEl) {
+      rootEl.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100vh;color:#38bdf8;font-weight:900;font-size:24px;">⚔️ ARENA YÜKLENİYOR...</div>';
+    }
+    document.body.classList.add("in-duel");
     try {
       window.AUDIO.sfx("click");
       

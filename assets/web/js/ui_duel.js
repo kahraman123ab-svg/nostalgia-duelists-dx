@@ -1738,6 +1738,14 @@ function onMoveCore(laneIdx, delta) {
   }
 
   function render() {
+    try {
+      _renderInternal();
+    } catch (err) {
+      console.error('Safe Render Recovery:', err);
+    }
+  }
+
+  function _renderInternal() {
     if (window.ULTRA_CINEMATIC_ENGINE && duel) { window.ULTRA_CINEMATIC_ENGINE.updateAdaptiveOst(duel); }
 
     const root = document.getElementById("main-view");
@@ -2034,8 +2042,8 @@ function onMoveCore(laneIdx, delta) {
           <div class="bsc-top-actions">
             <button class="px-btn px-btn-xs" onclick="window.UI_DUEL.toggleLog()" title="${T("combatLog")}">📜<span class="bf-btn-text"> ${T("combatLog")}</span></button>
             <button class="px-btn px-btn-xs" onclick="window.APP.openSettings()" title="Settings">⚙</button>
-            <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#581c87,#1e1b4b);color:#f43f5e;border:1px solid #ef4444;margin-right:4px;font-weight:bold;box-shadow:0 0 10px rgba(239,68,68,0.5);" onclick="window.UI_DUEL.triggerPentagramManual()" <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#1e1b4b,#4338ca);color:#38bdf8;border:1px solid #38bdf8;margin-right:4px;font-weight:bold;" onclick="if(window.AGENT_MATCH_BRIDGE)window.AGENT_MATCH_BRIDGE.showMatchReviewModal()" <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;border:1px solid #38bdf8;margin-right:4px;font-weight:bold;box-shadow:0 0 10px rgba(56,189,248,0.5);" onclick="if(window.ARENA_AGENT_COMPANION)window.ARENA_AGENT_COMPANION.openAgentChatModal()" title="Arena Ajanı ile Canlı Sohbet ve Geri Bildirim">💬 AJAN</button>
-            title="10 Dakikalık Maç Hafızası ve Yapay Zeka Karşı Analizi">🧠 HAFIZA</button>
+            <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#1e1b4b,#4338ca);color:#38bdf8;border:1px solid #38bdf8;margin-right:4px;font-weight:bold;" onclick="if(window.AGENT_MATCH_BRIDGE)window.AGENT_MATCH_BRIDGE.showMatchReviewModal()" title="10 Dakikalık Maç Hafızası ve Yapay Zeka Karşı Analizi">🧠 HAFIZA</button>
+            <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;border:1px solid #38bdf8;margin-right:4px;font-weight:bold;box-shadow:0 0 10px rgba(56,189,248,0.5);" onclick="if(window.ARENA_AGENT_COMPANION)window.ARENA_AGENT_COMPANION.openAgentChatModal()" title="Arena Ajanı ile Canlı Sohbet ve Geri Bildirim">💬 AJAN</button>
             <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#581c87,#1e1b4b);color:#f43f5e;border:1px solid #ef4444;margin-right:4px;font-weight:bold;box-shadow:0 0 10px rgba(239,68,68,0.5);" onclick="window.UI_DUEL.triggerPentagramManual()" title="Kara Beşgen Mührü (Zeref Uyanışı)">⭐ BEŞGEN</button>
             <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#6366f1,#8b5cf6);color:#fff;border:1px solid #c084fc;margin-right:4px;" onclick="window.UI_DUEL.cyclePlaymat()" title="Oyun Alanı / Mat Değiştir">🎨 MAT</button>
             <button class="px-btn px-btn-xs px-btn-danger" onclick="window.UI_DUEL.onSurrender()" title="${T("surrender")}">🏳️<span class="bf-btn-text"> ${T("surrender")}</span></button>

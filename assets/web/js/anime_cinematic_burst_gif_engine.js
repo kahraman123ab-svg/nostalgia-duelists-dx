@@ -414,8 +414,10 @@
             return oldStart.call(this, cfg);
           } catch (e) {
             console.error('Safe Duel Recovery:', e);
-            // Hata olsa bile ekranı düelloya zorla geçir
-            if (window.APP) window.APP.navigate('quick');
+            // Hata olsa bile asla quick paneline geri dönme, düello tahtasını çiz!
+            if (window.UI_DUEL && window.UI_DUEL.render) {
+              window.UI_DUEL.render();
+            }
           }
         };
       }
