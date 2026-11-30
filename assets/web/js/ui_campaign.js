@@ -64,12 +64,12 @@
         deck.push(randCard ? randCard.id : (window.CARDS[0] ? window.CARDS[0].id : 1));
       }
       const aiHp = quickDiff === "hard" ? 120 : (quickDiff === "normal" ? 100 : 90);
+      const finalAiDeck = aiDeckCards.length >= 10 ? aiDeckCards : deck;
       window.UI_DUEL.startDuel({
         aiName: aiDeckName,
-        aiDeckIds: aiDeckCards.length >= 10 ? aiDeckCards : deck,
+        aiDeckIds: finalAiDeck,
         aiFaction: quickFaction,
         aiHp,
-        aiDeckIds: deck,
         difficulty: quickDiff,
         bossObj: null,
       });

@@ -64,8 +64,14 @@
       ? activeDeck.cardIds 
       : (window.STARTER_DECKS && window.STARTER_DECKS[0] ? window.STARTER_DECKS[0].cardIds : []);
     
-    // Safety check: if pDeck contains valid card IDs
-    if (!pDeck || pDeck.length === 0) {
+    // Safety check: if pDeck contains valid card IDs or is too small
+    if (!pDeck || !Array.isArray(pDeck) || pDeck.length < 15) {
+      const fallback = (window.CARDS || []).slice(0, 24).map(c => c.id);
+      pDeck = pDeck && pDeck.length ? pDeck.concat(fallback.slice(0, Math.max(0, 24 - pDeck.length))) : fallback;
+    }
+    // Make sure all IDs exist in CARDS_BY_ID
+    pDeck = pDeck.filter(id => window.CARDS_BY_ID[id] || window.CARDS_BY_ID[String(id)] || window.CARDS_BY_ID[Number(id)]);
+    if (pDeck.length < 10) {
       pDeck = (window.CARDS || []).slice(0, 24).map(c => c.id);
     }
 
@@ -127,25 +133,32 @@
     const pAce = (pDeck || []).map(id => window.CARDS_BY_ID[id]).find(c => c && ["MYTHIC", "LEGENDARY", "EPIC"].includes(c.rarity))
       || (duel.sides.player.buddyCard);
     const aAce = duel.bossObj || duel.sides.ai.buddyCard;
-    window.RENDERER.fx.showVsClash(
-      {
-        name: "CROSSOVER BATTLER",
-        sub: (activeDeck && activeDeck.name) || "ALL-STAR DECK",
-        art: pAce ? (pAce.fullArt || pAce.art) : "",
-        remoteArt: pAce ? (pAce.remoteFullArt || pAce.remoteArt) : "",
-      },
-      {
-        name: duel.aiName,
-        sub: (window.STORE.FACTIONS.find(f => f.id === duel.aiFaction) || {}).name || duel.aiFaction,
-        art: aAce ? (aAce.art || aAce.fullArt) : "",
-        remoteArt: aAce ? (aAce.remoteArt || aAce.fullArt) : "",
-      },
-      () => {
-        if (duel && !duel.winner) {
-          window.RENDERER.fx.showPhaseSweep("BATTLE START!", `TURN 1 • MAIN STEP`, "#00e5a8");
+    try {
+      window.RENDERER.fx.showVsClash(
+        {
+          name: "CROSSOVER BATTLER",
+          sub: (activeDeck && activeDeck.name) || "ALL-STAR DECK",
+          art: pAce ? (pAce.fullArt || pAce.art) : "",
+          remoteArt: pAce ? (pAce.remoteFullArt || pAce.remoteArt) : "",
+        },
+        {
+          name: duel.aiName || "AI RIVAL",
+          sub: (window.STORE.FACTIONS.find(f => f.id === duel.aiFaction) || {}).name || duel.aiFaction || "CROSSOVER",
+          art: aAce ? (aAce.art || aAce.fullArt) : "",
+          remoteArt: aAce ? (aAce.remoteArt || aAce.fullArt) : "",
+        },
+        () => {
+          if (duel && !duel.winner) {
+            window.RENDERER.fx.showPhaseSweep("BATTLE START!", `TURN 1 • MAIN STEP`, "#00e5a8");
+          }
         }
+      );
+    } catch(errVs) {
+      console.warn("VS Clash skipped safely:", errVs);
+      if (duel && !duel.winner) {
+        window.RENDERER.fx.showPhaseSweep("BATTLE START!", `TURN 1 • MAIN STEP`, "#00e5a8");
       }
-    );
+    }
   }
 
   function elForLane(side, laneIdx) {

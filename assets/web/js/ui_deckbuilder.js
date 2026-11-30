@@ -151,6 +151,23 @@
     render();
   }
 
+  function saveAndLaunchDuel() {
+    // 1. Deste 20 karttan azsa otomatik tamamla ki kural hatası vermesin
+    if (draftCardIds.length < 20) {
+      autoFill();
+    }
+    saveDeck(true);
+    // 2. Doğrudan Hızlı Düello sayfasına ve savaşa geç
+    if (window.APP && window.APP.navigate) {
+      window.APP.navigate("quick");
+    }
+    setTimeout(() => {
+      if (window.UI_CAMPAIGN && window.UI_CAMPAIGN.launchQuick) {
+        window.UI_CAMPAIGN.launchQuick();
+      }
+    }, 150);
+  }
+
   function saveDeck(setActive = false) {
     if (draftCardIds.length < 20 || draftCardIds.length > 200) {
       window.AUDIO.sfx("error");
@@ -526,9 +543,14 @@
                   <span class="dl-qty">x${qty}</span>
                 </div>`).join("")}
             </div>
-            <div class="deck-save-row">
-              <button class="px-btn px-btn-gold" ${!validLen ? "disabled" : ""} onclick="window.UI_DECKS.saveDeck(true)">💾 ${T("saveDeck")} & ${T("setActiveDeck")}</button>
-              <button class="px-btn px-btn-sm px-btn-danger" onclick="window.UI_DECKS.deleteDeck()">${T("deleteDeck")}</button>
+            <div class="deck-save-row" style="display:flex; flex-direction:column; gap:8px;">
+              <div style="display:flex; gap:8px; width:100%;">
+                <button class="px-btn px-btn-gold" style="flex:1;" onclick="window.UI_DECKS.saveDeck(true)">💾 ${T("saveDeck")} & ${T("setActiveDeck")}</button>
+                <button class="px-btn px-btn-sm px-btn-danger" onclick="window.UI_DECKS.deleteDeck()">${T("deleteDeck")}</button>
+              </div>
+              <button class="px-btn px-btn-lg" style="width:100%; background:linear-gradient(135deg, #ef4444, #b91c1c); color:#fff; font-weight:900; font-size:16px; border:2px solid #facc15; box-shadow:0 0 15px rgba(239,68,68,0.5); cursor:pointer;" onclick="window.UI_DECKS.saveAndLaunchDuel()">
+                ⚔️ BU DESTEYLE DÜELLOYU HEMEN BAŞLAT!
+              </button>
             </div>
           </div>
         </div>
@@ -547,6 +569,7 @@
     generateDeckWithAI,
     clearDeck: () => { draftCardIds = []; window.AUDIO.sfx("click"); render(); },
     saveDeck,
+    saveAndLaunchDuel,
     switchTab,
     createNewDeck,
     deleteDeck,
