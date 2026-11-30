@@ -82,9 +82,8 @@
   }
 
   function playmatBgStyle(matKey) {
-    // 1:1 Orijinal Future Card Buddyfight Playmat
     const u = playmatAssetUrl("assets/playmat/bf_saikyou_playmat.webp");
-    return `background-image:url('${u}') !important;background-size:100% 100% !important;background-repeat:no-repeat !important;background-position:center center !important;`;
+    return "background-image:url('" + u + "') !important;background-size:100% 100% !important;background-repeat:no-repeat !important;background-position:center center !important;";
   }
 
   function fmtStat(n) {
@@ -726,7 +725,7 @@
       };
       el.addEventListener("click", finish);
       const spd = (window.APP_STATE && window.APP_STATE.settings.animSpeed) || 1;
-      setTimeout(finish, 400);
+      setTimeout(finish, Math.max(850, 1450 / spd));
     }
 
     flyCoreGems(fromTarget, toTarget, count = 1, opts = {}) {

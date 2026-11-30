@@ -1,7 +1,4 @@
-/* ============================================================================
-   FUTURE CARD BUDDYFIGHT SAIKYOU 1:1 AUTHENTIC PLAYMAT STYLESHEET
-   ============================================================================ */
-
+/* FUTURE CARD BUDDYFIGHT PURE REVERT STYLESHEET */
 #tcg-playmat, .bsc-playmat, .tcg-playmat {
   background-image: url('assets/playmat/bf_saikyou_playmat.webp') !important;
   background-size: 100% 100% !important;
@@ -9,85 +6,20 @@
   background-repeat: no-repeat !important;
   position: relative !important;
   border: none !important;
-  box-shadow: 0 0 40px rgba(0,0,0,0.9) inset !important;
-  overflow: hidden !important;
-  transform: none !important;
+  box-shadow: inset 0 0 40px rgba(0,0,0,0.85) !important;
 }
 
-/* Remove typewriter tilt */
-.bsc-field-perspective, .duel-field-center, .bsc-board-center {
+.bsc-crossover-dial {
+  display: none !important;
+}
+
+.bsc-field-perspective, .duel-field-center {
   transform: none !important;
-  transition: none !important;
   box-shadow: none !important;
   border: none !important;
   background: transparent !important;
 }
 
-/* Clear obstructive dial */
-.bsc-crossover-dial {
-  display: none !important;
-}
-
-/* Clean up table layout */
-.bsc-table-layout {
-  position: relative !important;
-  width: 100% !important;
-  height: 100% !important;
-  display: grid !important;
-  grid-template-columns: 110px minmax(0, 1fr) 110px !important;
-  gap: 8px !important;
-  align-items: center !important;
-}
-
-/* Left & Right columns cleanly aligned */
-.bsc-col-left, .bsc-col-right {
-  display: flex !important;
-  flex-direction: column !important;
-  justify-content: space-between !important;
-  align-items: center !important;
-  height: 94% !important;
-  padding: 4px 0 !important;
-  z-index: 5 !important;
-}
-
-.bsc-side-stack {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  gap: 6px !important;
-}
-
-/* Deck & Trash properly sized on right wing */
-.bsc-deck-cardwrap, .bsc-trash-cardwrap {
-  width: 64px !important;
-  height: 88px !important;
-}
-
-.bsc-deck-cardwrap img, .bsc-trash-cardwrap img {
-  width: 100% !important;
-  height: 100% !important;
-  object-fit: cover !important;
-  border-radius: 4px !important;
-  border: 1px solid rgba(255, 215, 0, 0.4) !important;
-}
-
-/* Middle Creature Lanes (Left, Center, Right) */
-.bsc-spirit-row {
-  display: flex !important;
-  justify-content: center !important;
-  align-items: center !important;
-  gap: 14px !important;
-}
-
 .pcard-board {
-  position: relative !important;
-  width: 86px !important;
-  height: 118px !important;
-  border-radius: 4px !important;
   transform: none !important;
-  transition: transform 0.15s ease !important;
-}
-
-.pcard-board:hover {
-  transform: translateY(-6px) scale(1.04) !important;
 }

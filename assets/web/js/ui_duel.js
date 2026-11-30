@@ -59,25 +59,13 @@
 
     document.body.classList.add("in-duel");
 
-    // BULLETPROOF DECK RETRIEVAL (Supports config.playerDeckIds, activeDeck, or fallback)
-    let pDeck = config.playerDeckIds;
-    if (!pDeck || !Array.isArray(pDeck) || pDeck.length === 0) {
-      const activeDeck = window.STORE ? window.STORE.getActiveDeck() : null;
-      if (activeDeck && Array.isArray(activeDeck.cardIds) && activeDeck.cardIds.length > 0) {
-        pDeck = activeDeck.cardIds.slice();
-      } else if (window.APP_STATE && window.APP_STATE.decks && window.APP_STATE.decks.length > 0) {
-        pDeck = window.APP_STATE.decks[0].cardIds.slice();
-      }
-    }
+    const activeDeck = window.STORE.getActiveDeck();
+    let pDeck = (activeDeck && Array.isArray(activeDeck.cardIds) && activeDeck.cardIds.length >= 10) 
+      ? activeDeck.cardIds 
+      : (window.STARTER_DECKS && window.STARTER_DECKS[0] ? window.STARTER_DECKS[0].cardIds : []);
     
-    // Safety check: if pDeck contains valid card IDs or is too small
-    if (!pDeck || !Array.isArray(pDeck) || pDeck.length < 15) {
-      const fallback = (window.CARDS || []).slice(0, 24).map(c => c.id);
-      pDeck = pDeck && pDeck.length ? pDeck.concat(fallback.slice(0, Math.max(0, 24 - pDeck.length))) : fallback;
-    }
-    // Make sure all IDs exist in CARDS_BY_ID
-    pDeck = pDeck.filter(id => window.CARDS_BY_ID[id] || window.CARDS_BY_ID[String(id)] || window.CARDS_BY_ID[Number(id)]);
-    if (pDeck.length < 10) {
+    // Safety check: if pDeck contains valid card IDs
+    if (!pDeck || pDeck.length === 0) {
       pDeck = (window.CARDS || []).slice(0, 24).map(c => c.id);
     }
 
@@ -139,32 +127,25 @@
     const pAce = (pDeck || []).map(id => window.CARDS_BY_ID[id]).find(c => c && ["MYTHIC", "LEGENDARY", "EPIC"].includes(c.rarity))
       || (duel.sides.player.buddyCard);
     const aAce = duel.bossObj || duel.sides.ai.buddyCard;
-    try {
-      window.RENDERER.fx.showVsClash(
-        {
-          name: "CROSSOVER BATTLER",
-          sub: (window.STORE && window.STORE.getActiveDeck() && window.STORE.getActiveDeck().name) || "ALL-STAR DECK",
-          art: pAce ? (pAce.fullArt || pAce.art) : "",
-          remoteArt: pAce ? (pAce.remoteFullArt || pAce.remoteArt) : "",
-        },
-        {
-          name: duel.aiName || "AI RIVAL",
-          sub: (window.STORE.FACTIONS.find(f => f.id === duel.aiFaction) || {}).name || duel.aiFaction || "CROSSOVER",
-          art: aAce ? (aAce.art || aAce.fullArt) : "",
-          remoteArt: aAce ? (aAce.remoteArt || aAce.fullArt) : "",
-        },
-        () => {
-          if (duel && !duel.winner) {
-            window.RENDERER.fx.showPhaseSweep("BATTLE START!", `TURN 1 • MAIN STEP`, "#00e5a8");
-          }
+    window.RENDERER.fx.showVsClash(
+      {
+        name: "CROSSOVER BATTLER",
+        sub: (activeDeck && activeDeck.name) || "ALL-STAR DECK",
+        art: pAce ? (pAce.fullArt || pAce.art) : "",
+        remoteArt: pAce ? (pAce.remoteFullArt || pAce.remoteArt) : "",
+      },
+      {
+        name: duel.aiName,
+        sub: (window.STORE.FACTIONS.find(f => f.id === duel.aiFaction) || {}).name || duel.aiFaction,
+        art: aAce ? (aAce.art || aAce.fullArt) : "",
+        remoteArt: aAce ? (aAce.remoteArt || aAce.fullArt) : "",
+      },
+      () => {
+        if (duel && !duel.winner) {
+          window.RENDERER.fx.showPhaseSweep("BATTLE START!", `TURN 1 • MAIN STEP`, "#00e5a8");
         }
-      );
-    } catch(errVs) {
-      console.warn("VS Clash skipped safely:", errVs);
-      if (duel && !duel.winner) {
-        window.RENDERER.fx.showPhaseSweep("BATTLE START!", `TURN 1 • MAIN STEP`, "#00e5a8");
       }
-    }
+    );
   }
 
   function elForLane(side, laneIdx) {
@@ -1738,14 +1719,6 @@ function onMoveCore(laneIdx, delta) {
   }
 
   function render() {
-    try {
-      _renderInternal();
-    } catch (err) {
-      console.error('Safe Render Recovery:', err);
-    }
-  }
-
-  function _renderInternal() {
     if (window.ULTRA_CINEMATIC_ENGINE && duel) { window.ULTRA_CINEMATIC_ENGINE.updateAdaptiveOst(duel); }
 
     const root = document.getElementById("main-view");
@@ -2042,8 +2015,8 @@ function onMoveCore(laneIdx, delta) {
           <div class="bsc-top-actions">
             <button class="px-btn px-btn-xs" onclick="window.UI_DUEL.toggleLog()" title="${T("combatLog")}">📜<span class="bf-btn-text"> ${T("combatLog")}</span></button>
             <button class="px-btn px-btn-xs" onclick="window.APP.openSettings()" title="Settings">⚙</button>
-            <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#1e1b4b,#4338ca);color:#38bdf8;border:1px solid #38bdf8;margin-right:4px;font-weight:bold;" onclick="if(window.AGENT_MATCH_BRIDGE)window.AGENT_MATCH_BRIDGE.showMatchReviewModal()" title="10 Dakikalık Maç Hafızası ve Yapay Zeka Karşı Analizi">🧠 HAFIZA</button>
-            <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;border:1px solid #38bdf8;margin-right:4px;font-weight:bold;box-shadow:0 0 10px rgba(56,189,248,0.5);" onclick="if(window.ARENA_AGENT_COMPANION)window.ARENA_AGENT_COMPANION.openAgentChatModal()" title="Arena Ajanı ile Canlı Sohbet ve Geri Bildirim">💬 AJAN</button>
+            <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#581c87,#1e1b4b);color:#f43f5e;border:1px solid #ef4444;margin-right:4px;font-weight:bold;box-shadow:0 0 10px rgba(239,68,68,0.5);" onclick="window.UI_DUEL.triggerPentagramManual()" <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#1e1b4b,#4338ca);color:#38bdf8;border:1px solid #38bdf8;margin-right:4px;font-weight:bold;" onclick="if(window.AGENT_MATCH_BRIDGE)window.AGENT_MATCH_BRIDGE.showMatchReviewModal()" <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;border:1px solid #38bdf8;margin-right:4px;font-weight:bold;box-shadow:0 0 10px rgba(56,189,248,0.5);" onclick="if(window.ARENA_AGENT_COMPANION)window.ARENA_AGENT_COMPANION.openAgentChatModal()" title="Arena Ajanı ile Canlı Sohbet ve Geri Bildirim">💬 AJAN</button>
+            title="10 Dakikalık Maç Hafızası ve Yapay Zeka Karşı Analizi">🧠 HAFIZA</button>
             <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#581c87,#1e1b4b);color:#f43f5e;border:1px solid #ef4444;margin-right:4px;font-weight:bold;box-shadow:0 0 10px rgba(239,68,68,0.5);" onclick="window.UI_DUEL.triggerPentagramManual()" title="Kara Beşgen Mührü (Zeref Uyanışı)">⭐ BEŞGEN</button>
             <button class="px-btn px-btn-xs" style="background:linear-gradient(135deg,#6366f1,#8b5cf6);color:#fff;border:1px solid #c084fc;margin-right:4px;" onclick="window.UI_DUEL.cyclePlaymat()" title="Oyun Alanı / Mat Değiştir">🎨 MAT</button>
             <button class="px-btn px-btn-xs px-btn-danger" onclick="window.UI_DUEL.onSurrender()" title="${T("surrender")}">🏳️<span class="bf-btn-text"> ${T("surrender")}</span></button>
@@ -2142,7 +2115,7 @@ function onMoveCore(laneIdx, delta) {
         <!-- BOTTOM: HANDS WITH HOVER INSPECT & FLASH HIGHLIGHT -->
         <div class="bf-bottom-hand-dock bsc-hand-dock">
           <div class="player-hand">
-            ${p.hand.filter(e => e && e.card).map((entry, idx) => {
+            ${p.hand.map((entry, idx) => {
               const effCost = E.getCardCost(duel, "player", entry.card);
               const flashPlayable = !!flashState && entry.card.type !== "CREATURE" && E.canPlayCard(duel, "player", idx);
               const playable = (isPlayerTurn && E.canPlayCard(duel, "player", idx)) || flashPlayable;
@@ -2245,31 +2218,6 @@ function onMoveCore(laneIdx, delta) {
     flushMotionAnims();
   }
 
-  
-  function cyclePlaymat() {
-    const mats = ["ai_arena", "wolborg", "bolbalzak", "dragoon", "classic"];
-    window.APP_STATE = window.APP_STATE || { settings: {} };
-    window.APP_STATE.settings = window.APP_STATE.settings || {};
-    const cur = window.APP_STATE.settings.activePlaymat || "ai_arena";
-    const nextIdx = (mats.indexOf(cur) + 1) % mats.length;
-    const nextMat = mats[nextIdx];
-    window.APP_STATE.settings.activePlaymat = nextMat;
-    const el = document.getElementById("tcg-playmat");
-    if (el && window.RENDERER) {
-      el.setAttribute("style", window.RENDERER.playmatBgStyle(nextMat));
-    }
-  }
-
-  function triggerPentagramManual() {
-    if (!duel || !window.DARK_PENTAGRAM_ENGINE) return;
-    const check = window.DARK_PENTAGRAM_ENGINE.checkPentagramTrigger(duel, "player");
-    if (check && check.ready) {
-      window.DARK_PENTAGRAM_ENGINE.triggerAnkhseramAwakening(duel, "player", check.pieces);
-    } else {
-      const cur = check ? check.count : 0;
-      alert("KARA BESGEN MUHRU: " + cur + "/5 toplandi!");
-    }
-  }
   window.UI_DUEL = {
     onEvolveEgg,
     startDuel,
@@ -2313,5 +2261,34 @@ function onMoveCore(laneIdx, delta) {
     rematch: () => startDuel(duelConfig),
     cyclePlaymat,
     triggerPentagramManual,
+
+
   };
 })();
+  function cyclePlaymat() {
+    const mats = ["wolborg", "bolbalzak", "dragoon", "classic"];
+    window.APP_STATE = window.APP_STATE || { settings: {} };
+    window.APP_STATE.settings = window.APP_STATE.settings || {};
+    const cur = window.APP_STATE.settings.activePlaymat || "wolborg";
+    const nextIdx = (mats.indexOf(cur) + 1) % mats.length;
+    const nextMat = mats[nextIdx];
+    window.APP_STATE.settings.activePlaymat = nextMat;
+    const el = document.getElementById("tcg-playmat");
+    if (el && window.RENDERER) {
+      el.setAttribute("style", window.RENDERER.playmatBgStyle(nextMat));
+    }
+  }
+
+
+  function triggerPentagramManual() {
+    if (!duel || !window.DARK_PENTAGRAM_ENGINE) return;
+    const check = window.DARK_PENTAGRAM_ENGINE.checkPentagramTrigger(duel, "player");
+    if (check && check.ready) {
+      window.DARK_PENTAGRAM_ENGINE.triggerAnkhseramAwakening(duel, "player", check.pieces);
+    } else {
+      const cur = check ? check.count : 0;
+      alert(`⚠️ KARA BEŞGEN MÜHRÜ:\nHenüz ${cur}/5 parça toplandı!\n(Karanlık Ejderha, Karasakal, Tokoyami, Aomine, Tsurugi veya Midora kartları Sahada, Elinde veya Mezarlıkta olmalı!)`);
+    }
+  }
+
+

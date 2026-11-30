@@ -393,11 +393,7 @@
         s.deck = (pool.length >= 10 ? pool : window.CARDS).slice(0, 15).sort(() => Math.random() - 0.5);
       }
     }
-    let card = fromBottom ? s.deck.pop() : s.deck.shift();
-    if (!card) {
-      // Fallback valid card
-      card = (window.CARDS && window.CARDS[0]) || { id: 1, name_en: 'Universal Soldier', type: 'CREATURE', cost: 1, atk: 1000, def: 1000, hp: 1000, faction: 'BUDDYFIGHT' };
-    }
+    const card = fromBottom ? s.deck.pop() : s.deck.shift();
     if (s.hand.length >= MAX_HAND) {
       s.graveyard.push(card);
       addLog(duel, `${side.toUpperCase()} hand full -> ${cardTitle(card)} sent to GY.`);
@@ -412,11 +408,9 @@
   }
 
   function getCardCost(duel, side, card, asSetTrap = false) {
-    if (!card) return 1;
-    if (asSetTrap || card.type === "TRAP") return Math.min(card.cost || 0, 2);
-    const s = duel && duel.sides ? duel.sides[side] : null;
-    let cost = card.cost || 0;
-    if (!s) return cost;
+    if (asSetTrap || card.type === "TRAP") return Math.min(card.cost, 2);
+    const s = duel.sides[side];
+    let cost = card.cost;
 
     // 1) Passive card self-discounts
     for (const ab of (card.abilities || [])) {

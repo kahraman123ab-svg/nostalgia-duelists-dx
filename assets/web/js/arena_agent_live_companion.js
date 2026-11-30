@@ -13,51 +13,6 @@
  */
 (function() {
   window.ARENA_AGENT_COMPANION = {
-    // ==========================================
-    // AGENT DIAGNOSTIC AUTOPILOT & SELF-HEALER
-    // ==========================================
-    diagnoseAndFixLaunch: function() {
-      console.log('🤖 [ArenaAgent] Running diagnostic autopilot & auto-recovery...');
-      const S = window.APP_STATE;
-      if (!S) return false;
-      
-      // 1. Ensure activeDeck is never empty
-      let activeDeck = window.STORE ? window.STORE.getActiveDeck() : null;
-      if (!activeDeck || !activeDeck.cardIds || activeDeck.cardIds.length < 15) {
-        if (S.decks && S.decks.length > 0) {
-          activeDeck = S.decks[0];
-          S.activeDeckId = activeDeck.id;
-        }
-      }
-      
-      // 2. Clear any lingering stuck overlays
-      const stuckOverlays = document.querySelectorAll('.bsc-vs-overlay, .apk-boot-overlay, .quick-panel');
-      stuckOverlays.forEach(o => {
-        try { o.remove(); } catch(e){}
-      });
-      
-      // 3. Guarantee duel instance
-      if (!window.currentDuel && window.UI_DUEL && window.UI_DUEL.startDuel) {
-        const pDeck = (activeDeck && activeDeck.cardIds && activeDeck.cardIds.length >= 10) ? activeDeck.cardIds : (window.CARDS || []).slice(0, 24).map(c => c.id);
-        const aiDeck = pDeck.slice();
-        window.UI_DUEL.startDuel({
-          playerDeckIds: pDeck,
-          aiName: "ARENA AGENT AI",
-          aiDeckIds: aiDeck,
-          aiFaction: "YUGIOH",
-          aiHp: 100,
-          difficulty: "normal",
-          bossObj: null
-        });
-      }
-      
-      // 4. Force direct render
-      if (window.UI_DUEL && window.UI_DUEL.render) {
-        window.UI_DUEL.render();
-      }
-      return true;
-    },
-
     version: "ARENA-AGENT-1.0",
     dialogueHistory: [],
 

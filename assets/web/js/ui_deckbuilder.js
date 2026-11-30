@@ -22,11 +22,8 @@
     const d = window.APP_STATE.decks.find(x => x.id === deckId);
     if (!d) return;
     editingDeckId = d.id;
-    // Set as active deck automatically so when user selects it in dropdown, it is active immediately!
-    window.APP_STATE.activeDeckId = d.id;
-    draftCardIds = (d.cardIds || []).slice();
+    draftCardIds = d.cardIds.slice();
     draftName = window.I18N.deckTitle(d);
-    window.STORE.save();
     window.AUDIO.sfx("click");
     render();
   }
@@ -154,43 +151,20 @@
     render();
   }
 
-  function saveAndLaunchDuel() {
-    if (draftCardIds.length < 20) {
-      autoFill();
-    }
-    saveDeck(true);
-    const activeDeck = window.STORE.getActiveDeck();
-    const pDeck = (activeDeck && activeDeck.cardIds && activeDeck.cardIds.length >= 10) 
-      ? activeDeck.cardIds.slice() 
-      : draftCardIds.slice();
-
-    document.body.classList.add("in-duel");
-    if (window.UI_DUEL && window.UI_DUEL.startDuel) {
-      window.UI_DUEL.startDuel({
-        playerDeckIds: pDeck,
-        aiName: "ARENA DUEL MASTER",
-        aiDeckIds: pDeck.slice(),
-        aiFaction: (activeDeck && activeDeck.faction) || "BATTLE_SPIRITS",
-        aiHp: 100,
-        difficulty: "normal",
-        bossObj: null
-      });
-    } else if (window.UI_CAMPAIGN && window.UI_CAMPAIGN.launchQuick) {
-      window.UI_CAMPAIGN.launchQuick();
-    }
-  }
-
-  function saveDeck(setActive = true) {
-    if (draftCardIds.length < 20) {
-      // Auto-fill to 24 cards so it NEVER fails or blocks duel
-      autoFill();
+  function saveDeck(setActive = false) {
+    if (draftCardIds.length < 20 || draftCardIds.length > 200) {
+      window.AUDIO.sfx("error");
+      alert(window.I18N.T("deckRules"));
+      return;
     }
     const existing = window.APP_STATE.decks.find(d => d.id === editingDeckId);
     if (existing) {
       existing.cardIds = draftCardIds.slice();
       existing.name = draftName.trim() || window.I18N.deckTitle(existing);
     }
-    window.APP_STATE.activeDeckId = editingDeckId;
+    if (setActive) {
+      window.APP_STATE.activeDeckId = editingDeckId;
+    }
     window.STORE.save();
     window.AUDIO.sfx("fanfare");
     render();
@@ -552,14 +526,9 @@
                   <span class="dl-qty">x${qty}</span>
                 </div>`).join("")}
             </div>
-            <div class="deck-save-row" style="display:flex; flex-direction:column; gap:8px;">
-              <div style="display:flex; gap:8px; width:100%;">
-                <button class="px-btn px-btn-gold" style="flex:1;" onclick="window.UI_DECKS.saveDeck(true)">💾 ${T("saveDeck")} & ${T("setActiveDeck")}</button>
-                <button class="px-btn px-btn-sm px-btn-danger" onclick="window.UI_DECKS.deleteDeck()">${T("deleteDeck")}</button>
-              </div>
-              <button class="px-btn px-btn-lg" style="width:100%; background:linear-gradient(135deg, #ef4444, #b91c1c); color:#fff; font-weight:900; font-size:16px; border:2px solid #facc15; box-shadow:0 0 15px rgba(239,68,68,0.5); cursor:pointer;" onclick="window.UI_DECKS.saveAndLaunchDuel()">
-                ⚔️ BU DESTEYLE DÜELLOYU HEMEN BAŞLAT!
-              </button>
+            <div class="deck-save-row">
+              <button class="px-btn px-btn-gold" ${!validLen ? "disabled" : ""} onclick="window.UI_DECKS.saveDeck(true)">💾 ${T("saveDeck")} & ${T("setActiveDeck")}</button>
+              <button class="px-btn px-btn-sm px-btn-danger" onclick="window.UI_DECKS.deleteDeck()">${T("deleteDeck")}</button>
             </div>
           </div>
         </div>
@@ -569,8 +538,6 @@
   window.UI_DECKS = {
     render,
     loadDeck,
-    selectDeck: loadDeck,
-    startDuelWithActiveDeck: saveAndLaunchDuel,
     addCard,
     removeCard,
     autoFill,
@@ -580,7 +547,6 @@
     generateDeckWithAI,
     clearDeck: () => { draftCardIds = []; window.AUDIO.sfx("click"); render(); },
     saveDeck,
-    saveAndLaunchDuel,
     switchTab,
     createNewDeck,
     deleteDeck,

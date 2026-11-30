@@ -18,12 +18,6 @@
   }
 
   function launchQuickDuel() {
-    // FORCE CLEAR & TRANSITION: Savaş alanını anında öne al, Quick Duel panelini yok et
-    const rootEl = document.getElementById("main-view");
-    if (rootEl) {
-      rootEl.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100vh;color:#38bdf8;font-weight:900;font-size:24px;">⚔️ ARENA YÜKLENİYOR...</div>';
-    }
-    document.body.classList.add("in-duel");
     try {
       window.AUDIO.sfx("click");
       
@@ -70,13 +64,12 @@
         deck.push(randCard ? randCard.id : (window.CARDS[0] ? window.CARDS[0].id : 1));
       }
       const aiHp = quickDiff === "hard" ? 120 : (quickDiff === "normal" ? 100 : 90);
-      const finalAiDeck = aiDeckCards.length >= 10 ? aiDeckCards : deck;
       window.UI_DUEL.startDuel({
-        playerDeckIds: (activeDeck && activeDeck.cardIds && activeDeck.cardIds.length >= 10) ? activeDeck.cardIds : null,
         aiName: aiDeckName,
-        aiDeckIds: finalAiDeck,
+        aiDeckIds: aiDeckCards.length >= 10 ? aiDeckCards : deck,
         aiFaction: quickFaction,
         aiHp,
+        aiDeckIds: deck,
         difficulty: quickDiff,
         bossObj: null,
       });
@@ -235,12 +228,7 @@
     launchQuick: launchQuickDuel,
     setQuickFaction: (f) => { quickFaction = f; window.AUDIO.sfx("click"); renderQuickDuel(); },
     setQuickDiff: (d) => { quickDiff = d; window.AUDIO.sfx("click"); renderQuickDuel(); },
-    setActiveDeck: (id) => {
-      window.APP_STATE.activeDeckId = id;
-      window.STORE.save();
-      console.log('Active Deck Set to:', id);
-      renderQuickDuel();
-    },
+    setActiveDeck: (id) => { window.APP_STATE.activeDeckId = id; window.STORE.save(); renderQuickDuel(); },
     setCustomAiDeck: (id) => { customAiDeckId = id; window.AUDIO.sfx("click"); renderQuickDuel(); },
   };
 })();
