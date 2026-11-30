@@ -283,7 +283,21 @@
             <div class="muted">${T("deckRules")}</div>
           </div>
           <div class="deck-top-controls">
-            <select class="px-select" onchange="window.UI_DECKS.loadDeck(this.value)">
+            <div style="display:flex;align-items:center;gap:8px;margin:6px 0;padding:6px 10px;background:#0f172a;border:1.5px solid #38bdf8;border-radius:6px;">
+                <img id="db-sleeve-preview" src="${(window.FASHION_ENGINE && window.FASHION_ENGINE.getActiveSleeveArt()) || 'assets/sleeves/Sleeve1.png'}" 
+                     style="width:36px;height:50px;object-fit:cover;border-radius:3px;border:1.5px solid #fbbf24;">
+                <div style="flex:1;">
+                  <div style="font-size:11px;color:#38bdf8;font-weight:900;">🎴 DESTEYE KILIF (SLEEVE) SEÇ:</div>
+                  <select class="px-select" style="width:100%;font-size:12px;background:#090d16;color:#fff;border:1px solid #64748b;"
+                          onchange="window.UI_DECKS.onSleeveChanged(this.value)">
+                    ${(window.BUDDYFIGHT_SLEEVE_GALLERY || []).map(sl => {
+                      const cur = (window.APP_STATE.settings && window.APP_STATE.settings.activeSleeve) || 'bf_sleeve1';
+                      return `<option value="${sl.id}" ${sl.id === cur ? 'selected' : ''}>${sl.name}</option>`;
+                    }).join('')}
+                  </select>
+                </div>
+              </div>
+              <select class="px-select" onchange="window.UI_DECKS.loadDeck(this.value)">
               ${S.decks.map(d => `<option value="${d.id}" ${d.id === editingDeckId ? "selected" : ""}>${R.escapeHtml(window.I18N.deckTitle(d))} ${d.id === S.activeDeckId ? "★" : ""} (${d.cardIds.length})</option>`).join("")}
             </select>
             <button class="px-btn px-btn-sm" onclick="window.UI_DECKS.createNewDeck()">+ ${T("newDeck")}</button>
@@ -538,6 +552,22 @@
   window.UI_DECKS = {
     render,
     loadDeck,
+    onSleeveChanged: (sleeveId) => {
+      const sleeves = window.BUDDYFIGHT_SLEEVE_GALLERY || [];
+      const item = sleeves.find(s => s.id === sleeveId);
+      const art = item ? item.art : 'assets/sleeves/Sleeve1.png';
+      if (!window.APP_STATE.settings) window.APP_STATE.settings = {};
+      window.APP_STATE.settings.activeSleeve = sleeveId;
+      window.APP_STATE.settings.activeSleeveArt = art;
+      if (window.STORE) {
+        window.STORE.activeSleeve = sleeveId;
+        window.STORE.activeSleeveArt = art;
+        window.STORE.save();
+      }
+      const prev = document.getElementById('db-sleeve-preview');
+      if (prev) prev.src = art;
+      window.AUDIO.sfx('click');
+    },
     addCard,
     removeCard,
     autoFill,

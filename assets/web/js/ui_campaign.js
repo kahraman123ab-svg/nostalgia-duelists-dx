@@ -157,6 +157,22 @@
               ${S.decks.map(d => `<option value="${d.id}" ${d.id === S.activeDeckId ? "selected" : ""}>${d.universe ? "[" + d.universe + "] " : ""}${window.RENDERER.escapeHtml(window.I18N.deckTitle(d))} (${d.cardIds ? d.cardIds.length : (d.cards ? d.cards.length : 0)} Kart)</option>`).join("")}
             </select>
           </div>
+          <div class="qp-block" style="border: 2px solid #38bdf8; background: rgba(15,23,42,0.85); padding: 10px; border-radius: 8px; margin: 8px 0;">
+            <label style="color:#38bdf8;font-weight:900;display:flex;align-items:center;gap:6px;">
+              🎴 DESTENİN SLEEVE (KILIF) SEÇİMİ (130 Resmi Buddyfight Kılıfı):
+            </label>
+            <div style="display:flex;align-items:center;gap:10px;margin-top:6px;">
+              <img id="qp-sleeve-preview" src="${(window.FASHION_ENGINE && window.FASHION_ENGINE.getActiveSleeveArt()) || 'assets/sleeves/Sleeve1.png'}" 
+                   style="width:50px;height:70px;object-fit:cover;border-radius:4px;border:2px solid #fbbf24;box-shadow:0 4px 10px rgba(0,0,0,0.8);">
+              <select class="px-select" style="flex:1;border:1.5px solid #38bdf8;background:#090d16;color:#f8fafc;font-weight:bold;"
+                      onchange="window.UI_CAMPAIGN.onSleeveChanged(this.value)">
+                ${(window.BUDDYFIGHT_SLEEVE_GALLERY || []).map(sl => {
+                  const cur = (S.settings && S.settings.activeSleeve) || 'bf_sleeve1';
+                  return `<option value="${sl.id}" ${sl.id === cur ? 'selected' : ''}>${sl.name}</option>`;
+                }).join('')}
+              </select>
+            </div>
+          </div>
           <div class="qp-block">
             <label>🤖 Yapay Zekanın Destesi (AI Deste Seçimi):</label>
             <select class="px-select" onchange="window.UI_CAMPAIGN.setCustomAiDeck(this.value)" style="border: 2px solid #a855f7; background: #1e1b4b; color: #facc15; font-weight: bold;">
@@ -228,6 +244,22 @@
     launchQuick: launchQuickDuel,
     setQuickFaction: (f) => { quickFaction = f; window.AUDIO.sfx("click"); renderQuickDuel(); },
     setQuickDiff: (d) => { quickDiff = d; window.AUDIO.sfx("click"); renderQuickDuel(); },
+    onSleeveChanged: (sleeveId) => {
+      const sleeves = window.BUDDYFIGHT_SLEEVE_GALLERY || [];
+      const item = sleeves.find(s => s.id === sleeveId);
+      const art = item ? item.art : 'assets/sleeves/Sleeve1.png';
+      if (!window.APP_STATE.settings) window.APP_STATE.settings = {};
+      window.APP_STATE.settings.activeSleeve = sleeveId;
+      window.APP_STATE.settings.activeSleeveArt = art;
+      if (window.STORE) {
+        window.STORE.activeSleeve = sleeveId;
+        window.STORE.activeSleeveArt = art;
+        window.STORE.save();
+      }
+      const prev = document.getElementById('qp-sleeve-preview');
+      if (prev) prev.src = art;
+      window.AUDIO.sfx('click');
+    },
     setActiveDeck: (id) => { window.APP_STATE.activeDeckId = id; window.STORE.save(); renderQuickDuel(); },
     setCustomAiDeck: (id) => { customAiDeckId = id; window.AUDIO.sfx("click"); renderQuickDuel(); },
   };
