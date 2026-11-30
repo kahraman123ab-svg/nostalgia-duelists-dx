@@ -1,0 +1,92 @@
+/**
+ * ONE PIECE: BURNING BLOOD & SPIKE CHUNSOFT GRAPHICS & ANIMATION ENGINE
+ * 
+ * 1. Deep Cel-Shading & Quantized Comic Inking (Edge Normal & Depth Outline emulation)
+ * 2. High Contrast Manga Hatching & Rim Lighting
+ * 3. Dynamic Impact Frames (Black & White Invert on Critical / Heavy Clash)
+ * 4. Radial Manga Speedlines & Hit-Stop Shockwaves
+ */
+
+/* 1. CEL-SHADED COMIC INK OUTLINE FOR CARDS & CHARACTERS */
+.card, .pcard, .pcard-board, .crossover-card-item, .bsc-lane-creature {
+  box-shadow: 
+    0 0 0 2px #000000,
+    0 8px 20px rgba(0, 0, 0, 0.8),
+    0 0 12px rgba(255, 215, 0, 0.3) !important;
+  transition: transform 0.18s cubic-bezier(0.2, 0.9, 0.2, 1), box-shadow 0.18s ease !important;
+  filter: contrast(1.12) saturate(1.15) !important;
+}
+
+/* Burning Blood Stylized Rim Light (Haki / Energy Sheen) */
+.card:hover, .pcard-board:hover, .bsc-lane-creature:hover, .bsc-lane-creature.active-attacker {
+  box-shadow: 
+    0 0 0 3px #111111,
+    0 0 25px rgba(255, 69, 0, 0.8),
+    0 0 50px rgba(255, 215, 0, 0.5),
+    inset 0 0 15px rgba(255, 255, 255, 0.6) !important;
+  filter: contrast(1.22) saturate(1.28) drop-shadow(0 0 8px #ff4500) !important;
+}
+
+/* 2. BURNING BLOOD MANGA IMPACT FRAME OVERLAY */
+#bb-impact-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.95) 0%, rgba(0,0,0,0.95) 100%);
+  mix-blend-mode: hard-light;
+  transition: opacity 0.05s ease-out;
+}
+
+#bb-impact-overlay.bb-active-invert {
+  opacity: 1;
+  filter: invert(1) contrast(3);
+}
+
+#bb-speedlines-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 999998;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.08s ease;
+}
+
+#bb-speedlines-canvas.active {
+  opacity: 1;
+}
+
+/* 3. HIT-STOP SHAKE & SCREEN DISTORTION */
+@keyframes bbScreenRumble {
+  0% { transform: translate(0, 0) scale(1); }
+  20% { transform: translate(-6px, 5px) scale(1.02); }
+  40% { transform: translate(7px, -4px) scale(0.99); }
+  60% { transform: translate(-5px, -3px) scale(1.01); }
+  80% { transform: translate(4px, 4px) scale(1); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+.bb-hit-stop-shake {
+  animation: bbScreenRumble 0.22s cubic-bezier(0.36, 0.07, 0.19, 0.97) both !important;
+}
+
+/* 4. BURNING BLOOD LOGIA & HAKI AURA BURST */
+.bb-haki-flare {
+  position: absolute;
+  inset: -8px;
+  border-radius: 6px;
+  background: conic-gradient(from 0deg, #dc2626, #f97316, #eab308, #dc2626);
+  opacity: 0.75;
+  filter: blur(8px);
+  z-index: -1;
+  animation: bbSpinFlare 2s linear infinite;
+}
+
+@keyframes bbSpinFlare {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
