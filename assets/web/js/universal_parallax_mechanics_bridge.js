@@ -85,9 +85,10 @@
         self.currentX += (self.tiltX - self.currentX) * 0.08;
         self.currentY += (self.tiltY - self.currentY) * 0.08;
 
+        // Camera stays locked & rock-solid: no typing carriage shift!
         const mat = document.getElementById('tcg-playmat') || document.querySelector('.bsc-playmat, .tcg-playmat');
         if (mat) {
-          mat.style.transform = `perspective(1000px) rotateX(${(self.currentX).toFixed(2)}deg) rotateY(${(self.currentY).toFixed(2)}deg)`;
+          mat.style.transform = '';
         }
 
         requestAnimationFrame(renderFrame);

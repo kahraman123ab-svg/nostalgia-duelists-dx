@@ -207,3 +207,55 @@
   margin-top: 4px;
   white-space: nowrap;
 }
+
+
+/* FIX: Deck & Trash Position, Anchor to True Right Wing and Prevent Mid-Air Floating */
+.bsc-col-right {
+  position: absolute !important;
+  right: 12px !important;
+  top: 0 !important;
+  bottom: 0 !important;
+  width: 110px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  z-index: 10 !important;
+  pointer-events: auto !important;
+}
+
+.bsc-crossover-dial {
+  display: none !important; /* Hide giant obstructive middle dial that pushes decks */
+}
+
+.bsc-deck-pile, .bsc-trash-pile {
+  position: relative !important;
+  margin: 0 auto !important;
+}
+
+.bsc-deck-cardwrap, .bsc-trash-cardwrap {
+  width: 65px !important;
+  height: 92px !important;
+}
+
+.bsc-deck-cardwrap img, .bsc-trash-cardwrap img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: 4px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.85) !important;
+}
+
+/* FIX: Prevent Daktilo / Typewriter Camera Shift on Card Play */
+#tcg-playmat, .bsc-playmat, .bsc-field-perspective, .duel-field-center {
+  transform: none !important;
+  transition: none !important;
+}
+
+.pcard-board {
+  transform: none !important;
+}
+
+.pcard-board:hover {
+  transform: translateY(-8px) scale(1.05) !important;
+}
