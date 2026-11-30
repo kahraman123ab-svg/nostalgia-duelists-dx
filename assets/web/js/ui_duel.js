@@ -2245,6 +2245,31 @@ function onMoveCore(laneIdx, delta) {
     flushMotionAnims();
   }
 
+  
+  function cyclePlaymat() {
+    const mats = ["wolborg", "bolbalzak", "dragoon", "classic"];
+    window.APP_STATE = window.APP_STATE || { settings: {} };
+    window.APP_STATE.settings = window.APP_STATE.settings || {};
+    const cur = window.APP_STATE.settings.activePlaymat || "wolborg";
+    const nextIdx = (mats.indexOf(cur) + 1) % mats.length;
+    const nextMat = mats[nextIdx];
+    window.APP_STATE.settings.activePlaymat = nextMat;
+    const el = document.getElementById("tcg-playmat");
+    if (el && window.RENDERER) {
+      el.setAttribute("style", window.RENDERER.playmatBgStyle(nextMat));
+    }
+  }
+
+  function triggerPentagramManual() {
+    if (!duel || !window.DARK_PENTAGRAM_ENGINE) return;
+    const check = window.DARK_PENTAGRAM_ENGINE.checkPentagramTrigger(duel, "player");
+    if (check && check.ready) {
+      window.DARK_PENTAGRAM_ENGINE.triggerAnkhseramAwakening(duel, "player", check.pieces);
+    } else {
+      const cur = check ? check.count : 0;
+      alert("KARA BESGEN MUHRU: " + cur + "/5 toplandi!");
+    }
+  }
   window.UI_DUEL = {
     onEvolveEgg,
     startDuel,
@@ -2288,34 +2313,5 @@ function onMoveCore(laneIdx, delta) {
     rematch: () => startDuel(duelConfig),
     cyclePlaymat,
     triggerPentagramManual,
-
-
   };
 })();
-  function cyclePlaymat() {
-    const mats = ["wolborg", "bolbalzak", "dragoon", "classic"];
-    window.APP_STATE = window.APP_STATE || { settings: {} };
-    window.APP_STATE.settings = window.APP_STATE.settings || {};
-    const cur = window.APP_STATE.settings.activePlaymat || "wolborg";
-    const nextIdx = (mats.indexOf(cur) + 1) % mats.length;
-    const nextMat = mats[nextIdx];
-    window.APP_STATE.settings.activePlaymat = nextMat;
-    const el = document.getElementById("tcg-playmat");
-    if (el && window.RENDERER) {
-      el.setAttribute("style", window.RENDERER.playmatBgStyle(nextMat));
-    }
-  }
-
-
-  function triggerPentagramManual() {
-    if (!duel || !window.DARK_PENTAGRAM_ENGINE) return;
-    const check = window.DARK_PENTAGRAM_ENGINE.checkPentagramTrigger(duel, "player");
-    if (check && check.ready) {
-      window.DARK_PENTAGRAM_ENGINE.triggerAnkhseramAwakening(duel, "player", check.pieces);
-    } else {
-      const cur = check ? check.count : 0;
-      alert(`⚠️ KARA BEŞGEN MÜHRÜ:\nHenüz ${cur}/5 parça toplandı!\n(Karanlık Ejderha, Karasakal, Tokoyami, Aomine, Tsurugi veya Midora kartları Sahada, Elinde veya Mezarlıkta olmalı!)`);
-    }
-  }
-
-
