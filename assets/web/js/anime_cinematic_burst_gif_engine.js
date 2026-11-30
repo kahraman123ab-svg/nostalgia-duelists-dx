@@ -147,7 +147,30 @@
               const name = ((card.name || '') + ' ' + (card.name_tr || '') + ' ' + (card.name_en || '')).toLowerCase();
               const faction = (card.faction || '').toLowerCase();
 
-              // CUSTOM ANIME ATTACK CUTSCENES FOR REQUESTED CARDS (Cutout-accurate GIF breakouts)
+              // CUSTOM ANIME ATTACK CUTSCENES FOR REQUESTED CARDS
+              // FUTURE CARD BUDDYFIGHT: GREAT DUKE, ASTAROTH (Magic World 72 Pillars Double Attack)
+              if (name.includes('astaroth') || card.id === 'bf_bt02_0012_astaroth') {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/bf_astaroth_double_attack.gif',
+                  '🔮 GREAT DUKE, ASTAROTH (大公爵 アスタロト)!',
+                  'Magic World 72 Pillars: Double Attack & Abyssal Cross Cleave!',
+                  'summon_legendary'
+                );
+                return;
+              }
+
+              // FUTURE CARD BUDDYFIGHT: MERMAID PRINCESS, REENE (Dungeon World Folktale)
+              if (name.includes('reene') || name.includes('mermaid princess') || card.id === 'bf_spr_088en_reene') {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/bf_astaroth_double_attack.gif',
+                  '🧜‍♀️ MERMAID PRINCESS, REENE (人魚姫 レーネ)!',
+                  'Dungeon World Folktale: Tidal Spell Nullify & Pearl Barrier!',
+                  'shield'
+                );
+                return;
+              }
+
+ (Cutout-accurate GIF breakouts)
               if (name.includes('gara') || name.includes('craftsman')) {
                 self.playAnimeBurst('assets/anime_gifs/bf_gara_craftsman_attack.gif', '⚙️ SUSPICIOUS CRAFTSMAN, GARA!', 'Tinker Dagger Slice & Field Penetration Buff', 'attack_impact');
                 return;
