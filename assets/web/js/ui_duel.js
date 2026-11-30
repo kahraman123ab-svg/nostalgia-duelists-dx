@@ -2247,10 +2247,10 @@ function onMoveCore(laneIdx, delta) {
 
   
   function cyclePlaymat() {
-    const mats = ["wolborg", "bolbalzak", "dragoon", "classic"];
+    const mats = ["ai_arena", "wolborg", "bolbalzak", "dragoon", "classic"];
     window.APP_STATE = window.APP_STATE || { settings: {} };
     window.APP_STATE.settings = window.APP_STATE.settings || {};
-    const cur = window.APP_STATE.settings.activePlaymat || "wolborg";
+    const cur = window.APP_STATE.settings.activePlaymat || "ai_arena";
     const nextIdx = (mats.indexOf(cur) + 1) % mats.length;
     const nextMat = mats[nextIdx];
     window.APP_STATE.settings.activePlaymat = nextMat;

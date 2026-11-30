@@ -1,4 +1,18 @@
 /* ============================================================================
+   NOSTALGIA DUELISTS DX - AI ARENA PLAYMAT 1:1 REPLICA ENGINE
+   ============================================================================ */
+
+#tcg-playmat, .bsc-playmat {
+  background-image: url('assets/playmat/nostalgia_playmat_ai.webp') !important;
+  background-size: 100% 100% !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  position: relative !important;
+  border-radius: 8px !important;
+  box-shadow: 0 0 50px rgba(0,0,0,0.95) inset, 0 10px 30px rgba(0,0,0,0.8) !important;
+}
+
+/* ============================================================================
    BATTLE SPIRITS CONNECTED BATTLERS 1:1 REPLICA ENGINE STYLESHEET
    1. Orijinal Mat Doğrudan Aktif
    2. Kartlar Tam Mat Yuvalarına Oturan Boyut ve Eğimde
