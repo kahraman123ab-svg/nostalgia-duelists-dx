@@ -170,7 +170,7 @@
                 return;
               }
 
- (Cutout-accurate GIF breakouts)
+              // CUSTOM ANIME ATTACK CUTSCENES FOR REQUESTED CARDS (Cutout-accurate GIF breakouts)
               if (name.includes('gara') || name.includes('craftsman')) {
                 self.playAnimeBurst('assets/anime_gifs/bf_gara_craftsman_attack.gif', '⚙️ SUSPICIOUS CRAFTSMAN, GARA!', 'Tinker Dagger Slice & Field Penetration Buff', 'attack_impact');
                 return;

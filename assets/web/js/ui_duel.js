@@ -143,7 +143,7 @@
       window.RENDERER.fx.showVsClash(
         {
           name: "CROSSOVER BATTLER",
-          sub: (activeDeck && activeDeck.name) || "ALL-STAR DECK",
+          sub: (window.STORE && window.STORE.getActiveDeck() && window.STORE.getActiveDeck().name) || "ALL-STAR DECK",
           art: pAce ? (pAce.fullArt || pAce.art) : "",
           remoteArt: pAce ? (pAce.remoteFullArt || pAce.remoteArt) : "",
         },
@@ -2134,7 +2134,7 @@ function onMoveCore(laneIdx, delta) {
         <!-- BOTTOM: HANDS WITH HOVER INSPECT & FLASH HIGHLIGHT -->
         <div class="bf-bottom-hand-dock bsc-hand-dock">
           <div class="player-hand">
-            ${p.hand.map((entry, idx) => {
+            ${p.hand.filter(e => e && e.card).map((entry, idx) => {
               const effCost = E.getCardCost(duel, "player", entry.card);
               const flashPlayable = !!flashState && entry.card.type !== "CREATURE" && E.canPlayCard(duel, "player", idx);
               const playable = (isPlayerTurn && E.canPlayCard(duel, "player", idx)) || flashPlayable;
