@@ -1,241 +1,66 @@
 /* ============================================================================
-   NOSTALGIA DUELISTS DX - AI ARENA PLAYMAT 1:1 REPLICA ENGINE
+   FUTURE CARD BUDDYFIGHT SAIKYOU 1:1 AUTHENTIC PLAYMAT STYLESHEET
    ============================================================================ */
 
-#tcg-playmat, .bsc-playmat {
-  background-image: url('assets/playmat/nostalgia_playmat_ai.webp') !important;
+#tcg-playmat, .bsc-playmat, .tcg-playmat {
+  background-image: url('assets/playmat/bf_saikyou_playmat.webp') !important;
   background-size: 100% 100% !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
   position: relative !important;
-  border-radius: 8px !important;
-  box-shadow: 0 0 50px rgba(0,0,0,0.95) inset, 0 10px 30px rgba(0,0,0,0.8) !important;
-}
-
-/* ============================================================================
-   BATTLE SPIRITS CONNECTED BATTLERS 1:1 REPLICA ENGINE STYLESHEET
-   1. Orijinal Mat Doğrudan Aktif
-   2. Kartlar Tam Mat Yuvalarına Oturan Boyut ve Eğimde
-   3. Saldırı Anında Neon Turkuaz Hedef Oku ve Kristal Kırılma
-   ============================================================================ */
-
-/* Playmat Çerçevesi ve Tam Uyum */
-#tcg-playmat, .bsc-playmat {
-  /* Default authentic playmat defined via dynamic style */
-  background-size: 100% 100% !important;
-  background-position: center center !important;
-  background-repeat: no-repeat !important;
-  position: relative !important;
-  border-radius: 0 !important;
   border: none !important;
-  box-shadow: 0 0 50px rgba(0,0,0,0.95) inset !important;
+  box-shadow: 0 0 40px rgba(0,0,0,0.9) inset !important;
+  overflow: hidden !important;
+  transform: none !important;
 }
 
-/* Mat üzerindeki yapay gridleri ve eski arka planları gizle */
-.bsc-grid-backdrop {
+/* Remove typewriter tilt */
+.bsc-field-perspective, .duel-field-center, .bsc-board-center {
+  transform: none !important;
+  transition: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  background: transparent !important;
+}
+
+/* Clear obstructive dial */
+.bsc-crossover-dial {
   display: none !important;
 }
 
-/* Sahadaki Kartların Connected Battlers Duruş Formatı */
-.bsc-spirit-row, .bsc-opp-field, .bsc-field-perspective {
-  display: flex !important;
-  justify-content: center !important;
-  align-items: center !important;
-  gap: 16px !important;
-}
-
-.pcard-board {
+/* Clean up table layout */
+.bsc-table-layout {
   position: relative !important;
-  width: 90px !important;
-  height: 125px !important;
-  border-radius: 3px !important;
-  background: #000 !important;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.9), 0 0 2px rgba(255,255,255,0.7) inset !important;
-  transform: perspective(650px) rotateX(12deg) !important;
-  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s ease !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: grid !important;
+  grid-template-columns: 110px minmax(0, 1fr) 110px !important;
+  gap: 8px !important;
+  align-items: center !important;
 }
 
-.pcard-board:hover, .pcard-board.is-selected {
-  transform: perspective(650px) rotateX(0deg) translateY(-16px) scale(1.1) !important;
-  box-shadow: 0 14px 35px rgba(0, 210, 190, 0.8), 0 0 25px #00d2be !important;
-  z-index: 50 !important;
-}
-
-/* 90 Derece Yan Yatma (Exhausted / Rested) */
-.pcard-board.is-rested,
-.pcard-board.is-exhausted-90,
-.board-card-wrap.is-rested,
-.board-card-wrap.is-rested .pcard-board {
-  transform: perspective(650px) rotateX(12deg) rotateZ(90deg) scale(0.86) !important;
-  transform-origin: 50% 50% !important;
-  filter: brightness(0.78) saturate(0.9) !important;
-  opacity: 0.9 !important;
-}
-
-/* Connected Battlers Orijinal Kart Üstü Katmanları */
-.pcard-board-cost {
-  position: absolute;
-  top: -8px;
-  left: -8px;
-  width: 24px;
-  height: 24px;
-  background: radial-gradient(circle, #ffffff 40%, #cbd5e1 100%);
-  border: 2px solid #000;
-  border-radius: 50%;
-  color: #000;
-  font-weight: 900;
-  font-size: 13px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.9);
-  z-index: 5;
-}
-
-.pcard-board-core-lv {
-  position: absolute;
-  bottom: 24px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: rgba(0, 0, 0, 0.88);
-  border: 1px solid #00e5ff;
-  border-radius: 12px;
-  padding: 1px 7px;
-  display: flex;
-  align-items: center;
-  gap: 3px;
-  font-size: 11px;
-  font-weight: 900;
-  color: #00e5ff;
-  white-space: nowrap;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.9);
-  z-index: 4;
-}
-
-.pcard-board-bp-box {
-  position: absolute;
-  bottom: -4px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: #000;
-  border: 1px solid #fbbf24;
-  color: #fbbf24;
-  font-family: 'Arial Black', sans-serif;
-  font-weight: 900;
-  font-size: 15px;
-  padding: 1px 10px;
-  border-radius: 3px;
-  letter-spacing: 0.5px;
-  box-shadow: 0 3px 12px rgba(0,0,0,0.95);
-  white-space: nowrap;
-  z-index: 6;
-}
-
-/* Saldırı Oku (Targeting Arrow): Fotoğraftaki gibi Neon Turkuaz / Cyan Dikey Işık Sütunu */
-.bsc-attack-arrow-beam {
-  position: absolute;
-  z-index: 999;
-  background: linear-gradient(180deg, rgba(0, 229, 255, 0.9) 0%, rgba(0, 210, 190, 0.3) 100%);
-  border: 2px solid #00e5ff;
-  box-shadow: 0 0 25px #00e5ff, 0 0 45px rgba(0, 210, 190, 0.8);
-  pointer-events: none;
-  animation: pulseBeam 0.6s infinite alternate ease-in-out;
-}
-@keyframes pulseBeam {
-  from { opacity: 0.75; transform: scaleX(0.95); }
-  to { opacity: 1; transform: scaleX(1.05); }
-}
-
-/* Fotoğraftaki Beyaz Üçgen Kristal Kırılma Efekti (Shatter Particles) */
-.bsc-shatter-crystal {
-  position: fixed;
-  width: 0;
-  height: 0;
-  border-left: 12px solid transparent;
-  border-right: 12px solid transparent;
-  border-bottom: 24px solid rgba(255, 255, 255, 0.95);
-  filter: drop-shadow(0 0 10px #00e5ff);
-  pointer-events: none;
-  z-index: 999999;
-  transition: all 0.4s cubic-bezier(0.1, 0.9, 0.2, 1);
-}
-
-/* Level Up Aura Burst */
-.bsc-level-up-burst {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 130%;
-  height: 130%;
-  border-radius: 50%;
-  border: 3px solid #fbbf24;
-  box-shadow: 0 0 35px #f59e0b, 0 0 60px rgba(251, 191, 36, 0.6) inset;
-  pointer-events: none;
-  z-index: 999;
-  animation: lvlBurstPulse 1.4s ease-out forwards;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-@keyframes lvlBurstPulse {
-  0% { transform: translate(-50%, -50%) scale(0.6); opacity: 0; }
-  30% { transform: translate(-50%, -50%) scale(1.15); opacity: 1; }
-  100% { transform: translate(-50%, -50%) scale(1.3); opacity: 0; }
-}
-
-.bsc-lvl-badge {
-  background: linear-gradient(135deg, #fbbf24, #b45309);
-  color: #000;
-  font-weight: 900;
-  font-size: 13px;
-  padding: 3px 8px;
-  border-radius: 4px;
-  border: 1px solid #fff;
-  box-shadow: 0 0 15px #f59e0b;
-}
-
-.bsc-lvl-mechanic {
-  background: rgba(0, 0, 0, 0.85);
-  color: #38bdf8;
-  font-size: 10px;
-  font-weight: bold;
-  padding: 2px 6px;
-  border-radius: 3px;
-  margin-top: 4px;
-  white-space: nowrap;
-}
-
-
-/* FIX: Deck & Trash Position, Anchor to True Right Wing and Prevent Mid-Air Floating */
-.bsc-col-right {
-  position: absolute !important;
-  right: 12px !important;
-  top: 0 !important;
-  bottom: 0 !important;
-  width: 110px !important;
+/* Left & Right columns cleanly aligned */
+.bsc-col-left, .bsc-col-right {
   display: flex !important;
   flex-direction: column !important;
   justify-content: space-between !important;
   align-items: center !important;
-  z-index: 10 !important;
-  pointer-events: auto !important;
+  height: 94% !important;
+  padding: 4px 0 !important;
+  z-index: 5 !important;
 }
 
-.bsc-crossover-dial {
-  display: none !important; /* Hide giant obstructive middle dial that pushes decks */
+.bsc-side-stack {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 6px !important;
 }
 
-.bsc-deck-pile, .bsc-trash-pile {
-  position: relative !important;
-  margin: 0 auto !important;
-}
-
+/* Deck & Trash properly sized on right wing */
 .bsc-deck-cardwrap, .bsc-trash-cardwrap {
-  width: 65px !important;
-  height: 92px !important;
+  width: 64px !important;
+  height: 88px !important;
 }
 
 .bsc-deck-cardwrap img, .bsc-trash-cardwrap img {
@@ -243,19 +68,26 @@
   height: 100% !important;
   object-fit: cover !important;
   border-radius: 4px !important;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.85) !important;
+  border: 1px solid rgba(255, 215, 0, 0.4) !important;
 }
 
-/* FIX: Prevent Daktilo / Typewriter Camera Shift on Card Play */
-#tcg-playmat, .bsc-playmat, .bsc-field-perspective, .duel-field-center {
-  transform: none !important;
-  transition: none !important;
+/* Middle Creature Lanes (Left, Center, Right) */
+.bsc-spirit-row {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 14px !important;
 }
 
 .pcard-board {
+  position: relative !important;
+  width: 86px !important;
+  height: 118px !important;
+  border-radius: 4px !important;
   transform: none !important;
+  transition: transform 0.15s ease !important;
 }
 
 .pcard-board:hover {
-  transform: translateY(-8px) scale(1.05) !important;
+  transform: translateY(-6px) scale(1.04) !important;
 }

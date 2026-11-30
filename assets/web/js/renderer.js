@@ -82,18 +82,8 @@
   }
 
   function playmatBgStyle(matKey) {
-    const key = matKey || (window.APP_STATE && window.APP_STATE.settings && window.APP_STATE.settings.activePlaymat) || "ai_arena";
-    const map = {
-      ai_arena: "assets/playmat/nostalgia_playmat_ai.webp",
-      nostalgia: "assets/playmat/nostalgia_playmat_ai.webp",
-      classic: "assets/playmat/nostalgia_playmat_ai.webp",
-      saikyou: "assets/playmat/bf_saikyou_playmat.webp",
-      wolborg: "assets/playmat/wolborg_playmat.webp",
-      dragoon: "assets/playmat/dragoon_playmat.webp",
-      bolbalzak: "assets/playmat/bolbalzak_playmat.webp"
-    };
-    const file = map[key] || "assets/playmat/nostalgia_playmat_ai.webp";
-    const u = playmatAssetUrl(file);
+    // 1:1 Orijinal Future Card Buddyfight Playmat
+    const u = playmatAssetUrl("assets/playmat/bf_saikyou_playmat.webp");
     return `background-image:url('${u}') !important;background-size:100% 100% !important;background-repeat:no-repeat !important;background-position:center center !important;`;
   }
 
