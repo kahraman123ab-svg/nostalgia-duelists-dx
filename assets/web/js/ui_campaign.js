@@ -157,20 +157,31 @@
               ${S.decks.map(d => `<option value="${d.id}" ${d.id === S.activeDeckId ? "selected" : ""}>${d.universe ? "[" + d.universe + "] " : ""}${window.RENDERER.escapeHtml(window.I18N.deckTitle(d))} (${d.cardIds ? d.cardIds.length : (d.cards ? d.cards.length : 0)} Kart)</option>`).join("")}
             </select>
           </div>
-          <div class="qp-block" style="border: 2px solid #38bdf8; background: rgba(15,23,42,0.85); padding: 10px; border-radius: 8px; margin: 8px 0;">
-            <label style="color:#38bdf8;font-weight:900;display:flex;align-items:center;gap:6px;">
-              🎴 DESTENİN SLEEVE (KILIF) SEÇİMİ (130 Resmi Buddyfight Kılıfı):
-            </label>
-            <div style="display:flex;align-items:center;gap:10px;margin-top:6px;">
-              <img id="qp-sleeve-preview" src="${(window.FASHION_ENGINE && window.FASHION_ENGINE.getActiveSleeveArt()) || 'assets/sleeves/Sleeve1.png'}" 
-                   style="width:50px;height:70px;object-fit:cover;border-radius:4px;border:2px solid #fbbf24;box-shadow:0 4px 10px rgba(0,0,0,0.8);">
-              <select class="px-select" style="flex:1;border:1.5px solid #38bdf8;background:#090d16;color:#f8fafc;font-weight:bold;"
-                      onchange="window.UI_CAMPAIGN.onSleeveChanged(this.value)">
-                ${(window.BUDDYFIGHT_SLEEVE_GALLERY || []).map(sl => {
-                  const cur = (S.settings && S.settings.activeSleeve) || 'bf_sleeve1';
-                  return `<option value="${sl.id}" ${sl.id === cur ? 'selected' : ''}>${sl.name}</option>`;
-                }).join('')}
-              </select>
+          <div class="qp-block" style="border: 2px solid #38bdf8; background: linear-gradient(180deg, rgba(15,23,42,0.95), rgba(30,41,59,0.95)); padding: 12px; border-radius: 10px; margin: 12px 0; box-shadow: 0 4px 20px rgba(56,189,248,0.25);">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+              <label style="color:#38bdf8;font-weight:900;font-size:13px;display:flex;align-items:center;gap:6px;margin:0;">
+                🎴 DESTE KILIFI (SLEEVE) SEÇ:
+              </label>
+              <span id="qp-sleeve-selected-name" style="font-size:11px;color:#fbbf24;font-weight:bold;">
+                ${((window.BUDDYFIGHT_SLEEVE_GALLERY || []).find(sl => sl.id === ((S.settings && S.settings.activeSleeve) || 'bf_sleeve1')) || {}).name || 'Vol.1: Traditional backing card'}
+              </span>
+            </div>
+
+            <!-- Horizontal Visual Scrolling Sleeve Selector -->
+            <div style="display:flex;gap:10px;overflow-x:auto;padding:8px 4px 12px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;">
+              ${(window.BUDDYFIGHT_SLEEVE_GALLERY || []).map(sl => {
+                const cur = (S.settings && S.settings.activeSleeve) || 'bf_sleeve1';
+                const isSel = sl.id === cur;
+                return `
+                  <div onclick="window.UI_CAMPAIGN.onSleeveChanged('${sl.id}')"
+                       style="flex:0 0 65px;scroll-snap-align:start;cursor:pointer;border-radius:6px;padding:4px;background:${isSel ? '#0284c7' : '#0f172a'};border:2px solid ${isSel ? '#fbbf24' : '#334155'};transform:${isSel ? 'scale(1.08)' : 'scale(1)'};transition:all 0.15s ease;text-align:center;">
+                    <img src="${sl.art}" alt="${sl.name}" style="width:100%;height:85px;object-fit:cover;border-radius:4px;box-shadow:0 3px 8px rgba(0,0,0,0.8);">
+                    <div style="font-size:9px;color:${isSel ? '#fff' : '#94a3b8'};font-weight:bold;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+                      ${isSel ? '✓ SEÇİLİ' : sl.file.replace('.png','')}
+                    </div>
+                  </div>
+                `;
+              }).join('')}
             </div>
           </div>
           <div class="qp-block">
@@ -256,9 +267,8 @@
         window.STORE.activeSleeveArt = art;
         window.STORE.save();
       }
-      const prev = document.getElementById('qp-sleeve-preview');
-      if (prev) prev.src = art;
       window.AUDIO.sfx('click');
+      renderQuickDuel();
     },
     setActiveDeck: (id) => { window.APP_STATE.activeDeckId = id; window.STORE.save(); renderQuickDuel(); },
     setCustomAiDeck: (id) => { customAiDeckId = id; window.AUDIO.sfx("click"); renderQuickDuel(); },

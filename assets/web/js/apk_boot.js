@@ -2,6 +2,8 @@
 (function () {
   const SAVE_KEY = "lucifer_chronicles_tcg_save_v1";
   const MODULES = [
+    "js/buddyfight_sleeve_gallery.js",
+    "js/buddyfight_wiki_engine.js",
     "js/i18n.js",
     "js/audio.js",
     "js/state.js",
