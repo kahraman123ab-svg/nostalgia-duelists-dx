@@ -235,7 +235,8 @@
         </div>
 
         <div class="hub-actions-grid">
-          <button class="hub-tile tile-primary" onclick="window.APP.navigate('campaign')">
+          <button class="hub-tile" style="border: 2px solid #38bdf8; background: linear-gradient(135deg,#0c1d37,#1e1b4b);" onclick="window.BuddyfightWiki.openWikiModal()"><span class="tile-icon">📖</span><span class="tile-title">BUDDYFIGHT WİKİ</span><span class="tile-sub">130 Kılıf & Ansiklopedi</span></button>
+<button class="hub-tile tile-primary" onclick="window.APP.navigate('campaign')">
             <span class="tile-icon">🏰</span>
             <span class="tile-title">${T("playCampaign")}</span>
             <span class="tile-sub">${window.BOSSES.length} Boss • ${Math.max(1, ...window.BOSSES.map(b => b.act || 1))} Acts</span>
