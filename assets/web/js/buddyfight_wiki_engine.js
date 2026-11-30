@@ -123,15 +123,35 @@
     },
 
     equipSleeve: function(sleeveId) {
-      if (window.APP_STATE && window.APP_STATE.settings) {
-        window.APP_STATE.settings.activeSleeve = sleeveId;
-        if (window.STORE) window.STORE.save();
+      const sleeves = window.BUDDYFIGHT_SLEEVE_GALLERY || [];
+      const item = sleeves.find(s => s.id === sleeveId || s.file === sleeveId);
+      const fileToEquip = item ? item.file : sleeveId;
+      const artPath = item ? item.art : ("assets/sleeves/" + sleeveId);
+
+      if (!window.APP_STATE.settings) window.APP_STATE.settings = {};
+      window.APP_STATE.settings.activeSleeve = sleeveId;
+      window.APP_STATE.settings.activeSleeveArt = artPath;
+      if (window.STORE) {
+        window.STORE.activeSleeve = sleeveId;
+        window.STORE.activeSleeveArt = artPath;
+        window.STORE.save();
       }
-      if (window.FASHION_ENGINE && window.FASHION_ENGINE.setActiveSleeve) {
-        window.FASHION_ENGINE.setActiveSleeve(sleeveId);
-      }
-      window.AUDIO.sfx("click");
+
+      // Live update any visible deck on playmat
+      const deckImgs = document.querySelectorAll('.bsc-deck-cardwrap img, [data-deck-pill="player"] img, .pcard-bf-backimg');
+      deckImgs.forEach(img => {
+        img.src = artPath;
+      });
+
+      if (window.AUDIO) window.AUDIO.sfx("fanfare");
       this.switchTab('sleeves');
+
+      // Floating confirmation toast
+      const toast = document.createElement("div");
+      toast.style.cssText = "position:fixed;top:20px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#059669,#10b981);color:#fff;font-weight:900;padding:10px 24px;border-radius:99px;box-shadow:0 10px 25px rgba(0,0,0,0.8);z-index:9999999;font-size:14px;border:2px solid #fff;";
+      toast.innerHTML = "✅ KILIF KUŞANILDI: " + (item ? item.name : sleeveId);
+      document.body.appendChild(toast);
+      setTimeout(() => toast.remove(), 2500);
     }
   };
 

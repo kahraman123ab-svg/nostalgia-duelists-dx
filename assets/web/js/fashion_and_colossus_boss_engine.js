@@ -263,14 +263,18 @@
 
     getActiveSleeveArt() {
       const s = window.APP_STATE ? window.APP_STATE.settings : null;
-      const activeId = (s && s.activeSleeve) || sleeve_classic_bf;
-      const found = FASHION_SLEEVES.find(sl => sl.id === activeId);
-      if (found) return found.art;
-      if (window.BUDDYFIGHT_SLEEVE_GALLERY) {
-        const bfFound = window.BUDDYFIGHT_SLEEVE_GALLERY.find(sl => sl.id === activeId);
-        if (bfFound) return bfFound.art;
+      let activeId = (s && s.activeSleeve) || (window.STORE && window.STORE.activeSleeve) || "Sleeve1.png";
+      
+      // Direct asset path
+      if (typeof activeId === "string" && (activeId.startsWith("assets/") || activeId.endsWith(".png") || activeId.endsWith(".webp"))) {
+        return activeId.startsWith("assets/") ? activeId : "assets/sleeves/" + activeId;
       }
-      return assets/playmat/bf_cardback.webp;
+      
+      if (window.BUDDYFIGHT_SLEEVE_GALLERY) {
+        const bfFound = window.BUDDYFIGHT_SLEEVE_GALLERY.find(sl => sl.id === activeId || sl.file === activeId);
+        if (bfFound && bfFound.art) return bfFound.art;
+      }
+      return "assets/sleeves/Sleeve1.png";
     },
 
     equipFrame(frameId) {
