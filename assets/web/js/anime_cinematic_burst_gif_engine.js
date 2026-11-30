@@ -253,6 +253,50 @@
                 return;
               }
 
+              // GOENJI SHUUYA / INAZUMA ELEVEN (Fire Tornado Fast Cut)
+              if (name.includes('goenji') || name.includes('gouenji') || name.includes('axel blaze') || faction.includes('inazuma')) {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/inazuma_goenji_fire_tornado.gif',
+                  '⚽ SHUUYA GOENJI: FIRE TORNADO!',
+                  'Ateş Kasırgası & Efsanevi Forvet Şutu (Inazuma Eleven Strike)',
+                  'summon_legendary'
+                );
+                return;
+              }
+
+              // GALLANTMON / DUKEMON (Digimon Lightning Joust Fast Cut)
+              if (name.includes('gallantmon') || name.includes('dukemon') || name.includes('chaosgallantmon') || card.id === 'digi_io_bt5_081' || card.id === 'digi_io_ex4_011') {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/digimon_gallantmon_lightning_joust.gif',
+                  '🛡️ ROYAL KNIGHT: GALLANTMON (DUKEMON)!',
+                  'Lightning Joust & Gram Kutsal Mızrak Saldırısı (Final Elysion Burst)',
+                  'summon_legendary'
+                );
+                return;
+              }
+
+              // RORONOA ZORO (Santoryu Strike Fast Cut)
+              if (name.includes('zoro') || card.id === '150017' || card.id === '990057') {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/onepiece_zoro_santoryu_strike.gif',
+                  '⚔️ RORONOA ZORO: SANTORYU!',
+                  'Üç Kılıç Stili: Onigiri & Rengoku Çifte Kılıç Fırtınası',
+                  'attack_impact'
+                );
+                return;
+              }
+
+              // GRAY FULLBUSTER (Ice-Make Lance / Demon Slayer Cut)
+              if (name.includes('gray') || card.id === '950003' || card.id === '950073' || card.id === '950056') {
+                self.playAnimeBurst(
+                  'assets/anime_gifs/fairytail_gray_icemake_lance.gif',
+                  '❄️ GRAY FULLBUSTER: ICE-MAKE LANCE!',
+                  'Buz Büyüsü: Mızrak Yağmuru & Buz İblis Kesici Darbesi',
+                  'attack_impact'
+                );
+                return;
+              }
+
               // 0. Apollon Bit Beast Beyblade Attack Cut
               if (name.includes('apollon') || name.includes('apollo') || name.includes('sol blaze') || faction.includes('beyblade')) {
                 self.playAnimeBurst(
