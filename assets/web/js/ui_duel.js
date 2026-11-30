@@ -59,10 +59,16 @@
 
     document.body.classList.add("in-duel");
 
-    const activeDeck = window.STORE.getActiveDeck();
-    let pDeck = (activeDeck && Array.isArray(activeDeck.cardIds) && activeDeck.cardIds.length >= 10) 
-      ? activeDeck.cardIds 
-      : (window.STARTER_DECKS && window.STARTER_DECKS[0] ? window.STARTER_DECKS[0].cardIds : []);
+    // BULLETPROOF DECK RETRIEVAL (Supports config.playerDeckIds, activeDeck, or fallback)
+    let pDeck = config.playerDeckIds;
+    if (!pDeck || !Array.isArray(pDeck) || pDeck.length === 0) {
+      const activeDeck = window.STORE ? window.STORE.getActiveDeck() : null;
+      if (activeDeck && Array.isArray(activeDeck.cardIds) && activeDeck.cardIds.length > 0) {
+        pDeck = activeDeck.cardIds.slice();
+      } else if (window.APP_STATE && window.APP_STATE.decks && window.APP_STATE.decks.length > 0) {
+        pDeck = window.APP_STATE.decks[0].cardIds.slice();
+      }
+    }
     
     // Safety check: if pDeck contains valid card IDs or is too small
     if (!pDeck || !Array.isArray(pDeck) || pDeck.length < 15) {

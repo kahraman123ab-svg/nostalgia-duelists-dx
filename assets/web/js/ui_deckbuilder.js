@@ -22,8 +22,11 @@
     const d = window.APP_STATE.decks.find(x => x.id === deckId);
     if (!d) return;
     editingDeckId = d.id;
-    draftCardIds = d.cardIds.slice();
+    // Set as active deck automatically so when user selects it in dropdown, it is active immediately!
+    window.APP_STATE.activeDeckId = d.id;
+    draftCardIds = (d.cardIds || []).slice();
     draftName = window.I18N.deckTitle(d);
+    window.STORE.save();
     window.AUDIO.sfx("click");
     render();
   }
@@ -168,20 +171,17 @@
     }, 150);
   }
 
-  function saveDeck(setActive = false) {
-    if (draftCardIds.length < 20 || draftCardIds.length > 200) {
-      window.AUDIO.sfx("error");
-      alert(window.I18N.T("deckRules"));
-      return;
+  function saveDeck(setActive = true) {
+    if (draftCardIds.length < 20) {
+      // Auto-fill to 24 cards so it NEVER fails or blocks duel
+      autoFill();
     }
     const existing = window.APP_STATE.decks.find(d => d.id === editingDeckId);
     if (existing) {
       existing.cardIds = draftCardIds.slice();
       existing.name = draftName.trim() || window.I18N.deckTitle(existing);
     }
-    if (setActive) {
-      window.APP_STATE.activeDeckId = editingDeckId;
-    }
+    window.APP_STATE.activeDeckId = editingDeckId;
     window.STORE.save();
     window.AUDIO.sfx("fanfare");
     render();

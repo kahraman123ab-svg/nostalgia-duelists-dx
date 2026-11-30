@@ -66,6 +66,7 @@
       const aiHp = quickDiff === "hard" ? 120 : (quickDiff === "normal" ? 100 : 90);
       const finalAiDeck = aiDeckCards.length >= 10 ? aiDeckCards : deck;
       window.UI_DUEL.startDuel({
+        playerDeckIds: (activeDeck && activeDeck.cardIds && activeDeck.cardIds.length >= 10) ? activeDeck.cardIds : null,
         aiName: aiDeckName,
         aiDeckIds: finalAiDeck,
         aiFaction: quickFaction,
@@ -228,7 +229,12 @@
     launchQuick: launchQuickDuel,
     setQuickFaction: (f) => { quickFaction = f; window.AUDIO.sfx("click"); renderQuickDuel(); },
     setQuickDiff: (d) => { quickDiff = d; window.AUDIO.sfx("click"); renderQuickDuel(); },
-    setActiveDeck: (id) => { window.APP_STATE.activeDeckId = id; window.STORE.save(); renderQuickDuel(); },
+    setActiveDeck: (id) => {
+      window.APP_STATE.activeDeckId = id;
+      window.STORE.save();
+      console.log('Active Deck Set to:', id);
+      renderQuickDuel();
+    },
     setCustomAiDeck: (id) => { customAiDeckId = id; window.AUDIO.sfx("click"); renderQuickDuel(); },
   };
 })();
