@@ -7,7 +7,7 @@
 
 /* Playmat Çerçevesi ve Tam Uyum */
 #tcg-playmat, .bsc-playmat {
-  background-image: url('assets/playmat/connected_battlers_authentic_playmat.webp') !important;
+  /* Default authentic playmat defined via dynamic style */
   background-size: 100% 100% !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;

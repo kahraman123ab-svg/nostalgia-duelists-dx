@@ -82,9 +82,17 @@
   }
 
   function playmatBgStyle(matKey) {
-    // 1:1 Orijinal Connected Battlers Nintendo Switch Matı
-    const u = playmatAssetUrl("assets/playmat/connected_battlers_authentic_playmat.webp");
-    return `background-image:url('${u}');background-size:100% 100%;background-repeat:no-repeat;background-position:center center;`;
+    const key = matKey || (window.APP_STATE && window.APP_STATE.settings && window.APP_STATE.settings.activePlaymat) || "classic";
+    const map = {
+      wolborg: "assets/playmat/wolborg_playmat.webp",
+      dragoon: "assets/playmat/dragoon_playmat.webp",
+      bolbalzak: "assets/playmat/bolbalzak_playmat.webp",
+      saikyou: "assets/playmat/bf_saikyou_playmat.webp",
+      classic: "assets/playmat/bf_saikyou_playmat.webp"
+    };
+    const file = map[key] || "assets/playmat/bf_saikyou_playmat.webp";
+    const u = playmatAssetUrl(file);
+    return `background-image:url('${u}');background-size:cover;background-repeat:no-repeat;background-position:center center;`;
   }
 
   function fmtStat(n) {
