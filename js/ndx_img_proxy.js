@@ -92,7 +92,7 @@
   function boot() {
     if (!CFG.enabled) { console.log('[NDX Proxy] kapalı'); return; }
     sayac.img = scan(document);
-    sayac.css = scanCss();
+    sayac.css = 0;   // DEFORMASYON: CSS background eziliyor, KAPALI
     sayac.toplam = sayac.img + sayac.css;
     watch();
     console.log('[NDX Proxy] ' + sayac.toplam + ' görsel proxy\'lendi (' +
@@ -104,7 +104,7 @@
     proxify: proxify,
     rescan: function () {
       sayac.img = scan(document);
-      sayac.css = scanCss();
+      sayac.css = 0;   // KAPALI
       return sayac;
     },
     stats: sayac
