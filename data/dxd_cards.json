@@ -1,0 +1,2552 @@
+[
+  {
+    "id": "bs_dxd_issei_hyoudou",
+    "code": "BS-DXD-001",
+    "name_en": "Issei HYOUDOU (High School DxD)",
+    "name_tr": "Issei HYOUDOU (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 8600,
+    "hp": 8600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 12600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Issei HYOUDOU, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Issei HYOUDOU! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +2400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +2400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/issei_hyoudou.webp",
+    "fullArt": "assets/cards/dxd/issei_hyoudou.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_rias_gremory",
+    "code": "BS-DXD-002",
+    "name_en": "Rias GREMORY (High School DxD)",
+    "name_tr": "Rias GREMORY (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 9800,
+    "hp": 9800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Rias GREMORY, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Rias GREMORY! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +3200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +3200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/rias_gremory.webp",
+    "fullArt": "assets/cards/dxd/rias_gremory.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 3200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_akeno_himejima",
+    "code": "BS-DXD-003",
+    "name_en": "Akeno HIMEJIMA (High School DxD)",
+    "name_tr": "Akeno HIMEJIMA (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 11000,
+    "hp": 11000,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11000
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19000
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Akeno HIMEJIMA, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Akeno HIMEJIMA! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4000 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4000 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/akeno_himejima.webp",
+    "fullArt": "assets/cards/dxd/akeno_himejima.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_asia_argento",
+    "code": "BS-DXD-004",
+    "name_en": "Asia ARGENTO (High School DxD)",
+    "name_tr": "Asia ARGENTO (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 12200,
+    "hp": 12200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20200
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Asia ARGENTO, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Asia ARGENTO! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4800 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4800 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/asia_argento.webp",
+    "fullArt": "assets/cards/dxd/asia_argento.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_koneko_toujou",
+    "code": "BS-DXD-005",
+    "name_en": "Koneko TOUJOU (High School DxD)",
+    "name_tr": "Koneko TOUJOU (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 13400,
+    "hp": 13400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 21400
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Koneko TOUJOU, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Koneko TOUJOU! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +5600 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +5600 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/koneko_toujou.webp",
+    "fullArt": "assets/cards/dxd/koneko_toujou.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 5600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_raiser_phoenix",
+    "code": "BS-DXD-006",
+    "name_en": "Raiser PHOENIX (High School DxD)",
+    "name_tr": "Raiser PHOENIX (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 14600,
+    "hp": 14600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 14600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 18600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 22600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Raiser PHOENIX, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Raiser PHOENIX! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +6400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +6400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/raiser_phoenix.webp",
+    "fullArt": "assets/cards/dxd/raiser_phoenix.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 6400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_yuuto_kiba",
+    "code": "BS-DXD-007",
+    "name_en": "Yuuto KIBA (High School DxD)",
+    "name_tr": "Yuuto KIBA (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 15800,
+    "hp": 15800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 15800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 19800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 23800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Yuuto KIBA, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Yuuto KIBA! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +7200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +7200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/yuuto_kiba.webp",
+    "fullArt": "assets/cards/dxd/yuuto_kiba.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 7200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_burent",
+    "code": "BS-DXD-008",
+    "name_en": "Burent (High School DxD)",
+    "name_tr": "Burent (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 8600,
+    "hp": 8600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 12600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Burent, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Burent! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +2400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +2400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/burent.webp",
+    "fullArt": "assets/cards/dxd/burent.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_ddraig",
+    "code": "BS-DXD-009",
+    "name_en": "Ddraig (High School DxD)",
+    "name_tr": "Ddraig (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 9800,
+    "hp": 9800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Ddraig, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Ddraig! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +3200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +3200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/ddraig.webp",
+    "fullArt": "assets/cards/dxd/ddraig.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 3200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_dohnaseek",
+    "code": "BS-DXD-010",
+    "name_en": "Dohnaseek (High School DxD)",
+    "name_tr": "Dohnaseek (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 11000,
+    "hp": 11000,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11000
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19000
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Dohnaseek, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Dohnaseek! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4000 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4000 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/dohnaseek.webp",
+    "fullArt": "assets/cards/dxd/dohnaseek.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_freed_sellzen",
+    "code": "BS-DXD-011",
+    "name_en": "Freed SELLZEN (High School DxD)",
+    "name_tr": "Freed SELLZEN (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 12200,
+    "hp": 12200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20200
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Freed SELLZEN, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Freed SELLZEN! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4800 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4800 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/freed_sellzen.webp",
+    "fullArt": "assets/cards/dxd/freed_sellzen.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_genshirou_saji",
+    "code": "BS-DXD-012",
+    "name_en": "Genshirou SAJI (High School DxD)",
+    "name_tr": "Genshirou SAJI (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 13400,
+    "hp": 13400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 21400
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Genshirou SAJI, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Genshirou SAJI! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +5600 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +5600 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/genshirou_saji.webp",
+    "fullArt": "assets/cards/dxd/genshirou_saji.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 5600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_gorou_hyoudou",
+    "code": "BS-DXD-013",
+    "name_en": "Gorou HYOUDOU (High School DxD)",
+    "name_tr": "Gorou HYOUDOU (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 14600,
+    "hp": 14600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 14600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 18600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 22600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Gorou HYOUDOU, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Gorou HYOUDOU! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +6400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +6400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/gorou_hyoudou.webp",
+    "fullArt": "assets/cards/dxd/gorou_hyoudou.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 6400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_grayfia_lucifuge",
+    "code": "BS-DXD-014",
+    "name_en": "Grayfia LUCIFUGE (High School DxD)",
+    "name_tr": "Grayfia LUCIFUGE (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 15800,
+    "hp": 15800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 15800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 19800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 23800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Grayfia LUCIFUGE, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Grayfia LUCIFUGE! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +7200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +7200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/grayfia_lucifuge.webp",
+    "fullArt": "assets/cards/dxd/grayfia_lucifuge.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 7200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_horii",
+    "code": "BS-DXD-015",
+    "name_en": "Horii (High School DxD)",
+    "name_tr": "Horii (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 8600,
+    "hp": 8600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 12600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Horii, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Horii! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +2400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +2400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/horii.webp",
+    "fullArt": "assets/cards/dxd/horii.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_ile",
+    "code": "BS-DXD-016",
+    "name_en": "Ile (High School DxD)",
+    "name_tr": "Ile (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 9800,
+    "hp": 9800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Ile, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Ile! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +3200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +3200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/ile.webp",
+    "fullArt": "assets/cards/dxd/ile.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 3200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_isabella",
+    "code": "BS-DXD-017",
+    "name_en": "Isabella (High School DxD)",
+    "name_tr": "Isabella (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 11000,
+    "hp": 11000,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11000
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19000
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Isabella, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Isabella! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4000 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4000 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/isabella.webp",
+    "fullArt": "assets/cards/dxd/isabella.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_karawana",
+    "code": "BS-DXD-018",
+    "name_en": "Karawana (High School DxD)",
+    "name_tr": "Karawana (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 12200,
+    "hp": 12200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20200
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Karawana, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Karawana! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4800 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4800 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/karawana.webp",
+    "fullArt": "assets/cards/dxd/karawana.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_karlamine",
+    "code": "BS-DXD-019",
+    "name_en": "Karlamine (High School DxD)",
+    "name_tr": "Karlamine (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 13400,
+    "hp": 13400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 21400
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Karlamine, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Karlamine! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +5600 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +5600 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/karlamine.webp",
+    "fullArt": "assets/cards/dxd/karlamine.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 5600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_katase",
+    "code": "BS-DXD-020",
+    "name_en": "Katase (High School DxD)",
+    "name_tr": "Katase (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 14600,
+    "hp": 14600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 14600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 18600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 22600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Katase, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Katase! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +6400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +6400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/katase.webp",
+    "fullArt": "assets/cards/dxd/katase.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 6400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_li",
+    "code": "BS-DXD-021",
+    "name_en": "Li (High School DxD)",
+    "name_tr": "Li (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 15800,
+    "hp": 15800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 15800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 19800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 23800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Li, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Li! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +7200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +7200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/li.webp",
+    "fullArt": "assets/cards/dxd/li.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 7200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_marion",
+    "code": "BS-DXD-022",
+    "name_en": "Marion (High School DxD)",
+    "name_tr": "Marion (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 8600,
+    "hp": 8600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 12600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Marion, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Marion! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +2400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +2400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/marion.webp",
+    "fullArt": "assets/cards/dxd/marion.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_matsuda",
+    "code": "BS-DXD-023",
+    "name_en": "Matsuda (High School DxD)",
+    "name_tr": "Matsuda (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 9800,
+    "hp": 9800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Matsuda, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Matsuda! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +3200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +3200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/matsuda.webp",
+    "fullArt": "assets/cards/dxd/matsuda.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 3200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_mihae",
+    "code": "BS-DXD-024",
+    "name_en": "Mihae (High School DxD)",
+    "name_tr": "Mihae (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 11000,
+    "hp": 11000,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11000
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19000
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Mihae, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Mihae! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4000 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4000 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/mihae.webp",
+    "fullArt": "assets/cards/dxd/mihae.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_miki_hyoudou",
+    "code": "BS-DXD-025",
+    "name_en": "Miki HYOUDOU (High School DxD)",
+    "name_tr": "Miki HYOUDOU (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 12200,
+    "hp": 12200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20200
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Miki HYOUDOU, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Miki HYOUDOU! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4800 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4800 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/miki_hyoudou.webp",
+    "fullArt": "assets/cards/dxd/miki_hyoudou.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_mira",
+    "code": "BS-DXD-026",
+    "name_en": "Mira (High School DxD)",
+    "name_tr": "Mira (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 13400,
+    "hp": 13400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 21400
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Mira, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Mira! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +5600 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +5600 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/mira.webp",
+    "fullArt": "assets/cards/dxd/mira.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 5600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_miru_tan",
+    "code": "BS-DXD-027",
+    "name_en": "Miru-tan (High School DxD)",
+    "name_tr": "Miru-tan (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 14600,
+    "hp": 14600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 14600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 18600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 22600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Miru-tan, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Miru-tan! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +6400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +6400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/miru_tan.webp",
+    "fullArt": "assets/cards/dxd/miru_tan.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 6400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_mittelt",
+    "code": "BS-DXD-028",
+    "name_en": "Mittelt (High School DxD)",
+    "name_tr": "Mittelt (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 15800,
+    "hp": 15800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 15800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 19800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 23800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Mittelt, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Mittelt! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +7200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +7200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/mittelt.webp",
+    "fullArt": "assets/cards/dxd/mittelt.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 7200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_momo_hanakai",
+    "code": "BS-DXD-029",
+    "name_en": "Momo HANAKAI (High School DxD)",
+    "name_tr": "Momo HANAKAI (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 8600,
+    "hp": 8600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 12600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Momo HANAKAI, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Momo HANAKAI! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +2400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +2400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/momo_hanakai.webp",
+    "fullArt": "assets/cards/dxd/momo_hanakai.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_morizawa",
+    "code": "BS-DXD-030",
+    "name_en": "Morizawa (High School DxD)",
+    "name_tr": "Morizawa (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 9800,
+    "hp": 9800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Morizawa, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Morizawa! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +3200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +3200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/morizawa.webp",
+    "fullArt": "assets/cards/dxd/morizawa.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 3200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_motohama",
+    "code": "BS-DXD-031",
+    "name_en": "Motohama (High School DxD)",
+    "name_tr": "Motohama (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 11000,
+    "hp": 11000,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11000
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19000
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Motohama, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Motohama! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4000 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4000 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/motohama.webp",
+    "fullArt": "assets/cards/dxd/motohama.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_murayama",
+    "code": "BS-DXD-032",
+    "name_en": "Murayama (High School DxD)",
+    "name_tr": "Murayama (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 12200,
+    "hp": 12200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20200
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Murayama, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Murayama! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4800 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4800 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/murayama.webp",
+    "fullArt": "assets/cards/dxd/murayama.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_nel",
+    "code": "BS-DXD-033",
+    "name_en": "Nel (High School DxD)",
+    "name_tr": "Nel (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 13400,
+    "hp": 13400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 21400
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Nel, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Nel! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +5600 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +5600 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/nel.webp",
+    "fullArt": "assets/cards/dxd/nel.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 5600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_ni",
+    "code": "BS-DXD-034",
+    "name_en": "Ni (High School DxD)",
+    "name_tr": "Ni (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 14600,
+    "hp": 14600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 14600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 18600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 22600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Ni, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Ni! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +6400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +6400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/ni.webp",
+    "fullArt": "assets/cards/dxd/ni.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 6400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_rassei",
+    "code": "BS-DXD-035",
+    "name_en": "Rassei (High School DxD)",
+    "name_tr": "Rassei (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 15800,
+    "hp": 15800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 15800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 19800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 23800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Rassei, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Rassei! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +7200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +7200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/rassei.webp",
+    "fullArt": "assets/cards/dxd/rassei.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 7200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_ravel_phoenix",
+    "code": "BS-DXD-036",
+    "name_en": "Ravel PHOENIX (High School DxD)",
+    "name_tr": "Ravel PHOENIX (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 8600,
+    "hp": 8600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 12600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Ravel PHOENIX, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Ravel PHOENIX! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +2400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +2400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/ravel_phoenix.webp",
+    "fullArt": "assets/cards/dxd/ravel_phoenix.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_raynare",
+    "code": "BS-DXD-037",
+    "name_en": "Raynare (High School DxD)",
+    "name_tr": "Raynare (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 9800,
+    "hp": 9800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Raynare, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Raynare! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +3200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +3200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/raynare.webp",
+    "fullArt": "assets/cards/dxd/raynare.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 3200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_reya_kusaka",
+    "code": "BS-DXD-038",
+    "name_en": "Reya KUSAKA (High School DxD)",
+    "name_tr": "Reya KUSAKA (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 11000,
+    "hp": 11000,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11000
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19000
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Reya KUSAKA, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Reya KUSAKA! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4000 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4000 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/reya_kusaka.webp",
+    "fullArt": "assets/cards/dxd/reya_kusaka.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_ruruko_nimura",
+    "code": "BS-DXD-039",
+    "name_en": "Ruruko NIMURA (High School DxD)",
+    "name_tr": "Ruruko NIMURA (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 12200,
+    "hp": 12200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20200
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Ruruko NIMURA, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Ruruko NIMURA! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4800 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4800 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/ruruko_nimura.webp",
+    "fullArt": "assets/cards/dxd/ruruko_nimura.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_shuriya",
+    "code": "BS-DXD-040",
+    "name_en": "Shuriya (High School DxD)",
+    "name_tr": "Shuriya (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 13400,
+    "hp": 13400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 21400
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Shuriya, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Shuriya! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +5600 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +5600 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/shuriya.webp",
+    "fullArt": "assets/cards/dxd/shuriya.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 5600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_siris",
+    "code": "BS-DXD-041",
+    "name_en": "Siris (High School DxD)",
+    "name_tr": "Siris (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 14600,
+    "hp": 14600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 14600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 18600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 22600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Siris, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Siris! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +6400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +6400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/siris.webp",
+    "fullArt": "assets/cards/dxd/siris.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 6400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_sirzechs_lucifer",
+    "code": "BS-DXD-042",
+    "name_en": "Sirzechs LUCIFER (High School DxD)",
+    "name_tr": "Sirzechs LUCIFER (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 15800,
+    "hp": 15800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 15800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 19800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 23800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Sirzechs LUCIFER, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Sirzechs LUCIFER! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +7200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +7200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/sirzechs_lucifer.webp",
+    "fullArt": "assets/cards/dxd/sirzechs_lucifer.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 7200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_souna_sitri",
+    "code": "BS-DXD-043",
+    "name_en": "Souna SITRI (High School DxD)",
+    "name_tr": "Souna SITRI (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 8600,
+    "hp": 8600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 12600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Souna SITRI, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Souna SITRI! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +2400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +2400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/souna_sitri.webp",
+    "fullArt": "assets/cards/dxd/souna_sitri.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_susan",
+    "code": "BS-DXD-044",
+    "name_en": "Susan (High School DxD)",
+    "name_tr": "Susan (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 9800,
+    "hp": 9800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Susan, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Susan! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +3200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +3200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/susan.webp",
+    "fullArt": "assets/cards/dxd/susan.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 3200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_tomoe_meguri",
+    "code": "BS-DXD-045",
+    "name_en": "Tomoe MEGURI (High School DxD)",
+    "name_tr": "Tomoe MEGURI (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 5,
+    "atk": 11000,
+    "hp": 11000,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 11000
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 15000
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 19000
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Tomoe MEGURI, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Tomoe MEGURI! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4000 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4000 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/tomoe_meguri.webp",
+    "fullArt": "assets/cards/dxd/tomoe_meguri.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4000,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_tsubaki_shinra",
+    "code": "BS-DXD-046",
+    "name_en": "Tsubaki SHINRA (High School DxD)",
+    "name_tr": "Tsubaki SHINRA (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 6,
+    "atk": 12200,
+    "hp": 12200,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 12200
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 16200
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 20200
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Tsubaki SHINRA, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Tsubaki SHINRA! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +4800 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +4800 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/tsubaki_shinra.webp",
+    "fullArt": "assets/cards/dxd/tsubaki_shinra.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 4800,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_tsubasa_yura",
+    "code": "BS-DXD-047",
+    "name_en": "Tsubasa YURA (High School DxD)",
+    "name_tr": "Tsubasa YURA (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "LEGENDARY",
+    "cost": 7,
+    "atk": 13400,
+    "hp": 13400,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 13400
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 17400
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 21400
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Tsubasa YURA, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Tsubasa YURA! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +5600 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +5600 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/tsubasa_yura.webp",
+    "fullArt": "assets/cards/dxd/tsubasa_yura.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 5600,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_vice",
+    "code": "BS-DXD-048",
+    "name_en": "Vice (High School DxD)",
+    "name_tr": "Vice (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 8,
+    "atk": 14600,
+    "hp": 14600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 14600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 18600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 22600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Vice, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Vice! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +6400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +6400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/vice.webp",
+    "fullArt": "assets/cards/dxd/vice.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 6400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_xuelan",
+    "code": "BS-DXD-049",
+    "name_en": "Xuelan (High School DxD)",
+    "name_tr": "Xuelan (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "MYTHIC",
+    "cost": 9,
+    "atk": 15800,
+    "hp": 15800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 15800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 19800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 23800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Xuelan, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Xuelan! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +7200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +7200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/xuelan.webp",
+    "fullArt": "assets/cards/dxd/xuelan.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 7200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_yubella",
+    "code": "BS-DXD-050",
+    "name_en": "Yubella (High School DxD)",
+    "name_tr": "Yubella (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 3,
+    "atk": 8600,
+    "hp": 8600,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 8600
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 12600
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 16600
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Yubella, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Yubella! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +2400 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +2400 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/yubella.webp",
+    "fullArt": "assets/cards/dxd/yubella.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 2400,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  },
+  {
+    "id": "bs_dxd_zatouji",
+    "code": "BS-DXD-051",
+    "name_en": "Zatouji (High School DxD)",
+    "name_tr": "Zatouji (High School DxD)",
+    "faction": "BATTLE_SPIRITS",
+    "universe": "High School DxD × Battle Spirits",
+    "type": "CREATURE",
+    "subtype": "Devil • Sacred Gear",
+    "tribe": "Devil / Dragon Emperor",
+    "rarity": "RARE",
+    "cost": 4,
+    "atk": 9800,
+    "hp": 9800,
+    "levels": [
+      {
+        "lv": 1,
+        "cores": 1,
+        "bp": 9800
+      },
+      {
+        "lv": 2,
+        "cores": 3,
+        "bp": 13800
+      },
+      {
+        "lv": 3,
+        "cores": 5,
+        "bp": 17800
+      }
+    ],
+    "symbols": [
+      "RED",
+      "BLACK"
+    ],
+    "reduction": 2,
+    "lore_tr": "Gremory hanesinin ve Kırmızı Ejderha İmparatoru'nun kutsal gücü! Zatouji, Sacred Gear potansiyeliyle sahada alev ve karanlık saçar.",
+    "lore_en": "Sacred Gear power of Zatouji! Infuses crimson dragon flames into battle.",
+    "effect_en": "[Boost / Dragon Wrath] When summoned, gains +3200 BP and inflicts direct damage to target defender.",
+    "effect_tr": "[Güçlendirme / Ejderha Gazabı] Çağrıldığında +3200 BP kazanır ve hedefe doğrudan hasar verir.",
+    "art": "assets/cards_art/dxd/zatouji.webp",
+    "fullArt": "assets/cards/dxd/zatouji.webp",
+    "triggers": [
+      {
+        "action": "BUFF_ATK",
+        "value": 3200,
+        "trigger": "ON_SUMMON"
+      }
+    ]
+  }
+]

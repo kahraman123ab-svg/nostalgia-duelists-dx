@@ -1,0 +1,14 @@
+{
+  "name": "Nostalgia Duelists DX",
+  "short_name": "NDX Duelists",
+  "description": "89.199 gerçek kart — Yu-Gi-Oh! · Vanguard · Duel Masters · Battle Spirits · Buddyfight ve daha fazlası",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0812",
+  "theme_color": "#0a0812",
+  "orientation": "any",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

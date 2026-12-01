@@ -1,0 +1,12 @@
+# NDX — Kişisel arşiv / nostalji simülatörü
+# Bu bir ürün veya ticari yayın değildir.
+
+User-agent: *
+Disallow: /
+
+# Görsel arama botları
+User-agent: Googlebot-Image
+Disallow: /
+
+User-agent: Bingbot
+Disallow: /

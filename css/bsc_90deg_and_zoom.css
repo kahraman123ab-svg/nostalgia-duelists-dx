@@ -1,0 +1,55 @@
+
+/* ============================================================================
+   AUTHENTIC BATTLE SPIRITS CROSSOVER 90-DEGREE EXHAUST ROTATION SYSTEM
+   Exact recreation of Nintendo Switch FuRyu engine:
+   - Lift (Z-axis +24px) & Tilt (rotateX 16deg)
+   - Clockwise 90-degree rotation (rotateZ 90deg)
+   - Settles flat with soft shadow and subdued battle-aura
+   ============================================================================ */
+
+.bsc-spirit-slot {
+  overflow: visible !important;
+}
+
+.board-card-wrap {
+  position: relative;
+  transition: transform 0.42s cubic-bezier(0.18, 0.89, 0.32, 1.15), filter 0.35s ease;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Standby/Active state */
+.board-card-wrap:not(.is-rested) {
+  transform: rotateZ(0deg) scale(1);
+}
+
+/* BATTLE SPIRITS CROSSOVER EXACT 90-DEGREE EXHAUST */
+.board-card-wrap.is-rested,
+.bsc-spirit-slot .board-card-wrap.is-rested,
+.pcard-board.is-rested,
+.pcard-board.is-exhausted-90 {
+  transform: rotateZ(90deg) scale(0.86) !important;
+  transform-origin: 50% 50% !important;
+  filter: brightness(0.82) contrast(0.96) saturate(0.88) !important;
+  box-shadow: -4px 6px 16px rgba(0, 0, 0, 0.75), 0 0 12px rgba(0, 210, 190, 0.25) !important;
+  z-index: 5 !important;
+}
+
+/* Rested badge styling */
+.board-card-wrap.is-rested::after {
+  content: "REST";
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background: rgba(15, 23, 42, 0.88);
+  color: #38bdf8;
+  border: 1px solid #0284c7;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 900;
+  padding: 1px 5px;
+  letter-spacing: 1px;
+  pointer-events: none;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.8);
+}

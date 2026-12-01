@@ -1,0 +1,107 @@
+/**
+ * CARDFIGHT!! VANGUARD DEAR DAYS 2 - AUTHENTIC 3D ARENA & PARALLAX CAMERA ENGINE
+ * 
+ * Recreates the iconic Dear Days 2 dynamic battle arena:
+ * 1. 3D Stadium Field with 28deg Pitch Angle & 1400px Depth Perspective
+ * 2. Neon Hexagonal Stage Floor with Grid Elevation & Dynamic Spotlight
+ * 3. Vanguard Standing Pedestals with Holographic Height (translateZ 45px)
+ * 4. Gyroscopic / Touch Parallax Camera Pan (Arena Tilts with Finger / Device)
+ * 5. Dear Days 2 Drive Check & Critical Trigger Visual Glare
+ */
+
+/* 3D ARENA CONTAINER (CARDFIGHT DEAR DAYS 2 STADIUM VIEW) */
+.duel-arena-root {
+  position: relative;
+  width: 100%;
+  min-height: calc(100vh - 65px);
+  perspective: 1400px !important;
+  perspective-origin: 50% 60% !important;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 30%, #1e1b4b 0%, #0c0a2a 50%, #030213 100%) !important;
+  transform-style: preserve-3d;
+}
+
+/* 3D TILTED BATTLE FIELD (VANGUARD MAT RECREATION) */
+.bsc-field-perspective, .duel-field-center, .bsc-board-center {
+  transform: rotateX(24deg) translateZ(0px) scale(0.96) !important;
+  transform-style: preserve-3d !important;
+  transition: transform 0.15s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 45px 90px rgba(0, 0, 0, 0.9), 0 0 50px rgba(56, 189, 248, 0.25) !important;
+  border-radius: 20px;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.92) 0%, rgba(2, 6, 23, 0.98) 100%);
+  border: 2px solid rgba(56, 189, 248, 0.4);
+  padding: 16px 20px;
+  margin: 10px auto;
+  max-width: 1050px;
+  position: relative;
+}
+
+/* DEAR DAYS 2 NEON HEXAGON STAGE GLOW */
+.bsc-field-perspective::before {
+  content: '';
+  position: absolute;
+  inset: -15px;
+  border-radius: 26px;
+  background: radial-gradient(circle at 50% 50%, transparent 60%, rgba(236, 72, 153, 0.2) 85%, rgba(56, 189, 248, 0.4) 100%);
+  pointer-events: none;
+  transform: translateZ(-20px);
+}
+
+/* VANGUARD CIRCLE / CREATURE SLOTS ELEVATION (STAND UP, THE VANGUARD!) */
+.bsc-lane-creature, .field-creature, .crossover-card-item, .card {
+  transform-style: preserve-3d !important;
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s ease !important;
+  will-change: transform;
+}
+
+/* CREATURE STANDING ELEVATION IN ARENA */
+.bsc-player-field .bsc-lane-creature, .bsc-opp-field .bsc-lane-creature {
+  transform: translateZ(30px) rotateX(-12deg) !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8), 0 0 20px rgba(56, 189, 248, 0.4) !important;
+}
+
+/* HOVER / TOUCH HIGHLIGHT (VANGUARD POP-OUT) */
+.bsc-lane-creature:hover, .bsc-lane-creature.active-attacker {
+  transform: translateZ(65px) translateY(-12px) scale(1.12) rotateX(-5deg) !important;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.95), 0 0 35px #fbbf24 !important;
+  border-color: #fbbf24 !important;
+  z-index: 100 !important;
+}
+
+/* PLAYER HAND PERSPECTIVE (CARDS FAN-OUT) */
+.hand-fan, .player-hand {
+  transform: perspective(800px) rotateX(15deg) translateY(-8px) !important;
+  transform-style: preserve-3d;
+}
+.hand-fan .card, .player-hand .card {
+  transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1), margin 0.2s ease !important;
+}
+.hand-fan .card:hover, .player-hand .card:hover {
+  transform: translateY(-38px) translateZ(45px) scale(1.18) rotate(0deg) !important;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.9), 0 0 25px #38bdf8 !important;
+  z-index: 200 !important;
+}
+
+/* DEAR DAYS 2 DRIVE CHECK / TRIGGER OVERLAY BANNER */
+.vanguard-drive-check-flash {
+  position: fixed;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1.2);
+  z-index: 999999;
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.95), rgba(245, 158, 11, 0.95));
+  color: #fff;
+  padding: 18px 45px;
+  border-radius: 12px;
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  box-shadow: 0 0 80px rgba(239, 68, 68, 0.9);
+  animation: driveCheckPop 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  pointer-events: none;
+}
+@keyframes driveCheckPop {
+  0% { transform: translate(-50%, -50%) scale(0.4) rotate(-10deg); opacity: 0; }
+  50% { transform: translate(-50%, -50%) scale(1.3) rotate(0deg); opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+}

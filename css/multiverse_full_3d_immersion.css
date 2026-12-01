@@ -1,0 +1,110 @@
+/**
+ * AAA MULTIVERSE FULL 3D IMMERSION & PARALLAX INFUSION ENGINE
+ * Sızdırılan 3D Katmanlar:
+ * 1. Global Viewport & Playmat 3D Matrix (1200px perspective, preserve-3d)
+ * 2. Multi-Layer Card Anatomy:
+ *    - Layer 0: Frame / Base (-10px translateZ)
+ *    - Layer 1: Monster Artwork (+15px translateZ)
+ *    - Layer 2: Foil Hologram Foil / Cosmos (+30px translateZ)
+ *    - Layer 3: Dynamic Specular Glare (+45px translateZ)
+ *    - Layer 4: Floating Rarity Badge & Text (+60px translateZ)
+ * 3. Playmat Active Zones: Deck, Graveyard, Core Zone, Soul Stage with Depth
+ * 4. Micro-Movement Physics: Gyro LERP + Pointer Tracking
+ */
+
+/* 1. KAPSAYICI 3D DÜNYA */
+#app-root, #main-view, .screen-wrap, .duel-arena-root {
+  perspective: 1400px !important;
+  perspective-origin: 50% 55% !important;
+  transform-style: preserve-3d !important;
+}
+
+/* 2. PLAYMAT (OYUN MATI) DERİNLİĞİ - VANGUARD & BATTLE SPIRITS SAVAŞ ALANI */
+.bsc-field-perspective, .duel-field-center, .bsc-board-center, .duel-board {
+  transform: rotateX(25deg) translateZ(0px) !important;
+  transform-style: preserve-3d !important;
+  transition: transform 0.12s cubic-bezier(0.2, 0, 0, 1);
+  box-shadow: 0 35px 80px rgba(0, 0, 0, 0.95), 0 0 50px rgba(56, 189, 248, 0.25) !important;
+  border: 2px solid rgba(56, 189, 248, 0.5) !important;
+  border-radius: 18px !important;
+  background: radial-gradient(ellipse at center, #111827 0%, #030712 100%) !important;
+  position: relative;
+}
+
+/* 3. SAHADAKİ TÜM KARTLARIN VE SLOTLARIN Z-EKSENİNDE YÜKSELTİLMESİ */
+.bsc-lane-creature, .field-creature, .lane-slot, .card-slot {
+  transform-style: preserve-3d !important;
+  perspective: 800px !important;
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease !important;
+}
+
+.bsc-lane-creature, .field-creature {
+  transform: translateZ(28px) rotateX(-10deg) !important;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.85), 0 0 20px rgba(56, 189, 248, 0.35) !important;
+}
+
+.bsc-lane-creature:hover, .bsc-lane-creature.active-attacker {
+  transform: translateZ(70px) translateY(-16px) scale(1.15) rotateX(-2deg) !important;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.95), 0 0 40px #fbbf24 !important;
+  z-index: 500 !important;
+}
+
+/* 4. HER TEKİL KARTIN İÇ ANATOMİSİ (ÇOK KATMANLI PARALLAX) */
+.card, .px-card, .crossover-card-item, .big-card-golden-frame {
+  transform-style: preserve-3d !important;
+  position: relative !important;
+  transition: transform 0.15s cubic-bezier(0.2, 0, 0.2, 1), box-shadow 0.15s ease !important;
+}
+
+/* Kartın içindeki resim Z-ekseninde dışarı doğru fırlar */
+.card img, .px-card img, .crossover-card-item img, .card-art, .card-image {
+  transform: translateZ(22px) scale(0.98) !important;
+  transform-style: preserve-3d !important;
+  border-radius: 8px !important;
+  transition: transform 0.15s ease !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7) !important;
+}
+
+/* Kartın üstündeki Holografik Folyo & Işık Yansıması Katmanı */
+.card::after, .crossover-card-item::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.15) 35%,
+    rgba(251, 191, 36, 0.35) 45%,
+    rgba(56, 189, 248, 0.4) 50%,
+    rgba(236, 72, 153, 0.35) 55%,
+    transparent 70%
+  );
+  transform: translateZ(40px) !important;
+  pointer-events: none;
+  opacity: 0.65;
+  mix-blend-mode: color-dodge;
+  transition: opacity 0.2s ease, background-position 0.15s ease;
+}
+
+/* Kartın üstündeki Rozetler, Sayılar ve BP Değerleri En Üstte Yüzer */
+.card .card-cost, .card .card-power, .card-badge, .crossover-card-counter, .sub-pill {
+  transform: translateZ(55px) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.8) !important;
+}
+
+/* 5. OYUNCU ELİ (FAN OUT) Z-EKSENİ DERİNLİĞİ */
+.player-hand, .hand-fan {
+  transform: perspective(900px) rotateX(16deg) translateY(-10px) !important;
+  transform-style: preserve-3d !important;
+}
+
+.player-hand .card, .hand-fan .card {
+  transform: translateZ(15px) !important;
+}
+
+.player-hand .card:hover, .hand-fan .card:hover {
+  transform: translateY(-45px) translateZ(65px) scale(1.22) rotate(0deg) !important;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.95), 0 0 35px #38bdf8 !important;
+  z-index: 999 !important;
+}

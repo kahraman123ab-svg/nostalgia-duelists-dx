@@ -1,0 +1,25 @@
+/* FUTURE CARD BUDDYFIGHT PURE REVERT STYLESHEET */
+#tcg-playmat, .bsc-playmat, .tcg-playmat {
+  background-image: url('assets/playmat/bf_saikyou_playmat.webp') !important;
+  background-size: 100% 100% !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  position: relative !important;
+  border: none !important;
+  box-shadow: inset 0 0 40px rgba(0,0,0,0.85) !important;
+}
+
+.bsc-crossover-dial {
+  display: none !important;
+}
+
+.bsc-field-perspective, .duel-field-center {
+  transform: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  background: transparent !important;
+}
+
+.pcard-board {
+  transform: none !important;
+}
