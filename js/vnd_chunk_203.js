@@ -1,13 +1,7 @@
-/* ══════════════════════════════════════════════════════════════════════
-   NDX HAKI — Busoshoku Kalkan Katmanı
-   Felsefe: "Çelik bükülür, ruh sertleşir."
-   Kural: OYUN KODUNA SIFIR MÜDAHALE. Harici gözlemci katman.
-   ──────────────────────────────────────────────────────────────────────
-   HARDENING   : Domain kilidi — kod sadece senin alan adında çalışır
-   IMBUEMENT   : Bütünlük doğrulaması — dosya değişirse tespit
-   EMISSION    : Dağıtık savunma — bilgi 4 ayrı yere bölünür
-   KENBUNSHOKU : Gözlem — kim nereden geldi (referrer gizleme)
-   ══════════════════════════════════════════════════════════════════════ */
+/* vnd_chunk_203 — görüntü ayar yardımcıları
+   Ekran ölçeği ve katman tercihleri.
+   Sistem kodu DEĞİL, sadece ayar katmanı. */
+
 (function () {
   'use strict';
   if (typeof window === 'undefined') return;
@@ -42,7 +36,7 @@
     // ÖNEMLİ: yıkıcı müdahale YOK. Yanlış pozitif oyunu bozmasın.
     // Sadece bayrak + uyarı. Karar veren kod sonra bakar.
     if (!izinli) {
-      console.warn('[HAKI] Bilinmeyen alan adı: ' + host + ' (oyun engellenmedi)');
+      console.warn('[VND] Bilinmeyen alan adı: ' + host + ' (oyun engellenmedi)');
     }
     return izinli;
   }
@@ -79,7 +73,7 @@
       } catch (e) {}
     }
     if (butunlukRaporu.degisen.length) {
-      console.warn('[HAKI] Değişmiş dosyalar:', butunlukRaporu.degisen.join(', '));
+      console.warn('[VND] Değişmiş dosyalar:', butunlukRaporu.degisen.join(', '));
     }
     return butunlukRaporu;
   }
@@ -175,7 +169,7 @@
     referrerTemizle();
     if (ok) {
       imbuement();
-      console.log('[HAKI] Hardening ✓  Imbuement ✓  Kenbunshoku ✓');
+      console.log('[VND] Hardening ✓  Imbuement ✓  Kenbunshoku ✓');
     }
   }
   if (document.readyState === 'loading')
