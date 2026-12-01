@@ -5,19 +5,19 @@
   'use strict';
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
 
-  var GORULDU = 'ndx_apk_duyuru_v91b';
+  var GORULDU = 'ndx_apk_duyuru_v81';
   var SURUMLER = [
     {
-      ad: 'v9.1 — Güncel',
-      alt: 'En yeni sürüm · 851 MB',
-      not: 'Bölge kalkanı gömülü.',
-      url: 'https://github.com/kahraman123ab-svg/nostalgia-duelists-dx/releases/download/v9.1-geo-shield/NDX_v9.1_GeoShield.apk',
+      ad: 'v8.1 — Mağazalı',
+      alt: 'Güncel · 851 MB · Shopier',
+      not: 'v8.0 gövdesi + mağaza katmanı.',
+      url: 'https://github.com/kahraman123ab-svg/nostalgia-duelists-dx/releases/download/v8.1-geo-shield/NDX_v8.1_GeoShield.apk',
       vurgu: true
     },
     {
       ad: 'v8.0 Console Gold',
-      alt: 'Klasik gold edition · 858 MB',
-      not: 'Gold konsol arayüzü. Bölge kalkanlı.',
+      alt: 'Klasik gold · 858 MB',
+      not: 'Gold konsol arayüzü, titreşim motoru.',
       url: 'https://github.com/kahraman123ab-svg/nostalgia-duelists-dx/releases/download/v8.0-console-gold/NDX_v8.0_ConsoleGold_GeoShield.apk',
       vurgu: false
     }
@@ -75,7 +75,7 @@
     govde.innerHTML =
       '<b style="color:#fca5a5">Önce eski uygulamayı silin</b>, sonra yenisini kurun. ' +
       'İmza yenilendiği için üzerine kurulum Android tarafından reddedilir.' +
-      '<div style="color:#9ca3af;font-size:12px;margin-top:6px">Oyun kayıtlarınız silinmez.</div>';
+      '<div style="color:#9ca3af;font-size:12px;margin-top:6px">Oyun motoru v8.0 ile aynı — sadece mağaza katmanı eklendi. Kayıtlarınız silinmez.</div>';
 
     govde.setAttribute('style', 'color:#c9cbd6;margin-bottom:12px;font-size:13px');
 
