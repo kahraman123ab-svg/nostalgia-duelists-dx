@@ -61,7 +61,7 @@
       "Ödeme onaylanınca paket otomatik açılır."
     );
     // TODO: Shopier ürün açıldığında gerçek ID yazılacak
-    window.open("https://www.shopier.com/umutto7", "_blank");
+    window.open("https://www.shopier.com/" + (window.NDX_SHOPIER_FOUNDER || "53673654"), "_blank");
   }
 
   /* ---- Kod girme kutusu ---- */
