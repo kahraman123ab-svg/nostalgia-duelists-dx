@@ -19,7 +19,7 @@
     proxyImages: false,
     obfuscateNames: true,
     blockIndexing: true,
-    disguiseBrand: true,
+    disguiseBrand: false,   // DEFORMASYON: kart isimlerini bozuyor, KAPALI
     contactEmail: 'dmca@ndx.example'
   };
 
