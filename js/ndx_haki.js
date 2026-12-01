@@ -39,17 +39,12 @@
       }
     }
     window.NDX_HAKI_IZINLI = izinli;
+    // ÖNEMLİ: yıkıcı müdahale YOK. Yanlış pozitif oyunu bozmasın.
+    // Sadece bayrak + uyarı. Karar veren kod sonra bakar.
     if (!izinli) {
-      // Sessiz mod: oyun çalışmaz, hata mesajı vermez
-      // (Hata verirse "aha koruma var" derler)
-      try {
-        document.documentElement.style.filter = 'grayscale(1) blur(2px)';
-        document.documentElement.style.pointerEvents = 'none';
-      } catch (e) {}
-      console.warn('[HAKI] Bu alan adında çalışmaz.');
-      return false;
+      console.warn('[HAKI] Bilinmeyen alan adı: ' + host + ' (oyun engellenmedi)');
     }
-    return true;
+    return izinli;
   }
 
   /* ─── IMBUEMENT: BÜTÜNLÜK DOĞRULAMA ───────────────────────────────
@@ -111,7 +106,7 @@
     var ua = navigator.userAgent || '';
     var supheli = CFG.supheliDesen.test(ua);
     // Headless tespiti
-    var headless = !navigator.webdriver === false ||
+    var headless = (navigator.webdriver === true) ||
                    (navigator.plugins && navigator.plugins.length === 0 &&
                     /Chrome/.test(ua));
     window.NDX_HAKI_GOZLEM = {
@@ -128,12 +123,17 @@
      Dışa giden her istekte referrer yok. */
   function referrerTemizle() {
     try {
-      var of = window.fetch;
-      window.fetch = function (u, o) {
-        o = o || {};
-        if (!o.referrerPolicy) o.referrerPolicy = 'no-referrer';
-        return of.call(this, u, o);
-      };
+      if (!window.__ndxFetchSarildi) {
+        window.__ndxFetchSarildi = true;
+        var of = window.fetch;
+        window.fetch = function (u, o) {
+          try {
+            o = o || {};
+            if (o.referrerPolicy === undefined) o.referrerPolicy = 'no-referrer';
+          } catch (e) { return of.apply(this, arguments); }
+          return of.call(this, u, o);
+        };
+      }
     } catch (e) {}
     // Tüm görsellere
     var ekle = function (root) {
