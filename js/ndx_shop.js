@@ -286,3 +286,38 @@
     }
   });
 })();
+
+/* ═══ SHOPIER ÜRÜN ID'LERİ (canlı) ═══ */
+window.NDX_SHOPIER_ID = {
+  "balikadam": "53673634",
+  "mink": "53673636",
+  "dev": "53673637",
+  "lunarian": "53673639",
+  "oni": "53673641",
+  "uzunkol": "53673642",
+  "tontatta": "53673643",
+  "gokyuzu": "53673644",
+  "yilanboyun": "53673645",
+  "ucgoz": "53673647",
+  "uzunbacak": "53673648",
+  "denizkizi": "53673650"
+};
+window.NDX_SHOPIER_FOUNDER = '53673654';
+
+// Sleeve satın alma — gerçek Shopier ürününe yönlendir
+window.ndxBuySleeveReal = function (sleeveId) {
+  var key = String(sleeveId).replace('ndx_o_', '');
+  var pid = (window.NDX_SHOPIER_ID || {})[key];
+  var G = window.BUDDYFIGHT_SLEEVE_GALLERY || [];
+  var s = null;
+  for (var i = 0; i < G.length; i++) if (G[i].id === sleeveId) { s = G[i]; break; }
+  var ad = s ? s.name : sleeveId;
+  var tl = s ? s.price : 25;
+  if (window.NDX_PENDING_TX && window.NDX_PENDING_TX.begin)
+    window.NDX_PENDING_TX.begin({ type: 'sleeve', id: sleeveId, name: ad, tl: tl });
+  alert('\uD83C\uDFA8 ' + ad + '\n\nFiyat: ' + tl + ' TL\n\nShopier ödeme sayfasına yönlendiriliyorsunuz.');
+  window.open(pid ? ('https://www.shopier.com/' + pid) : 'https://shopier.com/umutto7', '_blank');
+};
+
+// Eski fonksiyonu gerçek ürün yönlendirmesiyle değiştir
+if (window.ndxBuySleeveReal) window.ndxBuySleeve = window.ndxBuySleeveReal;
